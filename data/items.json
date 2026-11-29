@@ -1,14 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:02:09.498112+00:00",
+  "generated_at": "2026-11-29T23:15:12.974407+00:00",
   "items": [
     {
+      "id": "rss:https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-11-29T21:54:57+00:00",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-11-29T21:29:31+00:00",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
       "id": "rss:https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
-      "title": "A 21-member cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
       "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
       "source": "The Decoder",
       "category": "news",
-      "published": "2026-11-29T15:40:31+00:00",
+      "published": "2026-11-29T19:04:31+00:00",
       "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical…",
       "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
       "kind": "article"
@@ -453,7 +475,7 @@
       "summary": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 139,
+      "upvotes": 140,
       "arxiv_id": "2611.34051"
     },
     {
@@ -479,7 +501,7 @@
       "summary": "Establishing effective scaling laws for medical multimodal large language models (MLLMs) remains a persistent and fundamental challenge. Our systematic evaluation shows that existing medical MLLMs tend to underperform frontier general-purpose MLLMs across a range of medical tasks, while scaling model size primarily improves text capabilities rather than multimodal perception, and enabling…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 85,
+      "upvotes": 86,
       "arxiv_id": "2611.34575"
     },
     {
@@ -492,7 +514,7 @@
       "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA) uses keys and values (KV) as memory for…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 79,
+      "upvotes": 83,
       "arxiv_id": "2611.34923"
     },
     {
@@ -505,7 +527,7 @@
       "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfolding directly in the frames rather than through language or code. Whether this native route is in…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 67,
+      "upvotes": 71,
       "arxiv_id": "2611.34813"
     },
     {
@@ -518,7 +540,7 @@
       "summary": "Code-driven video generation asks a coding agent to write and run rendering programs. This gives exact control over typography, data visualizations, synchronized audio, and multi-shot scenes, and it leaves an editable project behind. A program that exits cleanly can still render overlapping labels, a camera aimed away from its subject, broken object interactions, or narration that drifts out of…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 58,
+      "upvotes": 60,
       "arxiv_id": "2611.34237"
     },
     {
@@ -561,6 +583,19 @@
       "arxiv_id": "2611.28732"
     },
     {
+      "id": "paper:2611.34420",
+      "title": "DocSEAM: Bidirectional Cross-Page Encoding for Multi-Page Document Understanding",
+      "url": "https://huggingface.co/papers/2611.34420",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-11-25T00:00:00+00:00",
+      "summary": "Multi-page document vision-language models encode each page independently, creating a feature-level discontinuity at page boundaries: visual tokens are formed without access to content on adjacent pages, and the language model must reason over these page representations formed in isolation. We introduce DocSEAM (Document Selective Enrichment via Anchored Masking), a lightweight module inserted…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 30,
+      "arxiv_id": "2611.34420"
+    },
+    {
       "id": "paper:2611.34290",
       "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
       "url": "https://huggingface.co/papers/2611.34290",
@@ -572,19 +607,6 @@
       "kind": "paper",
       "upvotes": 29,
       "arxiv_id": "2611.34290"
-    },
-    {
-      "id": "paper:2611.34420",
-      "title": "DocSEAM: Bidirectional Cross-Page Encoding for Multi-Page Document Understanding",
-      "url": "https://huggingface.co/papers/2611.34420",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-11-25T00:00:00+00:00",
-      "summary": "Multi-page document vision-language models encode each page independently, creating a feature-level discontinuity at page boundaries: visual tokens are formed without access to content on adjacent pages, and the language model must reason over these page representations formed in isolation. We introduce DocSEAM (Document Selective Enrichment via Anchored Masking), a lightweight module inserted…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 29,
-      "arxiv_id": "2611.34420"
     },
     {
       "id": "rss:https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
@@ -605,28 +627,6 @@
       "category": "news",
       "published": "2026-11-24T21:48:27+00:00",
       "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-      "title": "Even the best AI agents struggle with everyday life",
-      "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-11-24T21:33:29+00:00",
-      "summary": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-      "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-11-24T21:32:38+00:00",
-      "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.",
       "thumbnail": null,
       "kind": "article"
     },
@@ -1715,7 +1715,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T17:02:09.421912+00:00",
+      "fetched_at": "2026-11-29T23:15:12.856113+00:00",
       "entries": [
         {
           "rank": 1,
@@ -1817,7 +1817,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T17:02:09.423150+00:00",
+      "fetched_at": "2026-11-29T23:15:12.858070+00:00",
       "entries": [
         {
           "rank": 1,
@@ -1919,7 +1919,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T17:02:09.424856+00:00",
+      "fetched_at": "2026-11-29T23:15:12.860743+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2021,7 +2021,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T17:02:09.425351+00:00",
+      "fetched_at": "2026-11-29T23:15:12.861521+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2096,7 +2096,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T17:02:09.443225+00:00",
+      "fetched_at": "2026-11-29T23:15:12.886378+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2198,7 +2198,7 @@
       "note": "Silent-video arena ranking, filtered to open weights.",
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false&open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T17:02:09.458782+00:00",
+      "fetched_at": "2026-11-29T23:15:12.912405+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2273,7 +2273,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/music/leaderboard/instrumental",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T17:02:09.459609+00:00",
+      "fetched_at": "2026-11-29T23:15:12.913925+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2375,7 +2375,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-11-29T17:02:09.468244+00:00",
+      "fetched_at": "2026-11-29T23:15:12.930979+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2477,7 +2477,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models?weights=open",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-11-29T17:02:09.474921+00:00",
+      "fetched_at": "2026-11-29T23:15:12.940511+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2579,7 +2579,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T17:02:09.479535+00:00",
+      "fetched_at": "2026-11-29T23:15:12.948736+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2681,7 +2681,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T17:02:09.481307+00:00",
+      "fetched_at": "2026-11-29T23:15:12.951678+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2783,13 +2783,13 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T17:02:09.485858+00:00",
+      "fetched_at": "2026-11-29T23:15:12.958944+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "Qwen-Audio-3.1-TTS-Plus",
           "creator": "Alibaba",
-          "score": 1351.0,
+          "score": 1349.0,
           "meta": "Sept 2026 · $27.59 /1M chars",
           "previous_rank": 1,
           "rank_delta": 0
@@ -2798,7 +2798,7 @@
           "rank": 2,
           "name": "Eleven v4 Turbo",
           "creator": "ElevenLabs",
-          "score": 1344.0,
+          "score": 1345.0,
           "meta": "Sept 2026 · $40.00 /1M chars",
           "previous_rank": 2,
           "rank_delta": 0
@@ -2807,7 +2807,7 @@
           "rank": 3,
           "name": "Eleven v4",
           "creator": "ElevenLabs",
-          "score": 1341.0,
+          "score": 1340.0,
           "meta": "Sept 2026 · $80.00 /1M chars",
           "previous_rank": 3,
           "rank_delta": 0
@@ -2816,7 +2816,7 @@
           "rank": 4,
           "name": "StepAudio 3 TTS",
           "creator": "StepFun",
-          "score": 1309.0,
+          "score": 1310.0,
           "meta": "Nov 2026 · $14.00 /1M chars",
           "previous_rank": 4,
           "rank_delta": 0
@@ -2850,21 +2850,21 @@
         },
         {
           "rank": 8,
-          "name": "Lightning V3.1 Pro (Oct 2026)",
-          "creator": "Smallest.ai",
-          "score": 1280.0,
-          "meta": "Oct 2026 · $19.50 /1M chars",
-          "previous_rank": 8,
-          "rank_delta": 0
-        },
-        {
-          "rank": 9,
           "name": "Fish Audio Drama 3",
           "creator": "Fish Audio",
           "score": 1280.0,
           "meta": "Oct 2026 · $15.00 /1M chars",
           "previous_rank": 9,
-          "rank_delta": 0
+          "rank_delta": 1
+        },
+        {
+          "rank": 9,
+          "name": "Lightning V3.1 Pro (Oct 2026)",
+          "creator": "Smallest.ai",
+          "score": 1279.0,
+          "meta": "Oct 2026 · $19.50 /1M chars",
+          "previous_rank": 8,
+          "rank_delta": -1
         },
         {
           "rank": 10,
@@ -2885,7 +2885,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T17:02:09.487031+00:00",
+      "fetched_at": "2026-11-29T23:15:12.960905+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2927,7 +2927,7 @@
           "rank": 5,
           "name": "Phonon 31M (English)",
           "creator": "Gradium",
-          "score": 1107.0,
+          "score": 1108.0,
           "meta": "Oct 2026 · $0.00 /1M chars",
           "previous_rank": 5,
           "rank_delta": 0
@@ -3179,7 +3179,7 @@
         "closed_winner": {
           "model": "Qwen-Audio-3.1-TTS-Plus",
           "developer": "Alibaba",
-          "score": "1351",
+          "score": "1349",
           "released": "Sept 2026"
         },
         "open_winner": {
@@ -3190,7 +3190,7 @@
         },
         "runner_up": {
           "model": "Eleven v4 Turbo",
-          "score": "1344"
+          "score": "1345"
         }
       }
     ]
@@ -3202,89 +3202,89 @@
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-11-29T17:01:46.808511+00:00",
+        "checked_at": "2026-11-29T23:14:49.305498+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T17:01:46.808511+00:00"
+        "last_ok_at": "2026-11-29T23:14:49.305498+00:00"
       },
       {
         "name": "AI Search",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-11-29T17:01:45.785209+00:00",
+        "checked_at": "2026-11-29T23:14:48.280751+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T17:01:45.785209+00:00"
+        "last_ok_at": "2026-11-29T23:14:48.280751+00:00"
       },
       {
         "name": "Bijan Bowen",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-11-29T17:01:49.858273+00:00",
+        "checked_at": "2026-11-29T23:14:52.360762+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T17:01:49.858273+00:00"
+        "last_ok_at": "2026-11-29T23:14:52.360762+00:00"
       },
       {
         "name": "Fireship",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-11-29T17:01:47.824896+00:00",
+        "checked_at": "2026-11-29T23:14:50.326438+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T17:01:47.824896+00:00"
+        "last_ok_at": "2026-11-29T23:14:50.326438+00:00"
       },
       {
         "name": "Google AI Blog",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-11-29T17:01:54.505085+00:00",
+        "checked_at": "2026-11-29T23:14:57.058758+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T17:01:54.505085+00:00"
+        "last_ok_at": "2026-11-29T23:14:57.058758+00:00"
       },
       {
         "name": "Google DeepMind",
         "ok": true,
         "items": 25,
         "error": null,
-        "checked_at": "2026-11-29T17:01:53.236219+00:00",
+        "checked_at": "2026-11-29T23:14:55.804203+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T17:01:53.236219+00:00"
+        "last_ok_at": "2026-11-29T23:14:55.804203+00:00"
       },
       {
         "name": "Hugging Face Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-11-29T17:01:52.035766+00:00",
+        "checked_at": "2026-11-29T23:14:54.647652+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T17:01:52.035766+00:00"
+        "last_ok_at": "2026-11-29T23:14:54.647652+00:00"
       },
       {
         "name": "MIT Technology Review AI",
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-11-29T17:01:58.155300+00:00",
+        "checked_at": "2026-11-29T23:15:01.163691+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T17:01:58.155300+00:00"
+        "last_ok_at": "2026-11-29T23:15:01.163691+00:00"
       },
       {
         "name": "TechCrunch AI",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-11-29T17:01:57.088293+00:00",
+        "checked_at": "2026-11-29T23:14:59.951677+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T17:01:57.088293+00:00"
+        "last_ok_at": "2026-11-29T23:14:59.951677+00:00"
       },
       {
         "name": "The Batch",
         "ok": false,
         "items": 3,
         "error": "403 Client Error: Forbidden for url: https://www.deeplearning.ai/the-batch/",
-        "checked_at": "2026-11-29T17:01:59.224334+00:00",
-        "failed_streak": 23,
+        "checked_at": "2026-11-29T23:15:02.237121+00:00",
+        "failed_streak": 24,
         "last_ok_at": "2026-11-21T22:35:54.317961+00:00"
       },
       {
@@ -3292,35 +3292,35 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-11-29T17:01:56.036716+00:00",
+        "checked_at": "2026-11-29T23:14:58.874649+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T17:01:56.036716+00:00"
+        "last_ok_at": "2026-11-29T23:14:58.874649+00:00"
       },
       {
         "name": "Two Minute Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-11-29T17:01:48.841324+00:00",
+        "checked_at": "2026-11-29T23:14:51.343295+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T17:01:48.841324+00:00"
+        "last_ok_at": "2026-11-29T23:14:51.343295+00:00"
       },
       {
         "name": "World of AI",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-11-29T17:01:50.885336+00:00",
+        "checked_at": "2026-11-29T23:14:53.391503+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T17:01:50.885336+00:00"
+        "last_ok_at": "2026-11-29T23:14:53.391503+00:00"
       }
     ],
     "leaderboards": {
       "ok": 13,
       "failed": 0,
-      "checked_at": "2026-11-29T17:02:09.492477+00:00",
+      "checked_at": "2026-11-29T23:15:12.966439+00:00",
       "failed_streak": 0,
-      "last_ok_at": "2026-11-29T17:02:09.492477+00:00"
+      "last_ok_at": "2026-11-29T23:15:12.966439+00:00"
     }
   }
 }
