@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:15:12.974407+00:00",
+  "generated_at": "2026-11-30T04:21:58.474609+00:00",
   "items": [
     {
       "id": "rss:https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
@@ -475,7 +475,7 @@
       "summary": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 140,
+      "upvotes": 141,
       "arxiv_id": "2611.34051"
     },
     {
@@ -488,7 +488,7 @@
       "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 116,
+      "upvotes": 117,
       "arxiv_id": "2611.34232"
     },
     {
@@ -501,7 +501,7 @@
       "summary": "Establishing effective scaling laws for medical multimodal large language models (MLLMs) remains a persistent and fundamental challenge. Our systematic evaluation shows that existing medical MLLMs tend to underperform frontier general-purpose MLLMs across a range of medical tasks, while scaling model size primarily improves text capabilities rather than multimodal perception, and enabling…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 86,
+      "upvotes": 87,
       "arxiv_id": "2611.34575"
     },
     {
@@ -514,7 +514,7 @@
       "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA) uses keys and values (KV) as memory for…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 83,
+      "upvotes": 85,
       "arxiv_id": "2611.34923"
     },
     {
@@ -579,7 +579,7 @@
       "summary": "In-context learning (ICL) enables foundation models to perform unseen tasks from context without parameter updates. In robotic manipulation, a human video provides the context that specifies how a task should be performed. However, scaling human-video ICL on world-action models (WAMs) faces two challenges: task-level human-robot pairs are not temporally aligned with robot actions, and standard…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 34,
+      "upvotes": 35,
       "arxiv_id": "2611.28732"
     },
     {
@@ -607,6 +607,45 @@
       "kind": "paper",
       "upvotes": 29,
       "arxiv_id": "2611.34290"
+    },
+    {
+      "id": "paper:2611.34852",
+      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
+      "url": "https://huggingface.co/papers/2611.34852",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-11-25T00:00:00+00:00",
+      "summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a report covers and how deeply it explores them. We introduce DRBench Pro, a benchmark that makes structured knowledge…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 28,
+      "arxiv_id": "2611.34852"
+    },
+    {
+      "id": "paper:2611.34907",
+      "title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
+      "url": "https://huggingface.co/papers/2611.34907",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-11-25T00:00:00+00:00",
+      "summary": "Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent systems provide such memory for offline multi-shot generation, yet they read the whole script in advance, plan each shot before generating it, and regenerate failed shots, which a live stream does not…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 26,
+      "arxiv_id": "2611.34907"
+    },
+    {
+      "id": "paper:2611.34693",
+      "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
+      "url": "https://huggingface.co/papers/2611.34693",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-11-25T00:00:00+00:00",
+      "summary": "Interactive world models must generate video continuously while responding promptly to user actions. Real-time throughput alone leaves input latency unresolved: coarse generation blocks delay action updates, and generation after input adds work to the response path. We introduce ShowNow, a fine-grained speculative streaming framework that uses computation available during playback to prepare…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 24,
+      "arxiv_id": "2611.34693"
     },
     {
       "id": "rss:https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
@@ -757,45 +796,6 @@
       "thumbnail": "https://i4.ytimg.com/vi/7n3cZzR0tVE/hqdefault.jpg",
       "kind": "video",
       "channel": "WorldofAI"
-    },
-    {
-      "id": "paper:2611.30844",
-      "title": "DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers",
-      "url": "https://huggingface.co/papers/2611.30844",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-11-23T00:00:00+00:00",
-      "summary": "Diffusion Transformers (DiTs) scale model capacity by increasing both parameter count and computation. Mixture-of-Experts (MoE) variants expand parameter capacity while keeping per-token computation roughly fixed, but still require substantial parameter storage. In this paper, we propose Dynamic Looped MoE DiT (DyLoMo-DiT), which reuses parameters rather than adding them: a weight-shared loop…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 76,
-      "arxiv_id": "2611.30844"
-    },
-    {
-      "id": "paper:2611.31619",
-      "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
-      "url": "https://huggingface.co/papers/2611.31619",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-11-23T00:00:00+00:00",
-      "summary": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a few public leaderboards carry most comparisons, yet none of them states how small a difference its datasets can detect. We call that quantity the resolution of a board and introduce Vernier, a tool that…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 60,
-      "arxiv_id": "2611.31619"
-    },
-    {
-      "id": "paper:2611.31358",
-      "title": "Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation",
-      "url": "https://huggingface.co/papers/2611.31358",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-11-23T00:00:00+00:00",
-      "summary": "Visual creation demands expressive imagery together with precise control over text, layout, and structure. We introduce Nemotron-Labs-VisualCreation, an agentic framework that connects these capabilities through Pixel as Code. Raster images are represented by learned discrete visual tokens, while structured artifacts use explicit programs. A shared generation-and-rendering interface connects…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 56,
-      "arxiv_id": "2611.31358"
     },
     {
       "id": "yt:cUuVObUqbn0",
@@ -1715,7 +1715,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T23:15:12.856113+00:00",
+      "fetched_at": "2026-11-30T04:21:58.390265+00:00",
       "entries": [
         {
           "rank": 1,
@@ -1817,7 +1817,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T23:15:12.858070+00:00",
+      "fetched_at": "2026-11-30T04:21:58.391905+00:00",
       "entries": [
         {
           "rank": 1,
@@ -1919,7 +1919,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T23:15:12.860743+00:00",
+      "fetched_at": "2026-11-30T04:21:58.394186+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2021,7 +2021,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T23:15:12.861521+00:00",
+      "fetched_at": "2026-11-30T04:21:58.394817+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2096,7 +2096,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T23:15:12.886378+00:00",
+      "fetched_at": "2026-11-30T04:21:58.412563+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2198,7 +2198,7 @@
       "note": "Silent-video arena ranking, filtered to open weights.",
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false&open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T23:15:12.912405+00:00",
+      "fetched_at": "2026-11-30T04:21:58.427419+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2273,7 +2273,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/music/leaderboard/instrumental",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T23:15:12.913925+00:00",
+      "fetched_at": "2026-11-30T04:21:58.428453+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2375,7 +2375,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-11-29T23:15:12.930979+00:00",
+      "fetched_at": "2026-11-30T04:21:58.440514+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2477,7 +2477,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models?weights=open",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-11-29T23:15:12.940511+00:00",
+      "fetched_at": "2026-11-30T04:21:58.447167+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2579,7 +2579,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T23:15:12.948736+00:00",
+      "fetched_at": "2026-11-30T04:21:58.453469+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2681,7 +2681,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T23:15:12.951678+00:00",
+      "fetched_at": "2026-11-30T04:21:58.455882+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2783,7 +2783,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T23:15:12.958944+00:00",
+      "fetched_at": "2026-11-30T04:21:58.461819+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2854,8 +2854,8 @@
           "creator": "Fish Audio",
           "score": 1280.0,
           "meta": "Oct 2026 · $15.00 /1M chars",
-          "previous_rank": 9,
-          "rank_delta": 1
+          "previous_rank": 8,
+          "rank_delta": 0
         },
         {
           "rank": 9,
@@ -2863,8 +2863,8 @@
           "creator": "Smallest.ai",
           "score": 1279.0,
           "meta": "Oct 2026 · $19.50 /1M chars",
-          "previous_rank": 8,
-          "rank_delta": -1
+          "previous_rank": 9,
+          "rank_delta": 0
         },
         {
           "rank": 10,
@@ -2885,7 +2885,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-11-29T23:15:12.960905+00:00",
+      "fetched_at": "2026-11-30T04:21:58.463328+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3202,89 +3202,89 @@
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-11-29T23:14:49.305498+00:00",
+        "checked_at": "2026-11-30T04:21:34.477457+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T23:14:49.305498+00:00"
+        "last_ok_at": "2026-11-30T04:21:34.477457+00:00"
       },
       {
         "name": "AI Search",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-11-29T23:14:48.280751+00:00",
+        "checked_at": "2026-11-30T04:21:33.413267+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T23:14:48.280751+00:00"
+        "last_ok_at": "2026-11-30T04:21:33.413267+00:00"
       },
       {
         "name": "Bijan Bowen",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-11-29T23:14:52.360762+00:00",
+        "checked_at": "2026-11-30T04:21:37.523705+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T23:14:52.360762+00:00"
+        "last_ok_at": "2026-11-30T04:21:37.523705+00:00"
       },
       {
         "name": "Fireship",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-11-29T23:14:50.326438+00:00",
+        "checked_at": "2026-11-30T04:21:35.493139+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T23:14:50.326438+00:00"
+        "last_ok_at": "2026-11-30T04:21:35.493139+00:00"
       },
       {
         "name": "Google AI Blog",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-11-29T23:14:57.058758+00:00",
+        "checked_at": "2026-11-30T04:21:42.386260+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T23:14:57.058758+00:00"
+        "last_ok_at": "2026-11-30T04:21:42.386260+00:00"
       },
       {
         "name": "Google DeepMind",
         "ok": true,
         "items": 25,
         "error": null,
-        "checked_at": "2026-11-29T23:14:55.804203+00:00",
+        "checked_at": "2026-11-30T04:21:41.109074+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T23:14:55.804203+00:00"
+        "last_ok_at": "2026-11-30T04:21:41.109074+00:00"
       },
       {
         "name": "Hugging Face Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-11-29T23:14:54.647652+00:00",
+        "checked_at": "2026-11-30T04:21:39.811245+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T23:14:54.647652+00:00"
+        "last_ok_at": "2026-11-30T04:21:39.811245+00:00"
       },
       {
         "name": "MIT Technology Review AI",
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-11-29T23:15:01.163691+00:00",
+        "checked_at": "2026-11-30T04:21:46.098286+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T23:15:01.163691+00:00"
+        "last_ok_at": "2026-11-30T04:21:46.098286+00:00"
       },
       {
         "name": "TechCrunch AI",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-11-29T23:14:59.951677+00:00",
+        "checked_at": "2026-11-30T04:21:45.050611+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T23:14:59.951677+00:00"
+        "last_ok_at": "2026-11-30T04:21:45.050611+00:00"
       },
       {
         "name": "The Batch",
         "ok": false,
         "items": 3,
         "error": "403 Client Error: Forbidden for url: https://www.deeplearning.ai/the-batch/",
-        "checked_at": "2026-11-29T23:15:02.237121+00:00",
-        "failed_streak": 24,
+        "checked_at": "2026-11-30T04:21:47.194963+00:00",
+        "failed_streak": 25,
         "last_ok_at": "2026-11-21T22:35:54.317961+00:00"
       },
       {
@@ -3292,35 +3292,35 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-11-29T23:14:58.874649+00:00",
+        "checked_at": "2026-11-30T04:21:43.983646+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T23:14:58.874649+00:00"
+        "last_ok_at": "2026-11-30T04:21:43.983646+00:00"
       },
       {
         "name": "Two Minute Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-11-29T23:14:51.343295+00:00",
+        "checked_at": "2026-11-30T04:21:36.504534+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T23:14:51.343295+00:00"
+        "last_ok_at": "2026-11-30T04:21:36.504534+00:00"
       },
       {
         "name": "World of AI",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-11-29T23:14:53.391503+00:00",
+        "checked_at": "2026-11-30T04:21:38.658367+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-11-29T23:14:53.391503+00:00"
+        "last_ok_at": "2026-11-30T04:21:38.658367+00:00"
       }
     ],
     "leaderboards": {
       "ok": 13,
       "failed": 0,
-      "checked_at": "2026-11-29T23:15:12.966439+00:00",
+      "checked_at": "2026-11-30T04:21:58.469037+00:00",
       "failed_streak": 0,
-      "last_ok_at": "2026-11-29T23:15:12.966439+00:00"
+      "last_ok_at": "2026-11-30T04:21:58.469037+00:00"
     }
   }
 }
