@@ -1,7 +1,384 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T06:18:26.115301+00:00",
+  "generated_at": "2026-12-02T03:13:57.906485+00:00",
   "items": [
+    {
+      "id": "yt:Mz3Gb_3kvIE",
+      "title": "Amazon Just Released a FRONTIER Open Model – Ergo First Test!",
+      "url": "https://www.youtube.com/watch?v=Mz3Gb_3kvIE",
+      "source": "Bijan Bowen",
+      "category": "videos",
+      "published": "2026-12-02T01:17:27+00:00",
+      "summary": "Timestamps: 00:00 - Intro 01:01 - First Look 02:14 - Technical Look 03:12 - Test Setup Info 05:22 - Browser OS Test 10:04 - C++ Skate Game Test 13:30 - Subway FPS Test 18:25 - Pool Party Test 21:30 - 3D Model Test 23:40 - Bowling Horror Game Test 26:24 - Rust Word Editor Test 29:47 - Results…",
+      "thumbnail": "https://i2.ytimg.com/vi/Mz3Gb_3kvIE/hqdefault.jpg",
+      "kind": "video",
+      "channel": "Bijan Bowen"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-01T23:45:58+00:00",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-01T23:25:16+00:00",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-01T21:31:12+00:00",
+      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-01T21:21:29+00:00",
+      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+      "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2026-12-01T21:12:55+00:00",
+      "summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding model and it rivals systems six times its size appeared…",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-01T20:50:04+00:00",
+      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+      "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
+      "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2026-12-01T20:36:00+00:00",
+      "summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR for generative AI features. New AI reports cover YouTube, Instagram…",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/10/google_synthid.png",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+      "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
+      "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2026-12-01T20:34:41+00:00",
+      "summary": "Amazon is pitching its new open-weight model, Ergo, as a US answer to China's leading open models, such as Kimi K3.1 Pro. According to Amazon, Ergo leads US open-weight models on coding benchmarks such as DeepSWE (74.2 percent) and FrontierSWE v2 (31.5 percent), but trails the top Chinese models…",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-01T20:16:23+00:00",
+      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-01T20:11:18+00:00",
+      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+      "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+      "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2026-12-01T19:57:20+00:00",
+      "summary": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the sand\" and wants to use the UK's G20 presidency to push for an…",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe.png",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-01T18:59:25+00:00",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+      "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+      "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2026-12-01T18:19:21+00:00",
+      "summary": "Google wants to turn Search into a personal AI agent starting in 2027, according to an internal strategy paper. Beyond research, the agent would send emails, shop, and call businesses. That would require tightly linking services such as Search, Gemini, Chrome, and Workspace and would leave open…",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/google_ai_agents.png",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-01T17:45:00+00:00",
+      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-01T17:15:52+00:00",
+      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+      "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+      "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2026-12-01T17:08:05+00:00",
+      "summary": "Nvidia announced the Nemotron 4 model family at GTC, designed for long-running code and knowledge agents. The multimodal models are supposed to deliver up to five times higher throughput while staying fast even as context windows grow. Nemotron 4 Super, the first variant, is set to ship in early…",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "category": "news",
+      "published": "2026-12-01T17:01:46+00:00",
+      "summary": "",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "category": "news",
+      "published": "2026-12-01T16:58:29+00:00",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "thumbnail": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-01T16:01:24+00:00",
+      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/",
+      "title": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
+      "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2026-12-01T16:01:18+00:00",
+      "summary": "GITEX GLOBAL runs December 7 through 11 in Dubai, bringing together more than 6,000 exhibitors and around 200,000 industry visitors. US giants like Microsoft and Nvidia will share floor space with China's Huawei and Chinese robotics manufacturers, a geopolitical coexistence that's become rare at…",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-GLOBAL-show-floor.jpg",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-01T15:10:22+00:00",
+      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source": "MIT Technology Review AI",
+      "category": "news",
+      "published": "2026-12-01T15:00:00+00:00",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and…",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?w=840",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-01T14:00:00+00:00",
+      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+      "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+      "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2026-12-01T13:29:36+00:00",
+      "summary": "OpenAI is reportedly struggling to close its $20 billion funding round as investors hesitate after Anthropic's record $100 billion IPO. Its target valuation dropped from $1.4 trillion to $1.25 trillion, and the deadline was extended. Meanwhile, OpenAI reportedly spends $13.5 billion a quarter…",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/10/openai_anthropic.png",
+      "kind": "article"
+    },
+    {
+      "id": "yt:H131dcx9aJQ",
+      "title": "MiniMax M3.1 Flash Is VERY Good – Is THIS the BEST Flash Model?",
+      "url": "https://www.youtube.com/watch?v=H131dcx9aJQ",
+      "source": "Bijan Bowen",
+      "category": "videos",
+      "published": "2026-12-01T13:23:36+00:00",
+      "summary": "MiniMax M Plan: https://platform.minimax.io/subscribe/token-plan MiniMax Platform:https://platform.minimax.io API Documentation: https://platform.minimax.io/docs/guides/text-generation Timestamps: 00:00 - Intro 01:19 - First Look 01:46 - Open Weights Mention 02:10 - Technical Look 03:00 - Browser…",
+      "thumbnail": "https://i1.ytimg.com/vi/H131dcx9aJQ/hqdefault.jpg",
+      "kind": "video",
+      "channel": "Bijan Bowen"
+    },
+    {
+      "id": "rss:https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "source": "MIT Technology Review AI",
+      "category": "news",
+      "published": "2026-12-01T13:00:00+00:00",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities…",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+      "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+      "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2026-12-01T12:31:34+00:00",
+      "summary": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year. The chipmaker says the hardware matches the compute density of an Earth-based rack while taking up a third of the space. But lenders are pushing…",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/Nvidia-SpaceX-title-scaled.png",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2026-12-01T12:28:12+00:00",
+      "summary": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. The article Codex gains browser and desktop control, letting it build and test web apps autonomously appeared first on The Decoder .",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_3x.png",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "source": "MIT Technology Review AI",
+      "category": "news",
+      "published": "2026-12-01T12:00:00+00:00",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than…",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?w=840",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source": "MIT Technology Review AI",
+      "category": "news",
+      "published": "2026-12-01T10:25:16+00:00",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in…",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-01T08:30:00+00:00",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "yt:ZlJ_oq47eXg",
+      "title": "Claude 6 DELAYED?! Qwen 4 35B, Grok 4.8 Preview, Google’s AI Takeover & Opus 5.6 Nerf! AI NEWS",
+      "url": "https://www.youtube.com/watch?v=ZlJ_oq47eXg",
+      "source": "World of AI",
+      "category": "videos",
+      "published": "2026-12-01T07:15:37+00:00",
+      "summary": "Tell Dex what you want next and get a short list of AI engineering roles that actually fit, free for engineers: https://meetdex.link/worldofai-1 Check out my friend's new channel, HumanMD: https://www.youtube.com/@hoomanmd Today was an absolutely insane day in the world of AI! Anthropic is delaying…",
+      "thumbnail": "https://i3.ytimg.com/vi/ZlJ_oq47eXg/hqdefault.jpg",
+      "kind": "video",
+      "channel": "WorldofAI"
+    },
     {
       "id": "rss:https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
       "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
@@ -37,46 +414,13 @@
       "kind": "article"
     },
     {
-      "id": "rss:https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
-      "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
-      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-11-30T20:00:35+00:00",
-      "summary": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand computing capacity to more than 10 GW and launch its first…",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
-      "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
-      "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-11-30T19:38:08+00:00",
-      "summary": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds. Sam Altman, Greg Brockman, and OpenAI say they would rather forgo superintelligence \"than build it in a way that…",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
-      "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
-      "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-11-30T19:10:31+00:00",
-      "summary": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now. The article Anthropic reportedly used Claude to find a…",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
-      "kind": "article"
-    },
-    {
       "id": "rss:https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
       "title": "AI has helped crack the No. 1 problem in math. What now?",
       "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
       "source": "MIT Technology Review AI",
       "category": "news",
       "published": "2026-11-30T18:19:07+00:00",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most…",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most…",
       "thumbnail": null,
       "kind": "article"
     },
@@ -136,39 +480,6 @@
       "kind": "article"
     },
     {
-      "id": "rss:https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-11-30T15:59:45+00:00",
-      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-11-30T15:45:19+00:00",
-      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-11-30T15:05:53+00:00",
-      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
       "id": "rss:https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
       "title": "We're rolling out a new model training control for Search Services History.",
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
@@ -177,83 +488,6 @@
       "published": "2026-11-30T15:00:00+00:00",
       "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
       "thumbnail": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
-      "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
-      "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-11-30T14:55:18+00:00",
-      "summary": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a…",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
-      "title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
-      "url": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-11-30T14:23:14+00:00",
-      "summary": "After The Atlantic published allegations that his work was AI-generated, the Caine Prize committee investigated and cleared author Simbarashe Kundizeza. The committee didn't rely on AI detection tools like Pangram to reach its conclusion. Instead, the panel examined metadata, timestamps from early…",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/11/pangram_literature.png",
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-11-30T14:23:06+00:00",
-      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-11-30T14:11:43+00:00",
-      "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
-      "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
-      "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-11-30T13:57:13+00:00",
-      "summary": "AWS is launching its own AI office tools for documents, spreadsheets, and presentations. The article Amazon starts rolling out AI office tools in December, betting AI will take over most document work appeared first on The Decoder .",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png",
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
-      "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
-      "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-11-30T13:56:35+00:00",
-      "summary": "Amazon plans to sell its own AI chips directly to other companies to compete with Nvidia, AMD, and Google. The article Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027 appeared first on The Decoder .",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2024/11/annapurna_labs_aws_chip_screenshot.png",
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-11-30T13:47:50+00:00",
-      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-      "thumbnail": null,
       "kind": "article"
     },
     {
@@ -303,70 +537,69 @@
       "channel": "WorldofAI"
     },
     {
-      "id": "rss:https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-11-29T21:54:57+00:00",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "id": "paper:2611.40972",
+      "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+      "url": "https://huggingface.co/papers/2611.40972",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-11-30T00:00:00+00:00",
+      "summary": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes. A complementary capability is still underexplored: whether a model can continuously monitor a causal driving video stream and issue a calibrated alert when a user-specified…",
       "thumbnail": null,
-      "kind": "article"
+      "kind": "paper",
+      "upvotes": 56,
+      "arxiv_id": "2611.40972"
     },
     {
-      "id": "rss:https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-11-29T21:29:31+00:00",
-      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "id": "paper:2611.41909",
+      "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+      "url": "https://huggingface.co/papers/2611.41909",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-11-30T00:00:00+00:00",
+      "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework…",
       "thumbnail": null,
-      "kind": "article"
+      "kind": "paper",
+      "upvotes": 54,
+      "arxiv_id": "2611.41909"
     },
     {
-      "id": "rss:https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-11-29T15:36:00+00:00",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "id": "paper:2611.40933",
+      "title": "LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant",
+      "url": "https://huggingface.co/papers/2611.40933",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-11-30T00:00:00+00:00",
+      "summary": "Streaming video assistants must follow ongoing user tasks and decide whether, when, and what to report as events unfold. These requirements differ from the query-driven generation paradigm of conventional vision-language models (VLMs), and recent approaches increasingly develop this capability through specialized streaming training. We revisit this trend and ask how far general-purpose VLMs can…",
       "thumbnail": null,
-      "kind": "article"
+      "kind": "paper",
+      "upvotes": 40,
+      "arxiv_id": "2611.40933"
     },
     {
-      "id": "rss:https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
-      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
-      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-11-29T14:00:22+00:00",
-      "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous…",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/11/nagel_ai_consciousness.png",
-      "kind": "article"
+      "id": "paper:2611.40926",
+      "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+      "url": "https://huggingface.co/papers/2611.40926",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-11-30T00:00:00+00:00",
+      "summary": "We introduce Youtu-VL 2.0, a native multimodal Mixture-of-Experts architecture, and pre-train Youtu-VL2.0-32B-A4B-Base on this design. Visual features from a Qwen3-VL vision transformer enter a shared autoregressive decoder that interleaves KDA and gated DSA layers at a 3:1 ratio. The backbone pairs fixed-size recurrent states with sparsely attended, latent-compressed key-value caches, and…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 39,
+      "arxiv_id": "2611.40926"
     },
     {
-      "id": "rss:https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
-      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
-      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-11-29T12:37:38+00:00",
-      "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd…",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
-      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
-      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-11-29T11:12:57+00:00",
-      "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend…",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
-      "kind": "article"
+      "id": "paper:2611.41506",
+      "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+      "url": "https://huggingface.co/papers/2611.41506",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-11-30T00:00:00+00:00",
+      "summary": "Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling. However, these approaches depend on an external representation model. We investigate whether diffusion transformers (DiTs) themselves can provide supervision for learning better latent spaces through VAE tuning. Prior work has shown that classifier-free guidance…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 34,
+      "arxiv_id": "2611.41506"
     },
     {
       "id": "yt:jANWHIfoXFE",
@@ -393,37 +626,17 @@
       "channel": "AI Search"
     },
     {
-      "id": "rss:https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-11-28T20:45:00+00:00",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "id": "paper:2611.39858",
+      "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model",
+      "url": "https://huggingface.co/papers/2611.39858",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-11-29T00:00:00+00:00",
+      "summary": "Weight-space programming (WSP) asks a frontier language model to improve another network by editing its weights directly, with no gradients and no training loop. Its headline demonstration raised a small language model's math score several-fold, but the gain came mostly from removing reasoning loops. We test what the idea can and cannot do on a harder target: a vision-language model on six…",
       "thumbnail": null,
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-11-28T17:46:47+00:00",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-11-28T14:00:00+00:00",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "thumbnail": null,
-      "kind": "article"
+      "kind": "paper",
+      "upvotes": 36,
+      "arxiv_id": "2611.39858"
     },
     {
       "id": "yt:xku8pGsNpdA",
@@ -447,7 +660,7 @@
       "summary": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-ended, subjective nature of player experience. We introduce AAAWorld, a…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 24,
+      "upvotes": 107,
       "arxiv_id": "2611.38800"
     },
     {
@@ -499,19 +712,6 @@
       "channel": "AI Search"
     },
     {
-      "id": "paper:2611.37375",
-      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
-      "url": "https://huggingface.co/papers/2611.37375",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-11-27T00:00:00+00:00",
-      "summary": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 48,
-      "arxiv_id": "2611.37375"
-    },
-    {
       "id": "paper:2611.38132",
       "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
       "url": "https://huggingface.co/papers/2611.38132",
@@ -521,8 +721,21 @@
       "summary": "As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrieving useful skills from large repositories has become essential. However, existing skill search methods primarily rely on the initial user request, overlooking the evolving capability needs that arise as agents execute tasks. To address this limitation, we introduce Skill-Venus, an…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 36,
+      "upvotes": 78,
       "arxiv_id": "2611.38132"
+    },
+    {
+      "id": "paper:2611.37452",
+      "title": "When Does Temporal Grounding Help Video Reasoning?",
+      "url": "https://huggingface.co/papers/2611.37452",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-11-27T00:00:00+00:00",
+      "summary": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance. We study this by introducing ReliaNeedle, a controlled needle-in-a-haystack benchmark whose…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 72,
+      "arxiv_id": "2611.37452"
     },
     {
       "id": "paper:2611.37932",
@@ -534,34 +747,8 @@
       "summary": "World models simulate how environments evolve under actions and physical conditions. Existing video models capture rich appearance and motion priors, but implicit scene states limit direct control over the objects and physical properties that determine an interaction. We present Mundo, a customizable world model that represents objects and their physical properties in an editable, executable…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 34,
+      "upvotes": 43,
       "arxiv_id": "2611.37932"
-    },
-    {
-      "id": "paper:2611.36826",
-      "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
-      "url": "https://huggingface.co/papers/2611.36826",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-11-27T00:00:00+00:00",
-      "summary": "On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expectation that more information yields better supervision. Unlike supervised fine-tuning, however, OPD updates the student's sampled tokens rather than the teacher's answer. We uncover…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 32,
-      "arxiv_id": "2611.36826"
-    },
-    {
-      "id": "paper:2611.37943",
-      "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
-      "url": "https://huggingface.co/papers/2611.37943",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-11-27T00:00:00+00:00",
-      "summary": "Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) with trajectory-level rewards. However, even successful trajectories can contain redundant actions…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 28,
-      "arxiv_id": "2611.37943"
     },
     {
       "id": "paper:2611.37432",
@@ -573,32 +760,34 @@
       "summary": "We introduce Memory Transformer (MeT), a novel method for native visual memory modeling that opens a new scaling dimension for vision Transformers. Its hierarchical memory maintains recurrent states updated from spatial features and returned through residual readouts, making persistent context an intrinsic part of the representation hierarchy. A separate hidden-state width controls memory…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 27,
+      "upvotes": 41,
       "arxiv_id": "2611.37432"
     },
     {
-      "id": "paper:2611.37561",
-      "title": "DMTP: A Better First Token for Block Drafting via MTP",
-      "url": "https://huggingface.co/papers/2611.37561",
+      "id": "paper:2611.38268",
+      "title": "PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning",
+      "url": "https://huggingface.co/papers/2611.38268",
       "source": "Hugging Face Papers",
       "category": "papers",
       "published": "2026-11-27T00:00:00+00:00",
-      "summary": "Speculative decoding accelerates Large Language Model (LLM) inference by verifying lightweight draft proposals in parallel. Parallel block drafters such as DFlash generate multiple candidates in a single pass, yet strict left-to-right verification discards the entire block whenever the first candidate is rejected. Conversely, native Multi-Token Prediction (MTP) modules trained alongside the…",
+      "summary": "Physical intelligence, the understanding of the physical world necessary for acting within it, requires a model grounded in an \"Aristotelian\" world of observable consequences, rather than only a \"Platonic\" world of abstract representations. Such a world model must simulate how actions change the world by reasoning about conceptual (e.g., what happens) and perceptual information (e.g., what it…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 25,
-      "arxiv_id": "2611.37561"
+      "upvotes": 38,
+      "arxiv_id": "2611.38268"
     },
     {
-      "id": "rss:https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-11-26T20:03:54+00:00",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "id": "paper:2611.37943",
+      "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+      "url": "https://huggingface.co/papers/2611.37943",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-11-27T00:00:00+00:00",
+      "summary": "Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) with trajectory-level rewards. However, even successful trajectories can contain redundant actions…",
       "thumbnail": null,
-      "kind": "article"
+      "kind": "paper",
+      "upvotes": 31,
+      "arxiv_id": "2611.37943"
     },
     {
       "id": "yt:xvlGKR2uoV0",
@@ -613,17 +802,6 @@
       "channel": "Bijan Bowen"
     },
     {
-      "id": "rss:https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-11-26T16:00:00+00:00",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
       "id": "yt:rsBYH09bR30",
       "title": "Claude 6.0 LEAKED?! AI Quantum Scares, HUGE Gemini Breakthrough, Gemini Bots & MORE! AI NEWS",
       "url": "https://www.youtube.com/watch?v=rsBYH09bR30",
@@ -636,54 +814,30 @@
       "channel": "WorldofAI"
     },
     {
-      "id": "paper:2611.36088",
-      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
-      "url": "https://huggingface.co/papers/2611.36088",
+      "id": "paper:2611.36464",
+      "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+      "url": "https://huggingface.co/papers/2611.36464",
       "source": "Hugging Face Papers",
       "category": "papers",
       "published": "2026-11-26T00:00:00+00:00",
-      "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories…",
+      "summary": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce EmbodiedExploreGym, a configurable 3D interactive environment built on UnrealZoo for…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 61,
-      "arxiv_id": "2611.36088"
+      "upvotes": 83,
+      "arxiv_id": "2611.36464"
     },
     {
-      "id": "paper:2611.34703",
-      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
-      "url": "https://huggingface.co/papers/2611.34703",
+      "id": "paper:2611.36517",
+      "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+      "url": "https://huggingface.co/papers/2611.36517",
       "source": "Hugging Face Papers",
       "category": "papers",
       "published": "2026-11-26T00:00:00+00:00",
-      "summary": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual…",
+      "summary": "Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in real time, and pursue complex objectives over extended temporal horizons. While recent game agents have demonstrated promising capabilities in small-scale games and isolated segments of AAA titles, sustained gameplay remains…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 40,
-      "arxiv_id": "2611.34703"
-    },
-    {
-      "id": "paper:2611.36564",
-      "title": "LEAP: Lean as Policy for Verifiable Robot Control",
-      "url": "https://huggingface.co/papers/2611.36564",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-11-26T00:00:00+00:00",
-      "summary": "A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human teleoperation each generate a single action whose validity is found only by running it on the robot. We argue for the opposite order: first define all valid actions, then choose one…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 26,
-      "arxiv_id": "2611.36564"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-11-25T22:44:32+00:00",
-      "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-      "thumbnail": null,
-      "kind": "article"
+      "upvotes": 30,
+      "arxiv_id": "2611.36517"
     },
     {
       "id": "yt:Jatwf_XOncE",
@@ -731,58 +885,6 @@
       "thumbnail": "https://i2.ytimg.com/vi/IO9ce7ubAJ8/hqdefault.jpg",
       "kind": "video",
       "channel": "WorldofAI"
-    },
-    {
-      "id": "paper:2611.35081",
-      "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
-      "url": "https://huggingface.co/papers/2611.35081",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-11-25T00:00:00+00:00",
-      "summary": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 110,
-      "arxiv_id": "2611.35081"
-    },
-    {
-      "id": "paper:2611.34646",
-      "title": "REE: A Scientific Research Entrance Exam for AI Agents",
-      "url": "https://huggingface.co/papers/2611.34646",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-11-25T00:00:00+00:00",
-      "summary": "Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems and measure improvements over established scientific methods. We introduce REE (Research Entrance Exam), a benchmark…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 35,
-      "arxiv_id": "2611.34646"
-    },
-    {
-      "id": "paper:2611.34043",
-      "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
-      "url": "https://huggingface.co/papers/2611.34043",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-11-25T00:00:00+00:00",
-      "summary": "A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation, and {S}elective {E}xperience {R}eplay), a composite reinforcement learning framework that turns assisted practice into autonomous control. During wake, GPTDAgger monitors…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 30,
-      "arxiv_id": "2611.34043"
-    },
-    {
-      "id": "paper:2611.34821",
-      "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
-      "url": "https://huggingface.co/papers/2611.34821",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-11-25T00:00:00+00:00",
-      "summary": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound parameter revisit with other design choices, e.g., network shape and residual…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 21,
-      "arxiv_id": "2611.34821"
     },
     {
       "id": "rss:https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
@@ -960,17 +1062,6 @@
       "channel": "Fireship"
     },
     {
-      "id": "rss:https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-      "title": "The most misunderstood graph in AI just got a major update",
-      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-      "source": "MIT Technology Review AI",
-      "category": "news",
-      "published": "2026-11-20T18:15:15+00:00",
-      "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. The report is an update to the organization’s…",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
       "id": "yt:6NT9TsT6iMc",
       "title": "Google ACHIEVED RSI?! New Stealth Model BEATS Fable 5.2, Anthropic Post IPO, Genie 4 & MORE! AI NEWS",
       "url": "https://www.youtube.com/watch?v=6NT9TsT6iMc",
@@ -1133,28 +1224,6 @@
       "kind": "article"
     },
     {
-      "id": "rss:https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-      "title": "The AI Hype Index: AI is everywhere",
-      "url": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-      "source": "MIT Technology Review AI",
-      "category": "news",
-      "published": "2026-11-18T14:42:44+00:00",
-      "summary": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two people heaving an AI-powered humanoid robot up the stairs to clean someone’s rooms. Go…",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-      "title": "This smell startup says its AI nose is as good as a human’s",
-      "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-      "source": "MIT Technology Review AI",
-      "category": "news",
-      "published": "2026-11-18T10:20:30+00:00",
-      "summary": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes—“nutty,” “peachy,” “marine”—are cross-referenced with a chemical analysis to create a rich set of training data for what AI…",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Copy-of-Copy-of-BH1_6183_Ben_Hider_250430.jpg?w=840",
-      "kind": "article"
-    },
-    {
       "id": "yt:q8iHsdzd94U",
       "title": "Claude Fable 5.5 or Opus 5.6?! GPT-6.2 Astra & Sol, Gemini 4 Neon TODAY! & Microsoft MAI! AI NEWS",
       "url": "https://www.youtube.com/watch?v=q8iHsdzd94U",
@@ -1187,17 +1256,6 @@
       "published": "2026-11-17T17:00:00+00:00",
       "summary": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
       "thumbnail": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.max-600x600.format-webp.webp",
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://www.technologyreview.com/2026/11/17/1148203/research-reports/",
-      "title": "Research Reports",
-      "url": "https://www.technologyreview.com/2026/11/17/1148203/research-reports/",
-      "source": "MIT Technology Review AI",
-      "category": "news",
-      "published": "2026-11-17T14:39:46+00:00",
-      "summary": "To access a report, click on the corresponding image below.",
-      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Screenshot-2026-11-09-at-3.15.07-PM-edited.png",
       "kind": "article"
     },
     {
@@ -1258,18 +1316,6 @@
       "summary": "tbd",
       "thumbnail": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Ask_Maps_November_herosocial.max-600x600.format-webp.webp",
       "kind": "article"
-    },
-    {
-      "id": "yt:5vPXJiy83Sg",
-      "title": "Qwen 4 Max IS OUT! BEST Chinese AI Model EVER?! (Fully Tested)",
-      "url": "https://www.youtube.com/watch?v=5vPXJiy83Sg",
-      "source": "World of AI",
-      "category": "videos",
-      "published": "2026-11-16T05:59:39+00:00",
-      "summary": "Build 3D games and apps with Astra and Opus 5.5 on Abacus AI SuperComputer!: https://supercomputer.abacus.ai/ Alibaba has officially released Qwen4-Max, its latest flagship AI model featuring advanced reasoning, multimodal capabilities, a massive 1 MILLION token context window, and powerful agentic…",
-      "thumbnail": "https://i2.ytimg.com/vi/5vPXJiy83Sg/hqdefault.jpg",
-      "kind": "video",
-      "channel": "WorldofAI"
     },
     {
       "id": "yt:woWo80dPkVk",
@@ -1749,7 +1795,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing",
       "score_label": "Elo",
-      "fetched_at": "2026-12-01T06:18:26.000351+00:00",
+      "fetched_at": "2026-12-02T03:13:57.758071+00:00",
       "entries": [
         {
           "rank": 1,
@@ -1851,7 +1897,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-01T06:18:26.002319+00:00",
+      "fetched_at": "2026-12-02T03:13:57.760451+00:00",
       "entries": [
         {
           "rank": 1,
@@ -1953,7 +1999,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
       "score_label": "Elo",
-      "fetched_at": "2026-12-01T06:18:26.005080+00:00",
+      "fetched_at": "2026-12-02T03:13:57.764248+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2055,7 +2101,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-01T06:18:26.005877+00:00",
+      "fetched_at": "2026-12-02T03:13:57.765342+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2130,7 +2176,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false",
       "score_label": "Elo",
-      "fetched_at": "2026-12-01T06:18:26.031119+00:00",
+      "fetched_at": "2026-12-02T03:13:57.797325+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2232,7 +2278,7 @@
       "note": "Silent-video arena ranking, filtered to open weights.",
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false&open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-01T06:18:26.055878+00:00",
+      "fetched_at": "2026-12-02T03:13:57.831410+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2307,7 +2353,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/music/leaderboard/instrumental",
       "score_label": "Elo",
-      "fetched_at": "2026-12-01T06:18:26.057250+00:00",
+      "fetched_at": "2026-12-02T03:13:57.833078+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2409,7 +2455,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-01T06:18:26.072667+00:00",
+      "fetched_at": "2026-12-02T03:13:57.851595+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2511,7 +2557,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models?weights=open",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-01T06:18:26.081728+00:00",
+      "fetched_at": "2026-12-02T03:13:57.864745+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2524,84 +2570,83 @@
         },
         {
           "rank": 2,
+          "name": "Amazon Ergo",
+          "creator": "Amazon",
+          "score": 38.0,
+          "meta": "1M ctx",
+          "previous_rank": null
+        },
+        {
+          "rank": 3,
           "name": "Tencent Hy4",
           "creator": "Tencent",
           "score": 35.0,
           "meta": "1M ctx",
           "previous_rank": 2,
-          "rank_delta": 0
+          "rank_delta": -1
         },
         {
-          "rank": 3,
+          "rank": 4,
           "name": "DeepSeek V4.1 Flash 1017 Max",
           "creator": "DeepSeek",
           "score": 32.0,
           "meta": "1M ctx",
           "previous_rank": 3,
-          "rank_delta": 0
+          "rank_delta": -1
         },
         {
-          "rank": 4,
+          "rank": 5,
           "name": "GLM-5.3 Max",
           "creator": "Z AI",
           "score": 32.0,
           "meta": "1M ctx",
           "previous_rank": 4,
-          "rank_delta": 0
+          "rank_delta": -1
         },
         {
-          "rank": 5,
+          "rank": 6,
           "name": "ERNIE 5.5 Flash Preview",
           "creator": "Baidu",
           "score": 31.0,
           "meta": "1M ctx",
           "previous_rank": 5,
-          "rank_delta": 0
+          "rank_delta": -1
         },
         {
-          "rank": 6,
+          "rank": 7,
           "name": "Inkling 2 Small",
           "creator": "Thinking Machines",
           "score": 31.0,
           "meta": "1M ctx",
           "previous_rank": 6,
-          "rank_delta": 0
+          "rank_delta": -1
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "MiMo-V2.6-Pro",
           "creator": "Xiaomi",
           "score": 30.0,
           "meta": "1M ctx",
           "previous_rank": 7,
-          "rank_delta": 0
+          "rank_delta": -1
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "Ling 3.1 Flash 1019",
           "creator": "InclusionAI",
           "score": 30.0,
           "meta": "1M ctx",
           "previous_rank": 8,
-          "rank_delta": 0
+          "rank_delta": -1
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "MiniMax-M3.1-Flash",
           "creator": "MiniMax",
           "score": 29.0,
           "meta": "1M ctx",
           "previous_rank": 9,
-          "rank_delta": 0
-        },
-        {
-          "rank": 10,
-          "name": "DeepSeek V4.1 Flash 1017 High",
-          "creator": "DeepSeek",
-          "score": 29.0,
-          "meta": "1M ctx",
-          "previous_rank": 10,
-          "rank_delta": 0
+          "rank_delta": -1
         }
       ]
     },
@@ -2613,7 +2658,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "score_label": "Elo",
-      "fetched_at": "2026-12-01T06:18:26.089579+00:00",
+      "fetched_at": "2026-12-02T03:13:57.873747+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2628,7 +2673,7 @@
           "rank": 2,
           "name": "GPT Image 2.5 Sunburst (max)",
           "creator": "OpenAI",
-          "score": 1230.0,
+          "score": 1228.0,
           "meta": "Sep 2026 · $210.72 /1k imgs",
           "previous_rank": 2,
           "rank_delta": 0
@@ -2646,7 +2691,7 @@
           "rank": 4,
           "name": "MAI-Image-2.7",
           "creator": "Microsoft AI",
-          "score": 1216.0,
+          "score": 1215.0,
           "meta": "Nov 2026 · $34.82 /1k imgs",
           "previous_rank": 4,
           "rank_delta": 0
@@ -2664,7 +2709,7 @@
           "rank": 6,
           "name": "GPT Image 2 (high)",
           "creator": "OpenAI",
-          "score": 1197.0,
+          "score": 1195.0,
           "meta": "Apr 2026 · $211.00 /1k imgs",
           "previous_rank": 6,
           "rank_delta": 0
@@ -2673,7 +2718,7 @@
           "rank": 7,
           "name": "Kling Image 4.0",
           "creator": "KlingAI",
-          "score": 1181.0,
+          "score": 1179.0,
           "meta": "Nov 2026 · $63.00 /1k imgs",
           "previous_rank": 7,
           "rank_delta": 0
@@ -2682,7 +2727,7 @@
           "rank": 8,
           "name": "Nano Banana 2.1",
           "creator": "Google",
-          "score": 1174.0,
+          "score": 1172.0,
           "meta": "Oct 2026 · $33.60 /1k imgs",
           "previous_rank": 8,
           "rank_delta": 0
@@ -2691,7 +2736,7 @@
           "rank": 9,
           "name": "Grok Imagine Image 2.0",
           "creator": "SpaceXAI",
-          "score": 1169.0,
+          "score": 1168.0,
           "meta": "Aug 2026 · $60.00 /1k imgs",
           "previous_rank": 9,
           "rank_delta": 0
@@ -2700,7 +2745,7 @@
           "rank": 10,
           "name": "MAI-Image-2.6",
           "creator": "Microsoft AI",
-          "score": 1166.0,
+          "score": 1167.0,
           "meta": "Aug 2026 · $38.91 /1k imgs",
           "previous_rank": 10,
           "rank_delta": 0
@@ -2715,13 +2760,13 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-01T06:18:26.092697+00:00",
+      "fetched_at": "2026-12-02T03:13:57.877189+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "Ming-Image-0.2-Design",
           "creator": "InclusionAI",
-          "score": 1095.0,
+          "score": 1093.0,
           "meta": "Nov 2026 · Coming soon",
           "previous_rank": 1,
           "rank_delta": 0
@@ -2730,7 +2775,7 @@
           "rank": 2,
           "name": "H3-Image",
           "creator": "MiniMax",
-          "score": 1067.0,
+          "score": 1065.0,
           "meta": "Nov 2026 · $21.79 /1k imgs",
           "previous_rank": 2,
           "rank_delta": 0
@@ -2739,7 +2784,7 @@
           "rank": 3,
           "name": "Qwen-Image-2.1",
           "creator": "Alibaba",
-          "score": 1049.0,
+          "score": 1047.0,
           "meta": "Sep 2026 · No API available",
           "previous_rank": 3,
           "rank_delta": 0
@@ -2748,7 +2793,7 @@
           "rank": 4,
           "name": "FLUX 3 Image Klein",
           "creator": "Black Forest Labs",
-          "score": 1040.0,
+          "score": 1039.0,
           "meta": "Oct 2026 · $9.00 /1k imgs",
           "previous_rank": 4,
           "rank_delta": 0
@@ -2766,7 +2811,7 @@
           "rank": 6,
           "name": "Ideogram 4.0 (Quality)",
           "creator": "Ideogram",
-          "score": 1026.0,
+          "score": 1024.0,
           "meta": "Jun 2026 · $100.00 /1k imgs",
           "previous_rank": 6,
           "rank_delta": 0
@@ -2775,28 +2820,28 @@
           "rank": 7,
           "name": "Ideogram 4.0",
           "creator": "Ideogram",
-          "score": 1003.0,
+          "score": 1002.0,
           "meta": "Jun 2026 · $60.00 /1k imgs",
           "previous_rank": 7,
           "rank_delta": 0
         },
         {
           "rank": 8,
-          "name": "Ming-Image-0.1-Design",
-          "creator": "InclusionAI",
-          "score": 1001.0,
-          "meta": "Sep 2026 · $30.00 /1k imgs",
-          "previous_rank": 8,
-          "rank_delta": 0
-        },
-        {
-          "rank": 9,
           "name": "FLUX.2 [dev]",
           "creator": "Black Forest Labs",
           "score": 1000.0,
           "meta": "Nov 2025 · $12.00 /1k imgs",
           "previous_rank": 9,
-          "rank_delta": 0
+          "rank_delta": 1
+        },
+        {
+          "rank": 9,
+          "name": "Ming-Image-0.1-Design",
+          "creator": "InclusionAI",
+          "score": 1000.0,
+          "meta": "Sep 2026 · $30.00 /1k imgs",
+          "previous_rank": 8,
+          "rank_delta": -1
         },
         {
           "rank": 10,
@@ -2817,13 +2862,13 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
       "score_label": "Elo",
-      "fetched_at": "2026-12-01T06:18:26.100029+00:00",
+      "fetched_at": "2026-12-02T03:13:57.886417+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "Qwen-Audio-3.1-TTS-Plus",
           "creator": "Alibaba",
-          "score": 1349.0,
+          "score": 1348.0,
           "meta": "Sept 2026 · $27.59 /1M chars",
           "previous_rank": 1,
           "rank_delta": 0
@@ -2857,27 +2902,27 @@
         },
         {
           "rank": 5,
-          "name": "Simba 3.5",
-          "creator": "SpeechifyAI",
-          "score": 1298.0,
-          "meta": "Nov 2026 · $6.58 /1M chars",
-          "previous_rank": 5,
-          "rank_delta": 0
-        },
-        {
-          "rank": 6,
           "name": "Sonic 3.6",
           "creator": "Cartesia",
           "score": 1297.0,
           "meta": "Aug 2026 · $49.00 /1M chars",
           "previous_rank": 6,
-          "rank_delta": 0
+          "rank_delta": 1
+        },
+        {
+          "rank": 6,
+          "name": "Simba 3.5",
+          "creator": "SpeechifyAI",
+          "score": 1296.0,
+          "meta": "Nov 2026 · $6.58 /1M chars",
+          "previous_rank": 5,
+          "rank_delta": -1
         },
         {
           "rank": 7,
           "name": "Gemini 3.8 Flash TTS",
           "creator": "Google",
-          "score": 1286.0,
+          "score": 1285.0,
           "meta": "Sept 2026 · $16.49 /1M chars",
           "previous_rank": 7,
           "rank_delta": 0
@@ -2886,7 +2931,7 @@
           "rank": 8,
           "name": "Fish Audio Drama 3",
           "creator": "Fish Audio",
-          "score": 1280.0,
+          "score": 1281.0,
           "meta": "Oct 2026 · $15.00 /1M chars",
           "previous_rank": 8,
           "rank_delta": 0
@@ -2904,7 +2949,7 @@
           "rank": 10,
           "name": "Realtime TTS-2",
           "creator": "Inworld",
-          "score": 1273.0,
+          "score": 1272.0,
           "meta": "Aug 2026 · $20.83 /1M chars",
           "previous_rank": 10,
           "rank_delta": 0
@@ -2919,13 +2964,13 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-01T06:18:26.101940+00:00",
+      "fetched_at": "2026-12-02T03:13:57.888956+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "Fish Audio Drama 3",
           "creator": "Fish Audio",
-          "score": 1280.0,
+          "score": 1281.0,
           "meta": "Oct 2026 · $15.00 /1M chars",
           "previous_rank": 1,
           "rank_delta": 0
@@ -2934,7 +2979,7 @@
           "rank": 2,
           "name": "Fish Audio Drama 3 Preview",
           "creator": "Fish Audio",
-          "score": 1241.0,
+          "score": 1240.0,
           "meta": "Oct 2026 · $15.00 /1M chars",
           "previous_rank": 2,
           "rank_delta": 0
@@ -2943,7 +2988,7 @@
           "rank": 3,
           "name": "Breeze TTS 2",
           "creator": "BreezeBlue",
-          "score": 1231.0,
+          "score": 1230.0,
           "meta": "Aug 2026 · $34.00 /1M chars",
           "previous_rank": 3,
           "rank_delta": 0
@@ -2979,7 +3024,7 @@
           "rank": 7,
           "name": "Step Audio EditX (Mar 2026)",
           "creator": "StepFun",
-          "score": 1101.0,
+          "score": 1100.0,
           "meta": "Feb 2026 · N/A",
           "previous_rank": 7,
           "rank_delta": 0
@@ -2997,7 +3042,7 @@
           "rank": 9,
           "name": "Magpie-Multilingual 357M (Feb 2026)",
           "creator": "NVIDIA",
-          "score": 1064.0,
+          "score": 1063.0,
           "meta": "Feb 2026 · N/A",
           "previous_rank": 9,
           "rank_delta": 0
@@ -3006,7 +3051,7 @@
           "rank": 10,
           "name": "Kokoro 82M v1.0",
           "creator": "Kokoro",
-          "score": 1061.0,
+          "score": 1060.0,
           "meta": "Jan 2025 · $0.65 /1M chars",
           "previous_rank": 10,
           "rank_delta": 0
@@ -3167,12 +3212,12 @@
         "open_winner": {
           "model": "Ming-Image-0.2-Design",
           "developer": "InclusionAI",
-          "score": "1095",
+          "score": "1093",
           "released": "Nov 2026"
         },
         "runner_up": {
           "model": "GPT Image 2.5 Sunburst (max)",
-          "score": "1230"
+          "score": "1228"
         }
       },
       {
@@ -3213,13 +3258,13 @@
         "closed_winner": {
           "model": "Qwen-Audio-3.1-TTS-Plus",
           "developer": "Alibaba",
-          "score": "1349",
+          "score": "1348",
           "released": "Sept 2026"
         },
         "open_winner": {
           "model": "Fish Audio Drama 3",
           "developer": "Fish Audio",
-          "score": "1280",
+          "score": "1281",
           "released": "Oct 2026"
         },
         "runner_up": {
@@ -3236,89 +3281,89 @@
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-01T06:18:00.918324+00:00",
+        "checked_at": "2026-12-02T03:13:34.122415+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-01T06:18:00.918324+00:00"
+        "last_ok_at": "2026-12-02T03:13:34.122415+00:00"
       },
       {
         "name": "AI Search",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-01T06:17:59.883247+00:00",
+        "checked_at": "2026-12-02T03:13:33.093849+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-01T06:17:59.883247+00:00"
+        "last_ok_at": "2026-12-02T03:13:33.093849+00:00"
       },
       {
         "name": "Bijan Bowen",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-01T06:18:03.996648+00:00",
+        "checked_at": "2026-12-02T03:13:37.250527+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-01T06:18:03.996648+00:00"
+        "last_ok_at": "2026-12-02T03:13:37.250527+00:00"
       },
       {
         "name": "Fireship",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-01T06:18:01.942763+00:00",
+        "checked_at": "2026-12-02T03:13:35.141820+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-01T06:18:01.942763+00:00"
+        "last_ok_at": "2026-12-02T03:13:35.141820+00:00"
       },
       {
         "name": "Google AI Blog",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-01T06:18:08.754470+00:00",
+        "checked_at": "2026-12-02T03:13:41.886063+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-01T06:18:08.754470+00:00"
+        "last_ok_at": "2026-12-02T03:13:41.886063+00:00"
       },
       {
         "name": "Google DeepMind",
         "ok": true,
         "items": 25,
         "error": null,
-        "checked_at": "2026-12-01T06:18:07.501243+00:00",
+        "checked_at": "2026-12-02T03:13:40.687781+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-01T06:18:07.501243+00:00"
+        "last_ok_at": "2026-12-02T03:13:40.687781+00:00"
       },
       {
         "name": "Hugging Face Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-01T06:18:06.204384+00:00",
+        "checked_at": "2026-12-02T03:13:39.518539+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-01T06:18:06.204384+00:00"
+        "last_ok_at": "2026-12-02T03:13:39.518539+00:00"
       },
       {
         "name": "MIT Technology Review AI",
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-01T06:18:12.618880+00:00",
+        "checked_at": "2026-12-02T03:13:45.571294+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-01T06:18:12.618880+00:00"
+        "last_ok_at": "2026-12-02T03:13:45.571294+00:00"
       },
       {
         "name": "TechCrunch AI",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-01T06:18:11.478227+00:00",
+        "checked_at": "2026-12-02T03:13:44.480102+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-01T06:18:11.478227+00:00"
+        "last_ok_at": "2026-12-02T03:13:44.480102+00:00"
       },
       {
         "name": "The Batch",
         "ok": false,
         "items": 3,
         "error": "403 Client Error: Forbidden for url: https://www.deeplearning.ai/the-batch/",
-        "checked_at": "2026-12-01T06:18:13.709941+00:00",
-        "failed_streak": 27,
+        "checked_at": "2026-12-02T03:13:46.669676+00:00",
+        "failed_streak": 28,
         "last_ok_at": "2026-11-21T22:35:54.317961+00:00"
       },
       {
@@ -3326,35 +3371,35 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-01T06:18:10.382131+00:00",
+        "checked_at": "2026-12-02T03:13:43.433647+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-01T06:18:10.382131+00:00"
+        "last_ok_at": "2026-12-02T03:13:43.433647+00:00"
       },
       {
         "name": "Two Minute Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-01T06:18:02.972510+00:00",
+        "checked_at": "2026-12-02T03:13:36.162036+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-01T06:18:02.972510+00:00"
+        "last_ok_at": "2026-12-02T03:13:36.162036+00:00"
       },
       {
         "name": "World of AI",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-01T06:18:05.036267+00:00",
+        "checked_at": "2026-12-02T03:13:38.390768+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-01T06:18:05.036267+00:00"
+        "last_ok_at": "2026-12-02T03:13:38.390768+00:00"
       }
     ],
     "leaderboards": {
       "ok": 13,
       "failed": 0,
-      "checked_at": "2026-12-01T06:18:26.107544+00:00",
+      "checked_at": "2026-12-02T03:13:57.895313+00:00",
       "failed_streak": 0,
-      "last_ok_at": "2026-12-01T06:18:26.107544+00:00"
+      "last_ok_at": "2026-12-02T03:13:57.895313+00:00"
     }
   }
 }
