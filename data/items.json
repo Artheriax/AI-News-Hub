@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T21:44:54.803615+00:00",
+  "generated_at": "2026-12-05T03:13:35.165388+00:00",
   "items": [
+    {
+      "id": "rss:https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-05T01:29:08+00:00",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-05T00:14:47+00:00",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-04T22:07:35+00:00",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "thumbnail": null,
+      "kind": "article"
+    },
     {
       "id": "rss:https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
@@ -402,7 +435,7 @@
       "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 83,
+      "upvotes": 87,
       "arxiv_id": "2612.05086"
     },
     {
@@ -415,7 +448,7 @@
       "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 67,
+      "upvotes": 69,
       "arxiv_id": "2612.06322"
     },
     {
@@ -428,7 +461,7 @@
       "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 38,
+      "upvotes": 40,
       "arxiv_id": "2612.05524"
     },
     {
@@ -467,7 +500,7 @@
       "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 28,
+      "upvotes": 29,
       "arxiv_id": "2612.06137"
     },
     {
@@ -501,39 +534,6 @@
       "category": "news",
       "published": "2026-12-02T19:29:16+00:00",
       "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-02T17:02:00+00:00",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-02T16:55:23+00:00",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-02T16:00:00+00:00",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
       "thumbnail": null,
       "kind": "article"
     },
@@ -608,7 +608,7 @@
       "summary": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 37,
+      "upvotes": 38,
       "arxiv_id": "2612.03411"
     },
     {
@@ -750,7 +750,7 @@
       "summary": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 231,
+      "upvotes": 233,
       "arxiv_id": "2612.00725"
     },
     {
@@ -891,7 +891,7 @@
       "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 253,
+      "upvotes": 276,
       "arxiv_id": "2611.41659"
     },
     {
@@ -1865,7 +1865,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing",
       "score_label": "Elo",
-      "fetched_at": "2026-12-04T21:44:54.627222+00:00",
+      "fetched_at": "2026-12-05T03:13:35.048039+00:00",
       "entries": [
         {
           "rank": 1,
@@ -1936,8 +1936,8 @@
           "creator": "Black Forest Labs",
           "score": 1171.0,
           "meta": "Dec 2026 · $30.00 /1k imgs",
-          "previous_rank": 9,
-          "rank_delta": 1
+          "previous_rank": 8,
+          "rank_delta": 0
         },
         {
           "rank": 9,
@@ -1945,8 +1945,8 @@
           "creator": "Black Forest Labs",
           "score": 1163.0,
           "meta": "Dec 2026 · $15.00 /1k imgs",
-          "previous_rank": 10,
-          "rank_delta": 1
+          "previous_rank": 9,
+          "rank_delta": 0
         },
         {
           "rank": 10,
@@ -1954,7 +1954,8 @@
           "creator": "ByteDance Seed",
           "score": 1159.0,
           "meta": "Nov 2026 · $28.00 /1k imgs",
-          "previous_rank": null
+          "previous_rank": 10,
+          "rank_delta": 0
         }
       ]
     },
@@ -1966,7 +1967,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-04T21:44:54.629616+00:00",
+      "fetched_at": "2026-12-05T03:13:35.050042+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2068,7 +2069,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
       "score_label": "Elo",
-      "fetched_at": "2026-12-04T21:44:54.633064+00:00",
+      "fetched_at": "2026-12-05T03:13:35.052834+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2170,7 +2171,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-04T21:44:54.634142+00:00",
+      "fetched_at": "2026-12-05T03:13:35.053611+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2245,7 +2246,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false",
       "score_label": "Elo",
-      "fetched_at": "2026-12-04T21:44:54.695687+00:00",
+      "fetched_at": "2026-12-05T03:13:35.079673+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2347,7 +2348,7 @@
       "note": "Silent-video arena ranking, filtered to open weights.",
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false&open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-04T21:44:54.731075+00:00",
+      "fetched_at": "2026-12-05T03:13:35.105108+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2422,7 +2423,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/music/leaderboard/instrumental",
       "score_label": "Elo",
-      "fetched_at": "2026-12-04T21:44:54.732599+00:00",
+      "fetched_at": "2026-12-05T03:13:35.106512+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2500,7 +2501,7 @@
           "rank": 9,
           "name": "Stable Audio 3 Large",
           "creator": "Stability.ai",
-          "score": 1010.0,
+          "score": 1009.0,
           "meta": "",
           "previous_rank": 9,
           "rank_delta": 0
@@ -2524,7 +2525,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-04T21:44:54.749635+00:00",
+      "fetched_at": "2026-12-05T03:13:35.122594+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2626,7 +2627,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models?weights=open",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-04T21:44:54.761610+00:00",
+      "fetched_at": "2026-12-05T03:13:35.131718+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2670,8 +2671,8 @@
           "creator": "Baidu",
           "score": 31.0,
           "meta": "1M ctx",
-          "previous_rank": 6,
-          "rank_delta": 1
+          "previous_rank": 5,
+          "rank_delta": 0
         },
         {
           "rank": 6,
@@ -2679,8 +2680,8 @@
           "creator": "Thinking Machines",
           "score": 31.0,
           "meta": "1M ctx",
-          "previous_rank": 7,
-          "rank_delta": 1
+          "previous_rank": 6,
+          "rank_delta": 0
         },
         {
           "rank": 7,
@@ -2688,8 +2689,8 @@
           "creator": "Xiaomi",
           "score": 30.0,
           "meta": "1M ctx",
-          "previous_rank": 8,
-          "rank_delta": 1
+          "previous_rank": 7,
+          "rank_delta": 0
         },
         {
           "rank": 8,
@@ -2697,8 +2698,8 @@
           "creator": "InclusionAI",
           "score": 30.0,
           "meta": "1M ctx",
-          "previous_rank": 9,
-          "rank_delta": 1
+          "previous_rank": 8,
+          "rank_delta": 0
         },
         {
           "rank": 9,
@@ -2706,8 +2707,8 @@
           "creator": "MiniMax",
           "score": 29.0,
           "meta": "1M ctx",
-          "previous_rank": 10,
-          "rank_delta": 1
+          "previous_rank": 9,
+          "rank_delta": 0
         },
         {
           "rank": 10,
@@ -2715,7 +2716,8 @@
           "creator": "DeepSeek",
           "score": 29.0,
           "meta": "1M ctx",
-          "previous_rank": null
+          "previous_rank": 10,
+          "rank_delta": 0
         }
       ]
     },
@@ -2727,7 +2729,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "score_label": "Elo",
-      "fetched_at": "2026-12-04T21:44:54.771053+00:00",
+      "fetched_at": "2026-12-05T03:13:35.139800+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2829,7 +2831,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-04T21:44:54.774595+00:00",
+      "fetched_at": "2026-12-05T03:13:35.142835+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2931,13 +2933,13 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
       "score_label": "Elo",
-      "fetched_at": "2026-12-04T21:44:54.784323+00:00",
+      "fetched_at": "2026-12-05T03:13:35.150479+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "Qwen-Audio-3.1-TTS-Plus",
           "creator": "Alibaba",
-          "score": 1349.0,
+          "score": 1353.0,
           "meta": "Sept 2026 · $27.59 /1M chars",
           "previous_rank": 1,
           "rank_delta": 0
@@ -2946,7 +2948,7 @@
           "rank": 2,
           "name": "Eleven v4 Turbo",
           "creator": "ElevenLabs",
-          "score": 1345.0,
+          "score": 1346.0,
           "meta": "Sept 2026 · $40.00 /1M chars",
           "previous_rank": 2,
           "rank_delta": 0
@@ -2955,7 +2957,7 @@
           "rank": 3,
           "name": "Fish Audio S3 Pro",
           "creator": "Fish Audio",
-          "score": 1342.0,
+          "score": 1340.0,
           "meta": "Dec 2026 · $15.00 /1M chars",
           "previous_rank": 3,
           "rank_delta": 0
@@ -2964,7 +2966,7 @@
           "rank": 4,
           "name": "Eleven v4",
           "creator": "ElevenLabs",
-          "score": 1340.0,
+          "score": 1339.0,
           "meta": "Sept 2026 · $80.00 /1M chars",
           "previous_rank": 4,
           "rank_delta": 0
@@ -2980,27 +2982,27 @@
         },
         {
           "rank": 6,
+          "name": "Simba 3.5",
+          "creator": "SpeechifyAI",
+          "score": 1298.0,
+          "meta": "Nov 2026 · $6.58 /1M chars",
+          "previous_rank": 7,
+          "rank_delta": 1
+        },
+        {
+          "rank": 7,
           "name": "Sonic 3.6",
           "creator": "Cartesia",
           "score": 1297.0,
           "meta": "Aug 2026 · $49.00 /1M chars",
           "previous_rank": 6,
-          "rank_delta": 0
-        },
-        {
-          "rank": 7,
-          "name": "Simba 3.5",
-          "creator": "SpeechifyAI",
-          "score": 1296.0,
-          "meta": "Nov 2026 · $6.58 /1M chars",
-          "previous_rank": 7,
-          "rank_delta": 0
+          "rank_delta": -1
         },
         {
           "rank": 8,
           "name": "Gemini 3.8 Flash TTS",
           "creator": "Google",
-          "score": 1285.0,
+          "score": 1286.0,
           "meta": "Sept 2026 · $16.49 /1M chars",
           "previous_rank": 8,
           "rank_delta": 0
@@ -3009,7 +3011,7 @@
           "rank": 9,
           "name": "Fish Audio Drama 3",
           "creator": "Fish Audio",
-          "score": 1282.0,
+          "score": 1281.0,
           "meta": "Oct 2026 · $15.00 /1M chars",
           "previous_rank": 9,
           "rank_delta": 0
@@ -3033,13 +3035,13 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-04T21:44:54.786710+00:00",
+      "fetched_at": "2026-12-05T03:13:35.152435+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "Fish Audio Drama 3",
           "creator": "Fish Audio",
-          "score": 1282.0,
+          "score": 1281.0,
           "meta": "Oct 2026 · $15.00 /1M chars",
           "previous_rank": 1,
           "rank_delta": 0
@@ -3048,7 +3050,7 @@
           "rank": 2,
           "name": "Fish Audio Drama 3 Preview",
           "creator": "Fish Audio",
-          "score": 1240.0,
+          "score": 1242.0,
           "meta": "Oct 2026 · $15.00 /1M chars",
           "previous_rank": 2,
           "rank_delta": 0
@@ -3057,7 +3059,7 @@
           "rank": 3,
           "name": "Breeze TTS 2",
           "creator": "BreezeBlue",
-          "score": 1230.0,
+          "score": 1229.0,
           "meta": "Aug 2026 · $34.00 /1M chars",
           "previous_rank": 3,
           "rank_delta": 0
@@ -3073,27 +3075,27 @@
         },
         {
           "rank": 5,
-          "name": "Phonon 31M (English)",
-          "creator": "Gradium",
-          "score": 1108.0,
-          "meta": "Oct 2026 · $0.00 /1M chars",
-          "previous_rank": 5,
-          "rank_delta": 0
+          "name": "Fish Audio S2 Pro",
+          "creator": "Fish Audio",
+          "score": 1107.0,
+          "meta": "Mar 2026 · $15.00 /1M chars",
+          "previous_rank": 6,
+          "rank_delta": 1
         },
         {
           "rank": 6,
-          "name": "Fish Audio S2 Pro",
-          "creator": "Fish Audio",
-          "score": 1106.0,
-          "meta": "Mar 2026 · $15.00 /1M chars",
-          "previous_rank": 6,
-          "rank_delta": 0
+          "name": "Phonon 31M (English)",
+          "creator": "Gradium",
+          "score": 1105.0,
+          "meta": "Oct 2026 · $0.00 /1M chars",
+          "previous_rank": 5,
+          "rank_delta": -1
         },
         {
           "rank": 7,
           "name": "Step Audio EditX (Mar 2026)",
           "creator": "StepFun",
-          "score": 1100.0,
+          "score": 1099.0,
           "meta": "Feb 2026 · N/A",
           "previous_rank": 7,
           "rank_delta": 0
@@ -3111,7 +3113,7 @@
           "rank": 9,
           "name": "Magpie-Multilingual 357M (Feb 2026)",
           "creator": "NVIDIA",
-          "score": 1063.0,
+          "score": 1064.0,
           "meta": "Feb 2026 · N/A",
           "previous_rank": 9,
           "rank_delta": 0
@@ -3327,18 +3329,18 @@
         "closed_winner": {
           "model": "Qwen-Audio-3.1-TTS-Plus",
           "developer": "Alibaba",
-          "score": "1349",
+          "score": "1353",
           "released": "Sept 2026"
         },
         "open_winner": {
           "model": "Fish Audio Drama 3",
           "developer": "Fish Audio",
-          "score": "1282",
+          "score": "1281",
           "released": "Oct 2026"
         },
         "runner_up": {
           "model": "Eleven v4 Turbo",
-          "score": "1345"
+          "score": "1346"
         }
       }
     ]
@@ -3350,89 +3352,89 @@
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-04T21:44:30.832120+00:00",
+        "checked_at": "2026-12-05T03:13:08.594642+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-04T21:44:30.832120+00:00"
+        "last_ok_at": "2026-12-05T03:13:08.594642+00:00"
       },
       {
         "name": "AI Search",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-04T21:44:29.687526+00:00",
+        "checked_at": "2026-12-05T03:13:07.568584+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-04T21:44:29.687526+00:00"
+        "last_ok_at": "2026-12-05T03:13:07.568584+00:00"
       },
       {
         "name": "Bijan Bowen",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-04T21:44:34.098319+00:00",
+        "checked_at": "2026-12-05T03:13:11.771778+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-04T21:44:34.098319+00:00"
+        "last_ok_at": "2026-12-05T03:13:11.771778+00:00"
       },
       {
         "name": "Fireship",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-04T21:44:31.850203+00:00",
+        "checked_at": "2026-12-05T03:13:09.613112+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-04T21:44:31.850203+00:00"
+        "last_ok_at": "2026-12-05T03:13:09.613112+00:00"
       },
       {
         "name": "Google AI Blog",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-04T21:44:38.805425+00:00",
+        "checked_at": "2026-12-05T03:13:17.747898+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-04T21:44:38.805425+00:00"
+        "last_ok_at": "2026-12-05T03:13:17.747898+00:00"
       },
       {
         "name": "Google DeepMind",
         "ok": true,
         "items": 25,
         "error": null,
-        "checked_at": "2026-12-04T21:44:37.592227+00:00",
+        "checked_at": "2026-12-05T03:13:16.438943+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-04T21:44:37.592227+00:00"
+        "last_ok_at": "2026-12-05T03:13:16.438943+00:00"
       },
       {
         "name": "Hugging Face Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-04T21:44:36.444433+00:00",
+        "checked_at": "2026-12-05T03:13:14.186536+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-04T21:44:36.444433+00:00"
+        "last_ok_at": "2026-12-05T03:13:14.186536+00:00"
       },
       {
         "name": "MIT Technology Review AI",
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-04T21:44:42.796217+00:00",
+        "checked_at": "2026-12-05T03:13:21.674309+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-04T21:44:42.796217+00:00"
+        "last_ok_at": "2026-12-05T03:13:21.674309+00:00"
       },
       {
         "name": "TechCrunch AI",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-04T21:44:41.693193+00:00",
+        "checked_at": "2026-12-05T03:13:20.508765+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-04T21:44:41.693193+00:00"
+        "last_ok_at": "2026-12-05T03:13:20.508765+00:00"
       },
       {
         "name": "The Batch",
         "ok": false,
         "items": 3,
         "error": "403 Client Error: Forbidden for url: https://www.deeplearning.ai/the-batch/",
-        "checked_at": "2026-12-04T21:44:43.860517+00:00",
-        "failed_streak": 32,
+        "checked_at": "2026-12-05T03:13:22.755066+00:00",
+        "failed_streak": 33,
         "last_ok_at": "2026-11-21T22:35:54.317961+00:00"
       },
       {
@@ -3440,35 +3442,35 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-04T21:44:40.556371+00:00",
+        "checked_at": "2026-12-05T03:13:19.459427+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-04T21:44:40.556371+00:00"
+        "last_ok_at": "2026-12-05T03:13:19.459427+00:00"
       },
       {
         "name": "Two Minute Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-04T21:44:32.962117+00:00",
+        "checked_at": "2026-12-05T03:13:10.631847+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-04T21:44:32.962117+00:00"
+        "last_ok_at": "2026-12-05T03:13:10.631847+00:00"
       },
       {
         "name": "World of AI",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-04T21:44:35.253607+00:00",
+        "checked_at": "2026-12-05T03:13:12.960443+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-04T21:44:35.253607+00:00"
+        "last_ok_at": "2026-12-05T03:13:12.960443+00:00"
       }
     ],
     "leaderboards": {
       "ok": 13,
       "failed": 0,
-      "checked_at": "2026-12-04T21:44:54.792798+00:00",
+      "checked_at": "2026-12-05T03:13:35.157746+00:00",
       "failed_streak": 0,
-      "last_ok_at": "2026-12-04T21:44:54.792798+00:00"
+      "last_ok_at": "2026-12-05T03:13:35.157746+00:00"
     }
   }
 }
