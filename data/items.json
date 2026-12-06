@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T20:45:18.683761+00:00",
+  "generated_at": "2026-12-06T01:58:28.421437+00:00",
   "items": [
     {
       "id": "rss:https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -495,7 +495,7 @@
       "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 48,
+      "upvotes": 49,
       "arxiv_id": "2612.05524"
     },
     {
@@ -534,7 +534,7 @@
       "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 32,
+      "upvotes": 34,
       "arxiv_id": "2612.06310"
     },
     {
@@ -903,7 +903,7 @@
       "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 281,
+      "upvotes": 282,
       "arxiv_id": "2611.41659"
     },
     {
@@ -1814,17 +1814,6 @@
       "thumbnail": "https://i1.ytimg.com/vi/XgC1QTs6A2U/hqdefault.jpg",
       "kind": "video",
       "channel": "Two Minute Papers"
-    },
-    {
-      "id": "batch:/the-batch/issue-378",
-      "title": "Gemini 4 Carbon Heads Toward Wider Availability, What Anthropic's IPO Means for Developers, Genie 4 Combines with Gemini to Train Robots",
-      "url": "https://www.deeplearning.ai/the-batch/issue-378",
-      "source": "The Batch",
-      "category": "newsletter",
-      "published": "2026-11-06T00:00:00+00:00",
-      "summary": "",
-      "thumbnail": "https://charonhub.deeplearning.ai/content/images/2026/11/Most-Common-AI-Builder-Occupations.webp",
-      "kind": "newsletter"
     }
   ],
   "featured": [
@@ -1843,7 +1832,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing",
       "score_label": "Elo",
-      "fetched_at": "2026-12-05T20:45:18.568071+00:00",
+      "fetched_at": "2026-12-06T01:58:28.266567+00:00",
       "entries": [
         {
           "rank": 1,
@@ -1945,7 +1934,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-05T20:45:18.569971+00:00",
+      "fetched_at": "2026-12-06T01:58:28.268973+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2047,7 +2036,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
       "score_label": "Elo",
-      "fetched_at": "2026-12-05T20:45:18.572739+00:00",
+      "fetched_at": "2026-12-06T01:58:28.272628+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2149,7 +2138,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-05T20:45:18.573518+00:00",
+      "fetched_at": "2026-12-06T01:58:28.273665+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2224,7 +2213,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false",
       "score_label": "Elo",
-      "fetched_at": "2026-12-05T20:45:18.600063+00:00",
+      "fetched_at": "2026-12-06T01:58:28.311588+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2326,7 +2315,7 @@
       "note": "Silent-video arena ranking, filtered to open weights.",
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false&open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-05T20:45:18.625298+00:00",
+      "fetched_at": "2026-12-06T01:58:28.345886+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2401,7 +2390,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/music/leaderboard/instrumental",
       "score_label": "Elo",
-      "fetched_at": "2026-12-05T20:45:18.626637+00:00",
+      "fetched_at": "2026-12-06T01:58:28.347503+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2503,7 +2492,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-05T20:45:18.641564+00:00",
+      "fetched_at": "2026-12-06T01:58:28.365882+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2605,7 +2594,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models?weights=open",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-05T20:45:18.650696+00:00",
+      "fetched_at": "2026-12-06T01:58:28.377874+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2707,7 +2696,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "score_label": "Elo",
-      "fetched_at": "2026-12-05T20:45:18.658151+00:00",
+      "fetched_at": "2026-12-06T01:58:28.387404+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2809,7 +2798,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-05T20:45:18.661043+00:00",
+      "fetched_at": "2026-12-06T01:58:28.391239+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2911,7 +2900,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
       "score_label": "Elo",
-      "fetched_at": "2026-12-05T20:45:18.668331+00:00",
+      "fetched_at": "2026-12-06T01:58:28.401241+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3013,7 +3002,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-05T20:45:18.670194+00:00",
+      "fetched_at": "2026-12-06T01:58:28.403773+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3330,89 +3319,89 @@
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-05T20:44:55.330410+00:00",
+        "checked_at": "2026-12-06T01:58:05.649727+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-05T20:44:55.330410+00:00"
+        "last_ok_at": "2026-12-06T01:58:05.649727+00:00"
       },
       {
         "name": "AI Search",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-05T20:44:54.302649+00:00",
+        "checked_at": "2026-12-06T01:58:04.621160+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-05T20:44:54.302649+00:00"
+        "last_ok_at": "2026-12-06T01:58:04.621160+00:00"
       },
       {
         "name": "Bijan Bowen",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-05T20:44:58.452016+00:00",
+        "checked_at": "2026-12-06T01:58:08.708000+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-05T20:44:58.452016+00:00"
+        "last_ok_at": "2026-12-06T01:58:08.708000+00:00"
       },
       {
         "name": "Fireship",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-05T20:44:56.347981+00:00",
+        "checked_at": "2026-12-06T01:58:06.668591+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-05T20:44:56.347981+00:00"
+        "last_ok_at": "2026-12-06T01:58:06.668591+00:00"
       },
       {
         "name": "Google AI Blog",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-05T20:45:03.019723+00:00",
+        "checked_at": "2026-12-06T01:58:13.268385+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-05T20:45:03.019723+00:00"
+        "last_ok_at": "2026-12-06T01:58:13.268385+00:00"
       },
       {
         "name": "Google DeepMind",
         "ok": true,
         "items": 25,
         "error": null,
-        "checked_at": "2026-12-05T20:45:01.788397+00:00",
+        "checked_at": "2026-12-06T01:58:12.042160+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-05T20:45:01.788397+00:00"
+        "last_ok_at": "2026-12-06T01:58:12.042160+00:00"
       },
       {
         "name": "Hugging Face Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-05T20:45:00.615717+00:00",
+        "checked_at": "2026-12-06T01:58:10.854709+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-05T20:45:00.615717+00:00"
+        "last_ok_at": "2026-12-06T01:58:10.854709+00:00"
       },
       {
         "name": "MIT Technology Review AI",
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-05T20:45:06.751703+00:00",
+        "checked_at": "2026-12-06T01:58:16.920952+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-05T20:45:06.751703+00:00"
+        "last_ok_at": "2026-12-06T01:58:16.920952+00:00"
       },
       {
         "name": "TechCrunch AI",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-05T20:45:05.659897+00:00",
+        "checked_at": "2026-12-06T01:58:15.826467+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-05T20:45:05.659897+00:00"
+        "last_ok_at": "2026-12-06T01:58:15.826467+00:00"
       },
       {
         "name": "The Batch",
         "ok": false,
         "items": 3,
         "error": "403 Client Error: Forbidden for url: https://www.deeplearning.ai/the-batch/",
-        "checked_at": "2026-12-05T20:45:07.802448+00:00",
-        "failed_streak": 35,
+        "checked_at": "2026-12-06T01:58:18.015362+00:00",
+        "failed_streak": 36,
         "last_ok_at": "2026-11-21T22:35:54.317961+00:00"
       },
       {
@@ -3420,35 +3409,35 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-05T20:45:04.575749+00:00",
+        "checked_at": "2026-12-06T01:58:14.783856+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-05T20:45:04.575749+00:00"
+        "last_ok_at": "2026-12-06T01:58:14.783856+00:00"
       },
       {
         "name": "Two Minute Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-05T20:44:57.366434+00:00",
+        "checked_at": "2026-12-06T01:58:07.688747+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-05T20:44:57.366434+00:00"
+        "last_ok_at": "2026-12-06T01:58:07.688747+00:00"
       },
       {
         "name": "World of AI",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-05T20:44:59.483667+00:00",
+        "checked_at": "2026-12-06T01:58:09.743168+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-05T20:44:59.483667+00:00"
+        "last_ok_at": "2026-12-06T01:58:09.743168+00:00"
       }
     ],
     "leaderboards": {
       "ok": 13,
       "failed": 0,
-      "checked_at": "2026-12-05T20:45:18.675764+00:00",
+      "checked_at": "2026-12-06T01:58:28.409903+00:00",
       "failed_streak": 0,
-      "last_ok_at": "2026-12-05T20:45:18.675764+00:00"
+      "last_ok_at": "2026-12-06T01:58:28.409903+00:00"
     }
   }
 }
