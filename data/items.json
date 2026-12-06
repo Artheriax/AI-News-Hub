@@ -1,7 +1,42 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T01:58:28.421437+00:00",
+  "generated_at": "2026-12-06T09:54:38.858573+00:00",
   "items": [
+    {
+      "id": "rss:https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2026-12-06T09:47:05+00:00",
+      "summary": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times its size. The…",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/Ai2-Logo-Wall-GPT-Image-2.jpg",
+      "kind": "article"
+    },
+    {
+      "id": "yt:n4yMBKCmlfU",
+      "title": "Gemini 4 Cobalt & Gluon, Claude Sonnet 5.6 Next Week, Anthropic Model 5 & Grok 4.8! AI NEWS",
+      "url": "https://www.youtube.com/watch?v=n4yMBKCmlfU",
+      "source": "World of AI",
+      "category": "videos",
+      "published": "2026-12-06T07:38:12+00:00",
+      "summary": "Make 3D models without leaving your code editor. Get 500 free credits + 60% off your first month on Tripo: [https://studio.tripo3d.ai/home?invite_code=4NPWSB&utm_source=YouTube&utm_medium=kol&utm_campaign=kol_WorldofAI (invite code: 4NPWSB) 🚨 Everything you're about to see, I tested locally on my…",
+      "thumbnail": "https://i3.ytimg.com/vi/n4yMBKCmlfU/hqdefault.jpg",
+      "kind": "video",
+      "channel": "WorldofAI"
+    },
+    {
+      "id": "yt:QuMcMALeG8I",
+      "title": "Cryptography crisis, exotic spheres, Minimax M4, Qwen4 35B, Gemini 4 Live: AI NEWS",
+      "url": "https://www.youtube.com/watch?v=QuMcMALeG8I",
+      "source": "AI Search",
+      "category": "videos",
+      "published": "2026-12-06T03:32:10+00:00",
+      "summary": "HUGE AI NEWS: Minimax M4, RSA encryption cracked, OpenAI math breakthrough, Qwen 4 35B, SeedAudio 1.5, Hy3D 3.6 & more. Thanks to our sponsor Higgsfield. Try it for free https://higgsfield.ai/ab/ogythh #ai #ainews #aitools #aivideo #agi #singularity 00:00 AI news intro 00:53 Unlimited SVG 01:52…",
+      "thumbnail": "https://i2.ytimg.com/vi/QuMcMALeG8I/hqdefault.jpg",
+      "kind": "video",
+      "channel": "AI Search"
+    },
     {
       "id": "rss:https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -132,17 +167,6 @@
       "published": "2026-12-05T10:29:04+00:00",
       "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol…",
       "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-      "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
-      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-12-05T10:12:38+00:00",
-      "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety…",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
       "kind": "article"
     },
     {
@@ -280,6 +304,17 @@
       "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
       "thumbnail": null,
       "kind": "article"
+    },
+    {
+      "id": "batch:/the-batch/issue-382",
+      "title": "Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
+      "url": "https://www.deeplearning.ai/the-batch/issue-382",
+      "source": "The Batch",
+      "category": "newsletter",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": "",
+      "thumbnail": "https://charonhub.deeplearning.ai/content/images/2026/12/Agent-Harness-Build-Demo-2026-12-04.webp",
+      "kind": "newsletter"
     },
     {
       "id": "rss:https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
@@ -469,7 +504,7 @@
       "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 96,
+      "upvotes": 100,
       "arxiv_id": "2612.05086"
     },
     {
@@ -620,7 +655,7 @@
       "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 126,
+      "upvotes": 129,
       "arxiv_id": "2612.03907"
     },
     {
@@ -633,7 +668,7 @@
       "summary": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 45,
+      "upvotes": 47,
       "arxiv_id": "2612.03411"
     },
     {
@@ -646,7 +681,7 @@
       "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 39,
+      "upvotes": 40,
       "arxiv_id": "2612.04357"
     },
     {
@@ -991,6 +1026,17 @@
       "channel": "AI Search"
     },
     {
+      "id": "batch:/the-batch/issue-381",
+      "title": "Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
+      "url": "https://www.deeplearning.ai/the-batch/issue-381",
+      "source": "The Batch",
+      "category": "newsletter",
+      "published": "2026-11-27T00:00:00+00:00",
+      "summary": "",
+      "thumbnail": "https://charonhub.deeplearning.ai/content/images/2026/11/THANKSGIVING.webp",
+      "kind": "newsletter"
+    },
+    {
       "id": "yt:xvlGKR2uoV0",
       "title": "Inkling 2 Small COMPLETE Test – A Small Frontier Model?",
       "url": "https://www.youtube.com/watch?v=xvlGKR2uoV0",
@@ -1189,18 +1235,6 @@
       "thumbnail": "https://i4.ytimg.com/vi/OdMpNiByntM/hqdefault.jpg",
       "kind": "video",
       "channel": "Bijan Bowen"
-    },
-    {
-      "id": "yt:a36atq-Dy8A",
-      "title": "GLM 5.5 IS COMING SOON! Claude CRACKS 167-Year-Old Math Problem?! Google Loop & MORE! AI NEWS",
-      "url": "https://www.youtube.com/watch?v=a36atq-Dy8A",
-      "source": "World of AI",
-      "category": "videos",
-      "published": "2026-11-21T08:12:26+00:00",
-      "summary": "Automate your life without selling it. Try Lumo, the private AI assistant from Proton: https://proton.me/worldofai GLM 5.5 is COMING SOON! Z.ai has officially teased an upcoming AI model, and speculation is growing that the mysterious Gestalt stealth model could actually be GLM 5.5! Meanwhile…",
-      "thumbnail": "https://i2.ytimg.com/vi/a36atq-Dy8A/hqdefault.jpg",
-      "kind": "video",
-      "channel": "WorldofAI"
     },
     {
       "id": "yt:rMaMe32qQkA",
@@ -1802,18 +1836,6 @@
       "thumbnail": "https://i4.ytimg.com/vi/GBjDU9Ct0VQ/hqdefault.jpg",
       "kind": "video",
       "channel": "Bijan Bowen"
-    },
-    {
-      "id": "yt:XgC1QTs6A2U",
-      "title": "The Future of AI Is Absolutely Incredible (Spencer Huang)",
-      "url": "https://www.youtube.com/watch?v=XgC1QTs6A2U",
-      "source": "Two Minute Papers",
-      "category": "videos",
-      "published": "2026-11-06T07:27:02+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers Chapters: 00:00 Intro 02:40 Why Robots Are Hard 08:16 The Perfect Data Diet 16:05 Intelligence Density 20:13 Building AI Worlds 22:10 Learning From Failure 25:41 The Reality Gap 29:35 Robots Get Injured Too 31:28 100…",
-      "thumbnail": "https://i1.ytimg.com/vi/XgC1QTs6A2U/hqdefault.jpg",
-      "kind": "video",
-      "channel": "Two Minute Papers"
     }
   ],
   "featured": [
@@ -1832,7 +1854,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing",
       "score_label": "Elo",
-      "fetched_at": "2026-12-06T01:58:28.266567+00:00",
+      "fetched_at": "2026-12-06T09:54:38.755869+00:00",
       "entries": [
         {
           "rank": 1,
@@ -1934,7 +1956,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-06T01:58:28.268973+00:00",
+      "fetched_at": "2026-12-06T09:54:38.757582+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2036,7 +2058,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
       "score_label": "Elo",
-      "fetched_at": "2026-12-06T01:58:28.272628+00:00",
+      "fetched_at": "2026-12-06T09:54:38.759990+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2138,7 +2160,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-06T01:58:28.273665+00:00",
+      "fetched_at": "2026-12-06T09:54:38.760660+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2213,7 +2235,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false",
       "score_label": "Elo",
-      "fetched_at": "2026-12-06T01:58:28.311588+00:00",
+      "fetched_at": "2026-12-06T09:54:38.786473+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2315,7 +2337,7 @@
       "note": "Silent-video arena ranking, filtered to open weights.",
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false&open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-06T01:58:28.345886+00:00",
+      "fetched_at": "2026-12-06T09:54:38.809217+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2390,7 +2412,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/music/leaderboard/instrumental",
       "score_label": "Elo",
-      "fetched_at": "2026-12-06T01:58:28.347503+00:00",
+      "fetched_at": "2026-12-06T09:54:38.810337+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2414,7 +2436,7 @@
           "rank": 3,
           "name": "Mureka V9.5",
           "creator": "Mureka",
-          "score": 1082.0,
+          "score": 1083.0,
           "meta": "",
           "previous_rank": 3,
           "rank_delta": 0
@@ -2492,7 +2514,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-06T01:58:28.365882+00:00",
+      "fetched_at": "2026-12-06T09:54:38.822818+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2594,7 +2616,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models?weights=open",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-06T01:58:28.377874+00:00",
+      "fetched_at": "2026-12-06T09:54:38.831899+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2696,7 +2718,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "score_label": "Elo",
-      "fetched_at": "2026-12-06T01:58:28.387404+00:00",
+      "fetched_at": "2026-12-06T09:54:38.838437+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2798,7 +2820,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-06T01:58:28.391239+00:00",
+      "fetched_at": "2026-12-06T09:54:38.840991+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2900,7 +2922,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
       "score_label": "Elo",
-      "fetched_at": "2026-12-06T01:58:28.401241+00:00",
+      "fetched_at": "2026-12-06T09:54:38.847369+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3002,7 +3024,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-06T01:58:28.403773+00:00",
+      "fetched_at": "2026-12-06T09:54:38.849046+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3319,125 +3341,125 @@
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-06T01:58:05.649727+00:00",
+        "checked_at": "2026-12-06T09:54:15.120197+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-06T01:58:05.649727+00:00"
+        "last_ok_at": "2026-12-06T09:54:15.120197+00:00"
       },
       {
         "name": "AI Search",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-06T01:58:04.621160+00:00",
+        "checked_at": "2026-12-06T09:54:14.094752+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-06T01:58:04.621160+00:00"
+        "last_ok_at": "2026-12-06T09:54:14.094752+00:00"
       },
       {
         "name": "Bijan Bowen",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-06T01:58:08.708000+00:00",
+        "checked_at": "2026-12-06T09:54:18.180670+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-06T01:58:08.708000+00:00"
+        "last_ok_at": "2026-12-06T09:54:18.180670+00:00"
       },
       {
         "name": "Fireship",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-06T01:58:06.668591+00:00",
+        "checked_at": "2026-12-06T09:54:16.137400+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-06T01:58:06.668591+00:00"
+        "last_ok_at": "2026-12-06T09:54:16.137400+00:00"
       },
       {
         "name": "Google AI Blog",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-06T01:58:13.268385+00:00",
+        "checked_at": "2026-12-06T09:54:22.831595+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-06T01:58:13.268385+00:00"
+        "last_ok_at": "2026-12-06T09:54:22.831595+00:00"
       },
       {
         "name": "Google DeepMind",
         "ok": true,
         "items": 25,
         "error": null,
-        "checked_at": "2026-12-06T01:58:12.042160+00:00",
+        "checked_at": "2026-12-06T09:54:21.565479+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-06T01:58:12.042160+00:00"
+        "last_ok_at": "2026-12-06T09:54:21.565479+00:00"
       },
       {
         "name": "Hugging Face Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-06T01:58:10.854709+00:00",
+        "checked_at": "2026-12-06T09:54:20.407500+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-06T01:58:10.854709+00:00"
+        "last_ok_at": "2026-12-06T09:54:20.407500+00:00"
       },
       {
         "name": "MIT Technology Review AI",
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-06T01:58:16.920952+00:00",
+        "checked_at": "2026-12-06T09:54:26.762200+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-06T01:58:16.920952+00:00"
+        "last_ok_at": "2026-12-06T09:54:26.762200+00:00"
       },
       {
         "name": "TechCrunch AI",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-06T01:58:15.826467+00:00",
+        "checked_at": "2026-12-06T09:54:25.679837+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-06T01:58:15.826467+00:00"
+        "last_ok_at": "2026-12-06T09:54:25.679837+00:00"
       },
       {
         "name": "The Batch",
-        "ok": false,
-        "items": 3,
-        "error": "403 Client Error: Forbidden for url: https://www.deeplearning.ai/the-batch/",
-        "checked_at": "2026-12-06T01:58:18.015362+00:00",
-        "failed_streak": 36,
-        "last_ok_at": "2026-11-21T22:35:54.317961+00:00"
+        "ok": true,
+        "items": 16,
+        "error": null,
+        "checked_at": "2026-12-06T09:54:27.965516+00:00",
+        "failed_streak": 0,
+        "last_ok_at": "2026-12-06T09:54:27.965516+00:00"
       },
       {
         "name": "The Decoder",
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-06T01:58:14.783856+00:00",
+        "checked_at": "2026-12-06T09:54:24.607324+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-06T01:58:14.783856+00:00"
+        "last_ok_at": "2026-12-06T09:54:24.607324+00:00"
       },
       {
         "name": "Two Minute Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-06T01:58:07.688747+00:00",
+        "checked_at": "2026-12-06T09:54:17.162879+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-06T01:58:07.688747+00:00"
+        "last_ok_at": "2026-12-06T09:54:17.162879+00:00"
       },
       {
         "name": "World of AI",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-06T01:58:09.743168+00:00",
+        "checked_at": "2026-12-06T09:54:19.210839+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-06T01:58:09.743168+00:00"
+        "last_ok_at": "2026-12-06T09:54:19.210839+00:00"
       }
     ],
     "leaderboards": {
       "ok": 13,
       "failed": 0,
-      "checked_at": "2026-12-06T01:58:28.409903+00:00",
+      "checked_at": "2026-12-06T09:54:38.851591+00:00",
       "failed_streak": 0,
-      "last_ok_at": "2026-12-06T01:58:28.409903+00:00"
+      "last_ok_at": "2026-12-06T09:54:38.851591+00:00"
     }
   }
 }
