@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T00:27:26.615096+00:00",
+  "generated_at": "2026-12-07T08:44:48.492126+00:00",
   "items": [
+    {
+      "id": "yt:zqB4iJJDYdc",
+      "title": "GPT-6.3 Astra HUGE Leak, DeepSeek V5 Incoming, Gemini 4 Max & NEW Gemini Pixelbots! AI NEWS",
+      "url": "https://www.youtube.com/watch?v=zqB4iJJDYdc",
+      "source": "World of AI",
+      "category": "videos",
+      "published": "2026-12-07T06:42:54+00:00",
+      "summary": "🎬 Try Black Falcon on Higgsfield (up to 70% off plans): https://higgsfield.ai/ab/djjwzn 🎁 Plus Higgsfield's free AI Filmmaking Workshop, Dec 16 at 10 AM PT, live on YouTube, with 500,000 credits given away Alt hook: The #1 model on Higgsfield Arena for about 2.5x less than Seedance 2.5 at 1080p…",
+      "thumbnail": "https://i3.ytimg.com/vi/zqB4iJJDYdc/hqdefault.jpg",
+      "kind": "video",
+      "channel": "WorldofAI"
+    },
     {
       "id": "rss:https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -373,6 +385,32 @@
       "kind": "newsletter"
     },
     {
+      "id": "paper:2612.07395",
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "url": "https://huggingface.co/papers/2612.07395",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2)…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 32,
+      "arxiv_id": "2612.07395"
+    },
+    {
+      "id": "paper:2612.07890",
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "url": "https://huggingface.co/papers/2612.07890",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 31,
+      "arxiv_id": "2612.07890"
+    },
+    {
       "id": "rss:https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
       "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
       "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
@@ -516,7 +554,7 @@
       "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 103,
+      "upvotes": 109,
       "arxiv_id": "2612.05086"
     },
     {
@@ -529,7 +567,7 @@
       "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 81,
+      "upvotes": 84,
       "arxiv_id": "2612.06322"
     },
     {
@@ -542,7 +580,7 @@
       "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 50,
+      "upvotes": 52,
       "arxiv_id": "2612.05524"
     },
     {
@@ -568,7 +606,7 @@
       "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 39,
+      "upvotes": 41,
       "arxiv_id": "2612.06137"
     },
     {
@@ -594,8 +632,34 @@
       "summary": "Interactive world models must follow navigation commands and preserve spatial memory over long interactions. Existing benchmarks rarely evaluate interactions beyond several minutes. We introduce WBench-Long, a benchmark of 840 first-person navigation sessions across 120 environments, with durations from one minute to one hour. Our evaluation uses shared equal-duration inverse-action scripts…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 33,
+      "upvotes": 35,
       "arxiv_id": "2612.05396"
+    },
+    {
+      "id": "paper:2612.05439",
+      "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
+      "url": "https://huggingface.co/papers/2612.05439",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-12-03T00:00:00+00:00",
+      "summary": "Fine-grained vehicle recognition has largely been studied from ground-level views, while vision systems for future three-dimensional traffic will need to recognize vehicles from a wider range of viewpoints. From the air, the visible parts, projected shape, and scale of fine details change, so cues that distinguish models on the ground may no longer be reliable. To study this shift, we introduce…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 27,
+      "arxiv_id": "2612.05439"
+    },
+    {
+      "id": "paper:2612.05675",
+      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "url": "https://huggingface.co/papers/2612.05675",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-12-03T00:00:00+00:00",
+      "summary": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. These demonstrations leave a basic question open: how reliably can coding agents predict three-dimensional protein structures from amino acid sequences…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 26,
+      "arxiv_id": "2612.05675"
     },
     {
       "id": "yt:_uakNjlJ718",
@@ -658,30 +722,17 @@
       "channel": "Bijan Bowen"
     },
     {
-      "id": "paper:2612.03907",
-      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
-      "url": "https://huggingface.co/papers/2612.03907",
+      "id": "paper:2612.04464",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "url": "https://huggingface.co/papers/2612.04464",
       "source": "Hugging Face Papers",
       "category": "papers",
       "published": "2026-12-02T00:00:00+00:00",
-      "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared…",
+      "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 132,
-      "arxiv_id": "2612.03907"
-    },
-    {
-      "id": "paper:2612.03411",
-      "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
-      "url": "https://huggingface.co/papers/2612.03411",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-12-02T00:00:00+00:00",
-      "summary": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 47,
-      "arxiv_id": "2612.03411"
+      "upvotes": 49,
+      "arxiv_id": "2612.04464"
     },
     {
       "id": "paper:2612.04357",
@@ -693,7 +744,7 @@
       "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 42,
+      "upvotes": 44,
       "arxiv_id": "2612.04357"
     },
     {
@@ -706,21 +757,8 @@
       "summary": "Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of view, e.g., inside a closed container or behind an occluding object. Active perception acquires such missing evidence, yet choosing an informative action requires anticipating a view not yet seen. This choice often comes from an exploration strategy developed separately from the…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 31,
+      "upvotes": 33,
       "arxiv_id": "2612.03306"
-    },
-    {
-      "id": "paper:2612.04334",
-      "title": "Native Autoregressive Few-step Video Diffusion Model",
-      "url": "https://huggingface.co/papers/2612.04334",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-12-02T00:00:00+00:00",
-      "summary": "We study whether we can train a native autoregressive video generation model without bidirectional pretraining. Video is a causal visual representation for temporal evolution, yet the common practice of training autoregressive video generators starts from a bidirectional pretrained model, requiring an additional ODE-init stage to bridge the gap between bidirectional and AR models, yielding…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 31,
-      "arxiv_id": "2612.04334"
     },
     {
       "id": "rss:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
@@ -822,34 +860,8 @@
       "summary": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 237,
+      "upvotes": 238,
       "arxiv_id": "2612.00725"
-    },
-    {
-      "id": "paper:2612.01618",
-      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
-      "url": "https://huggingface.co/papers/2612.01618",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-12-01T00:00:00+00:00",
-      "summary": "We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. To address complex creation scenarios in practice, we systematically design WeGen2 with flexible model structure and concise training paradigm. First, we develop an Asymmetrical Mixture-of-Transformer (A-MoT), which unifies understanding and generation in a native…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 88,
-      "arxiv_id": "2612.01618"
-    },
-    {
-      "id": "paper:2612.02018",
-      "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
-      "url": "https://huggingface.co/papers/2612.02018",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-12-01T00:00:00+00:00",
-      "summary": "Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 44,
-      "arxiv_id": "2612.02018"
     },
     {
       "id": "yt:Me_NU5PI8Vk",
@@ -1209,18 +1221,6 @@
       "published": "2026-11-23T06:40:27+00:00",
       "summary": "Is Chinese AI Falling Behind?🛍️ Build your own Christmas store with Printify, free to start: https://try.printify.com/bu8fpbdhjwz8 Google is on an absolute ROLL! 🔥 Following the incredible releases of Gemini 4 Argon, Carbon, and Neon, Google DeepMind researchers are reportedly hinting at the…",
       "thumbnail": "https://i4.ytimg.com/vi/7n3cZzR0tVE/hqdefault.jpg",
-      "kind": "video",
-      "channel": "WorldofAI"
-    },
-    {
-      "id": "yt:cUuVObUqbn0",
-      "title": "Inkling 2 Mini Is INSANE! NEW 26B Local AI Model BEATS Qwen 3.8 27B! (Fully Tested)",
-      "url": "https://www.youtube.com/watch?v=cUuVObUqbn0",
-      "source": "World of AI",
-      "category": "videos",
-      "published": "2026-11-22T05:00:39+00:00",
-      "summary": "Try DecisionNode, typed AI decisions in milliseconds. $5 off your first top-up of $10 or more: https://decisionnode.com/?ref=c8623hz7 Thinking Machines has just released Inkling 2 Mini, an incredibly powerful 26B open-weight AI model that could be one of the BEST local AI models we've seen yet!…",
-      "thumbnail": "https://i4.ytimg.com/vi/cUuVObUqbn0/hqdefault.jpg",
       "kind": "video",
       "channel": "WorldofAI"
     },
@@ -1842,7 +1842,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing",
       "score_label": "Elo",
-      "fetched_at": "2026-12-07T00:27:26.456848+00:00",
+      "fetched_at": "2026-12-07T08:44:48.379980+00:00",
       "entries": [
         {
           "rank": 1,
@@ -1944,7 +1944,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-07T00:27:26.459432+00:00",
+      "fetched_at": "2026-12-07T08:44:48.381761+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2046,13 +2046,13 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
       "score_label": "Elo",
-      "fetched_at": "2026-12-07T00:27:26.463199+00:00",
+      "fetched_at": "2026-12-07T08:44:48.384378+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "Dreamina Seedance 2.5",
           "creator": "ByteDance Seed",
-          "score": 1162.0,
+          "score": 1163.0,
           "meta": "Jul 2026 · $34.12 /min",
           "previous_rank": 1,
           "rank_delta": 0
@@ -2070,7 +2070,7 @@
           "rank": 3,
           "name": "Utopai X",
           "creator": "Utopai Studios",
-          "score": 1150.0,
+          "score": 1151.0,
           "meta": "Sep 2026 · No API available",
           "previous_rank": 3,
           "rank_delta": 0
@@ -2088,7 +2088,7 @@
           "rank": 5,
           "name": "Dreamina Seedance 2.0",
           "creator": "ByteDance Seed",
-          "score": 1142.0,
+          "score": 1141.0,
           "meta": "Mar 2026 · $22.45 /min",
           "previous_rank": 5,
           "rank_delta": 0
@@ -2097,7 +2097,7 @@
           "rank": 6,
           "name": "Kling 4.0",
           "creator": "KlingAI",
-          "score": 1138.0,
+          "score": 1140.0,
           "meta": "Oct 2026 · $12.60 /min",
           "previous_rank": 6,
           "rank_delta": 0
@@ -2124,7 +2124,7 @@
           "rank": 9,
           "name": "HiDream-O1-Video-1.1",
           "creator": "HiDream",
-          "score": 1128.0,
+          "score": 1129.0,
           "meta": "Nov 2026 · $6.00 /min",
           "previous_rank": 9,
           "rank_delta": 0
@@ -2148,7 +2148,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-07T00:27:26.464254+00:00",
+      "fetched_at": "2026-12-07T08:44:48.385100+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2163,7 +2163,7 @@
           "rank": 2,
           "name": "Hyperflow H3",
           "creator": "Video Rebirth",
-          "score": 1123.0,
+          "score": 1124.0,
           "meta": "Sep 2026 · $9.00 /min",
           "previous_rank": 2,
           "rank_delta": 0
@@ -2181,7 +2181,7 @@
           "rank": 4,
           "name": "LTX-2.5 Fast",
           "creator": "Lightricks",
-          "score": 918.0,
+          "score": 917.0,
           "meta": "Aug 2026 · $7.80 /min",
           "previous_rank": 4,
           "rank_delta": 0
@@ -2190,7 +2190,7 @@
           "rank": 5,
           "name": "LTX-2.5 Pro",
           "creator": "Lightricks",
-          "score": 914.0,
+          "score": 915.0,
           "meta": "Aug 2026 · $10.20 /min",
           "previous_rank": 5,
           "rank_delta": 0
@@ -2208,7 +2208,7 @@
           "rank": 7,
           "name": "LTX-2.3 Fast",
           "creator": "Lightricks",
-          "score": 830.0,
+          "score": 831.0,
           "meta": "Mar 2026 · $3.60 /min",
           "previous_rank": 7,
           "rank_delta": 0
@@ -2223,13 +2223,13 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false",
       "score_label": "Elo",
-      "fetched_at": "2026-12-07T00:27:26.504232+00:00",
+      "fetched_at": "2026-12-07T08:44:48.413677+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "MAGI-2",
           "creator": "Sand.ai",
-          "score": 1153.0,
+          "score": 1154.0,
           "meta": "Nov 2026 · $4.80 /min",
           "previous_rank": 1,
           "rank_delta": 0
@@ -2238,7 +2238,7 @@
           "rank": 2,
           "name": "Utopai X",
           "creator": "Utopai Studios",
-          "score": 1148.0,
+          "score": 1147.0,
           "meta": "Sep 2026 · No API available",
           "previous_rank": 2,
           "rank_delta": 0
@@ -2256,7 +2256,7 @@
           "rank": 4,
           "name": "HiDream-O1-Video-1.1",
           "creator": "HiDream",
-          "score": 1130.0,
+          "score": 1131.0,
           "meta": "Nov 2026 · $6.00 /min",
           "previous_rank": 4,
           "rank_delta": 0
@@ -2265,7 +2265,7 @@
           "rank": 5,
           "name": "Dreamina Seedance 2.5",
           "creator": "ByteDance Seed",
-          "score": 1127.0,
+          "score": 1126.0,
           "meta": "Jul 2026 · $34.12 /min",
           "previous_rank": 5,
           "rank_delta": 0
@@ -2292,7 +2292,7 @@
           "rank": 8,
           "name": "Bach 1.0 Pro",
           "creator": "Video Rebirth",
-          "score": 1122.0,
+          "score": 1123.0,
           "meta": "Sep 2026 · $7.20 /min",
           "previous_rank": 8,
           "rank_delta": 0
@@ -2325,7 +2325,7 @@
       "note": "Silent-video arena ranking, filtered to open weights.",
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false&open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-07T00:27:26.537896+00:00",
+      "fetched_at": "2026-12-07T08:44:48.438382+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2367,7 +2367,7 @@
           "rank": 5,
           "name": "LTX-2.5 Pro",
           "creator": "Lightricks",
-          "score": 895.0,
+          "score": 893.0,
           "meta": "Aug 2026 · $10.20 /min",
           "previous_rank": 5,
           "rank_delta": 0
@@ -2376,7 +2376,7 @@
           "rank": 6,
           "name": "LTX-2.3 Fast",
           "creator": "Lightricks",
-          "score": 817.0,
+          "score": 818.0,
           "meta": "Mar 2026 · $3.60 /min",
           "previous_rank": 6,
           "rank_delta": 0
@@ -2385,7 +2385,7 @@
           "rank": 7,
           "name": "LTX-2.3 Pro",
           "creator": "Lightricks",
-          "score": 811.0,
+          "score": 812.0,
           "meta": "Mar 2026 · $4.80 /min",
           "previous_rank": 7,
           "rank_delta": 0
@@ -2400,7 +2400,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/music/leaderboard/instrumental",
       "score_label": "Elo",
-      "fetched_at": "2026-12-07T00:27:26.539613+00:00",
+      "fetched_at": "2026-12-07T08:44:48.439552+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2502,7 +2502,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-07T00:27:26.557537+00:00",
+      "fetched_at": "2026-12-07T08:44:48.452990+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2604,7 +2604,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models?weights=open",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-07T00:27:26.570346+00:00",
+      "fetched_at": "2026-12-07T08:44:48.462786+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2706,13 +2706,13 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "score_label": "Elo",
-      "fetched_at": "2026-12-07T00:27:26.581231+00:00",
+      "fetched_at": "2026-12-07T08:44:48.469895+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "GPT Image 2.6 Sunburst (max)",
           "creator": "OpenAI",
-          "score": 1266.0,
+          "score": 1265.0,
           "meta": "Nov 2026 · $210.72 /1k imgs",
           "previous_rank": 1,
           "rank_delta": 0
@@ -2739,7 +2739,7 @@
           "rank": 4,
           "name": "MAI-Image-2.7",
           "creator": "Microsoft AI",
-          "score": 1215.0,
+          "score": 1214.0,
           "meta": "Nov 2026 · $34.82 /1k imgs",
           "previous_rank": 4,
           "rank_delta": 0
@@ -2757,7 +2757,7 @@
           "rank": 6,
           "name": "GPT Image 2 (high)",
           "creator": "OpenAI",
-          "score": 1195.0,
+          "score": 1197.0,
           "meta": "Apr 2026 · $211.00 /1k imgs",
           "previous_rank": 6,
           "rank_delta": 0
@@ -2775,7 +2775,7 @@
           "rank": 8,
           "name": "FLUX 3.1 Image (Fast)",
           "creator": "Black Forest Labs",
-          "score": 1184.0,
+          "score": 1183.0,
           "meta": "Dec 2026 · $15.00 /1k imgs",
           "previous_rank": 8,
           "rank_delta": 0
@@ -2793,7 +2793,7 @@
           "rank": 10,
           "name": "Nano Banana 2.1",
           "creator": "Google",
-          "score": 1172.0,
+          "score": 1173.0,
           "meta": "Oct 2026 · $33.60 /1k imgs",
           "previous_rank": 10,
           "rank_delta": 0
@@ -2808,13 +2808,13 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-07T00:27:26.584783+00:00",
+      "fetched_at": "2026-12-07T08:44:48.472555+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "Ming-Image-0.2-Design",
           "creator": "InclusionAI",
-          "score": 1093.0,
+          "score": 1094.0,
           "meta": "Nov 2026 · Coming soon",
           "previous_rank": 1,
           "rank_delta": 0
@@ -2823,7 +2823,7 @@
           "rank": 2,
           "name": "H3-Image",
           "creator": "MiniMax",
-          "score": 1065.0,
+          "score": 1066.0,
           "meta": "Nov 2026 · $21.79 /1k imgs",
           "previous_rank": 2,
           "rank_delta": 0
@@ -2841,7 +2841,7 @@
           "rank": 4,
           "name": "FLUX 3 Image Klein",
           "creator": "Black Forest Labs",
-          "score": 1039.0,
+          "score": 1038.0,
           "meta": "Oct 2026 · $9.00 /1k imgs",
           "previous_rank": 4,
           "rank_delta": 0
@@ -2850,7 +2850,7 @@
           "rank": 5,
           "name": "Fibo 2.0",
           "creator": "Bria",
-          "score": 1037.0,
+          "score": 1038.0,
           "meta": "Oct 2026 · $32.00 /1k imgs",
           "previous_rank": 5,
           "rank_delta": 0
@@ -2895,7 +2895,7 @@
           "rank": 10,
           "name": "FLUX.2 [dev] Turbo",
           "creator": "Fal",
-          "score": 997.0,
+          "score": 998.0,
           "meta": "Dec 2025 · $8.00 /1k imgs",
           "previous_rank": 10,
           "rank_delta": 0
@@ -2910,7 +2910,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
       "score_label": "Elo",
-      "fetched_at": "2026-12-07T00:27:26.594297+00:00",
+      "fetched_at": "2026-12-07T08:44:48.479499+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3012,7 +3012,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-07T00:27:26.596682+00:00",
+      "fetched_at": "2026-12-07T08:44:48.481235+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3254,13 +3254,13 @@
         "closed_winner": {
           "model": "GPT Image 2.6 Sunburst (max)",
           "developer": "OpenAI",
-          "score": "1266",
+          "score": "1265",
           "released": "Nov 2026"
         },
         "open_winner": {
           "model": "Ming-Image-0.2-Design",
           "developer": "InclusionAI",
-          "score": "1093",
+          "score": "1094",
           "released": "Nov 2026"
         },
         "runner_up": {
@@ -3280,7 +3280,7 @@
         "closed_winner": {
           "model": "Dreamina Seedance 2.5",
           "developer": "ByteDance Seed",
-          "score": "1162",
+          "score": "1163",
           "released": "Jul 2026"
         },
         "open_winner": {
@@ -3329,89 +3329,89 @@
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-07T00:27:03.315059+00:00",
+        "checked_at": "2026-12-07T08:44:24.258377+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-07T00:27:03.315059+00:00"
+        "last_ok_at": "2026-12-07T08:44:24.258377+00:00"
       },
       {
         "name": "AI Search",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-07T00:27:02.278677+00:00",
+        "checked_at": "2026-12-07T08:44:23.127173+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-07T00:27:02.278677+00:00"
+        "last_ok_at": "2026-12-07T08:44:23.127173+00:00"
       },
       {
         "name": "Bijan Bowen",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-07T00:27:06.386455+00:00",
+        "checked_at": "2026-12-07T08:44:27.559083+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-07T00:27:06.386455+00:00"
+        "last_ok_at": "2026-12-07T08:44:27.559083+00:00"
       },
       {
         "name": "Fireship",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-07T00:27:04.338237+00:00",
+        "checked_at": "2026-12-07T08:44:25.283834+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-07T00:27:04.338237+00:00"
+        "last_ok_at": "2026-12-07T08:44:25.283834+00:00"
       },
       {
         "name": "Google AI Blog",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-07T00:27:10.923287+00:00",
+        "checked_at": "2026-12-07T08:44:32.447743+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-07T00:27:10.923287+00:00"
+        "last_ok_at": "2026-12-07T08:44:32.447743+00:00"
       },
       {
         "name": "Google DeepMind",
         "ok": true,
         "items": 25,
         "error": null,
-        "checked_at": "2026-12-07T00:27:09.719386+00:00",
+        "checked_at": "2026-12-07T08:44:31.197800+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-07T00:27:09.719386+00:00"
+        "last_ok_at": "2026-12-07T08:44:31.197800+00:00"
       },
       {
         "name": "Hugging Face Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-07T00:27:08.610742+00:00",
+        "checked_at": "2026-12-07T08:44:30.013343+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-07T00:27:08.610742+00:00"
+        "last_ok_at": "2026-12-07T08:44:30.013343+00:00"
       },
       {
         "name": "MIT Technology Review AI",
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-07T00:27:14.613052+00:00",
+        "checked_at": "2026-12-07T08:44:36.348620+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-07T00:27:14.613052+00:00"
+        "last_ok_at": "2026-12-07T08:44:36.348620+00:00"
       },
       {
         "name": "TechCrunch AI",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-07T00:27:13.508032+00:00",
+        "checked_at": "2026-12-07T08:44:35.260605+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-07T00:27:13.508032+00:00"
+        "last_ok_at": "2026-12-07T08:44:35.260605+00:00"
       },
       {
         "name": "The Batch",
         "ok": false,
         "items": 4,
         "error": "403 Client Error: Forbidden for url: https://www.deeplearning.ai/the-batch/",
-        "checked_at": "2026-12-07T00:27:15.663396+00:00",
-        "failed_streak": 2,
+        "checked_at": "2026-12-07T08:44:37.424737+00:00",
+        "failed_streak": 3,
         "last_ok_at": "2026-12-06T09:54:27.965516+00:00"
       },
       {
@@ -3419,35 +3419,35 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-07T00:27:12.438568+00:00",
+        "checked_at": "2026-12-07T08:44:34.128644+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-07T00:27:12.438568+00:00"
+        "last_ok_at": "2026-12-07T08:44:34.128644+00:00"
       },
       {
         "name": "Two Minute Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-07T00:27:05.362671+00:00",
+        "checked_at": "2026-12-07T08:44:26.384881+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-07T00:27:05.362671+00:00"
+        "last_ok_at": "2026-12-07T08:44:26.384881+00:00"
       },
       {
         "name": "World of AI",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-07T00:27:07.427994+00:00",
+        "checked_at": "2026-12-07T08:44:28.754529+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-07T00:27:07.427994+00:00"
+        "last_ok_at": "2026-12-07T08:44:28.754529+00:00"
       }
     ],
     "leaderboards": {
       "ok": 13,
       "failed": 0,
-      "checked_at": "2026-12-07T00:27:26.603375+00:00",
+      "checked_at": "2026-12-07T08:44:48.484426+00:00",
       "failed_streak": 0,
-      "last_ok_at": "2026-12-07T00:27:26.603375+00:00"
+      "last_ok_at": "2026-12-07T08:44:48.484426+00:00"
     }
   }
 }
