@@ -147,6 +147,56 @@ def test_entry_image_falls_back_to_inline_image():
     )
 
 
+def test_clean_summary_strips_syndication_boilerplate():
+    text = (
+        "Claude Enterprise customers can now let an automatic router choose which "
+        "model handles each chat. The article Claude Enterprise gets an automatic "
+        "model router appeared first on The Decoder ."
+    )
+    assert fetch.clean_summary(text) == (
+        "Claude Enterprise customers can now let an automatic router choose which "
+        "model handles each chat."
+    )
+
+    newsletter = (
+        "This story originally appeared in The Algorithm, our weekly newsletter on "
+        "AI. To get stories like this in your inbox first, sign up here. "
+        "Cryptography hides sensitive data."
+    )
+    assert fetch.clean_summary(newsletter) == "Cryptography hides sensitive data."
+
+    assert fetch.clean_summary("Body text. Continue reading...") == "Body text."
+    assert fetch.clean_summary("Body text. Read more »") == "Body text."
+
+
+def test_entry_summary_prefers_real_content_over_short_caption():
+    entry = {
+        "summary": "a video showing the flow launch film",
+        "content": [
+            {
+                "value": (
+                    "<img src='https://example.com/hero.webp'>Google Flow agent "
+                    "enters experimental preview for AI Ultra, helping turn briefs "
+                    "into finished multi-shot videos in one workspace."
+                )
+            }
+        ],
+    }
+    summary = fetch.entry_summary(entry, 300)
+    assert summary.startswith("Google Flow agent enters experimental preview")
+    assert "a video showing" not in summary
+
+
+def test_entry_summary_falls_back_to_summary_when_content_is_shorter():
+    entry = {
+        "summary": "<p>A sufficiently detailed teaser paragraph with the key facts.</p>",
+        "content": [{"value": "Short"}],
+    }
+    assert fetch.entry_summary(entry, 300) == (
+        "A sufficiently detailed teaser paragraph with the key facts."
+    )
+
+
 def test_make_item_drops_unsafe_urls_and_keeps_missing_date():
     item = fetch.make_item(
         item_id="rss:test",

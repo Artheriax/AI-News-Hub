@@ -119,6 +119,50 @@ def strip_html(text: str) -> str:
     return html_lib.unescape(re.sub(r"\s+", " ", text)).strip()
 
 
+_BOILERPLATE_PATTERNS = [
+    # MIT Technology Review newsletter intro.
+    re.compile(r"^This story originally appeared in\b.*?sign up here\.\s*", re.I | re.S),
+    # WordPress / The Decoder footer: "The article ... appeared first on ...".
+    re.compile(r"\s*The (?:article|post)\b.*?\bappeared first on\b.*$", re.I | re.S),
+    re.compile(r"\s*\bappeared first on\b.*$", re.I | re.S),
+    # Common "Continue reading..." teasers.
+    re.compile(
+        r"\s*(?:Continue reading|Read more|Read the full (?:story|article))\s*(?:…|\.\.\.|»|→|›).*$",
+        re.I | re.S,
+    ),
+    re.compile(r"\s*(?:Continue reading|Read more)\s*$", re.I),
+]
+
+
+def clean_summary(text: str) -> str:
+    """Strip syndication boilerplate and normalize whitespace."""
+    cleaned = (text or "").strip()
+    for pattern in _BOILERPLATE_PATTERNS:
+        cleaned = pattern.sub("", cleaned)
+    return re.sub(r"\s+", " ", cleaned).strip()
+
+
+def entry_summary(entry, limit: int) -> str:
+    """Pick the most informative cleaned summary across RSS summary/content fields.
+
+    Some feeds (e.g. Google's blog) expose only an image alt caption in
+    ``summary`` while ``content`` holds the real description.
+    """
+    summary_text = clean_summary(strip_html(entry.get("summary") or ""))
+    content_parts = []
+    for content in entry.get("content") or []:
+        if isinstance(content, dict) and content.get("value"):
+            content_parts.append(strip_html(content["value"]))
+    content_text = clean_summary(" ".join(content_parts))
+    text = summary_text
+    if content_text and (
+        not summary_text
+        or len(content_text) > max(len(summary_text) * 1.5, len(summary_text) + 40)
+    ):
+        text = content_text
+    return clip_text(text, limit)
+
+
 def make_item(
     *,
     item_id: str,
@@ -239,7 +283,7 @@ def fetch_rss(src: dict, limit: int) -> list[dict]:
                 source=src["name"],
                 category=src.get("category", "news"),
                 published=entry_datetime(entry),
-                summary=clip_text(strip_html(entry.get("summary", "")), 300),
+                summary=entry_summary(entry, 300),
                 thumbnail=_entry_image(entry, src["url"]),
                 extra={"kind": "article"},
             )

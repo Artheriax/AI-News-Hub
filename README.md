@@ -21,6 +21,8 @@ A failing source keeps its previous items. A source that responds successfully b
 
 Items without a publication date keep their previous date when possible; genuinely new undated items use the fetch time. Future-dated items are clamped so they cannot pin the top of the feed indefinitely. All URLs are restricted to `http(s)`.
 
+RSS summaries are cleaned of syndication boilerplate ("The article … appeared first on …", "Continue reading…") and prefer the longer real description in `content` when a feed's `summary` is only an image caption.
+
 ## Local usage
 
 ```bash
@@ -52,15 +54,15 @@ Static site (no framework): [`index.html`](index.html), [`app.js`](app.js), [`st
 
 - Dark (#161616/#222) + light themes, **Lexend** typeface, yellow/magenta/cyan accents
 - Animated particle background (canvas; static frame when reduced motion is requested) + smooth load/scroll reveals
-- Unified timeline (videos, articles, papers, newsletter issues) — 12 items per page with Prev/Next
-- Source & category filters, search, dark mode; press `/` anywhere to jump to search
+- Unified timeline (videos, articles, papers, newsletter issues) — 12 items per page with Prev/Next, date dividers (Today / Yesterday / date), and search-match highlighting
+- Source & category filters, search (press `/` to focus, `Esc` to clear), reset-filters shortcut and helpful empty states, dark mode with theme-aware toggle icon
 - Saved items (localStorage, shareable `?saved=1` view)
-- Shareable state: `?q=`, `?category=`, `?source=`, `?saved=`, and `?page=` are synced to the URL; the structured-data search action works
-- YouTube thumbnails, source badges, vote counts for papers, relative timestamps
+- Shareable state: `?q=`, `?category=`, `?source=`, `?saved=`, `?board=`, and `?page=` are synced to the URL; the structured-data search action works
+- YouTube thumbnails, source badges, vote counts for papers, self-updating relative timestamps and freshness/stale state
 - **New data** pill when a newer `items.json` appears while the tab is open
-- Artificial Analysis leaderboard cards (top 10 per board) with per-board “as of” times and rank movement (▲/▼) between snapshots
+- Artificial Analysis leaderboard cards (top 10 per board) with per-board “as of” times, rank movement (▲/▼) between snapshots, and group filter chips (Image / Video / Music / Models / Speech)
 - **Best picks** (`Use model X for Y` per task, Closed/Open toggle) from curated [`data/tasks.yaml`](data/tasks.yaml); benchmark-task winners cite AI Release Tracker with canonical links, while media winners are refreshed from our own boards on every fetch
-- **Compare** (up to 3 models side-by-side across all boards, shareable `#compare?m=` links, winner highlights only when ≥2 picks score)
+- **Compare** (up to 3 models side-by-side across all boards, shareable `#compare?m=` links, no duplicate slots, per-model board-win summary, winner highlights only when ≥2 picks score, working Clear)
 - **New** badges for items since your last visit (auto-clear), loading skeletons, stale-data pill (>2h)
 - **PWA** (installable, offline shell) · SEO/OG tags · `sitemap.xml`/`robots.txt` · `404.html` · per-source **health chips** in the footer (including consecutive-failure streaks)
 - **RSS + JSON Feed** generated on every fetch from the latest 60 items

@@ -12,6 +12,7 @@ const state = {
   items: [],
   featured: [],
   leaderboards: [],
+  lbGroup: "all",
   bestPicks: null,
   openPatterns: [],
   pickLicense: "closed",
@@ -40,6 +41,9 @@ const els = {
   sourceFilter: document.getElementById("source-filter"),
   categoryFilters: document.getElementById("category-filters"),
   savedToggle: document.getElementById("saved-toggle"),
+  resetFilters: document.getElementById("reset-filters"),
+  emptyText: document.getElementById("empty-text"),
+  emptyClear: document.getElementById("empty-clear"),
   featured: document.getElementById("featured"),
   featuredList: document.getElementById("featured-list"),
   pagination: document.getElementById("pagination"),
@@ -47,6 +51,7 @@ const els = {
   nextPage: document.getElementById("next-page"),
   pageLabel: document.getElementById("page-label"),
   leaderboards: document.getElementById("leaderboards"),
+  lbFilters: document.getElementById("lb-filters"),
   lbGrid: document.getElementById("lb-grid"),
   bestPicks: document.getElementById("best-picks"),
   picksGrid: document.getElementById("picks-grid"),
@@ -77,6 +82,8 @@ function updateThemeToggle() {
     dark ? "Switch to light theme" : "Switch to dark theme",
   );
   els.themeToggle.title = dark ? "Switch to light theme" : "Switch to dark theme";
+  const icon = els.themeToggle.querySelector(".theme-icon");
+  if (icon) icon.textContent = dark ? "☀" : "☾";
 }
 
 function applyTheme(theme) {
@@ -171,6 +178,11 @@ function readFiltersFromUrl() {
   state.savedOnly = params.get("saved") === "1";
   const source = params.get("source") || "";
   state.source = state.items.some((item) => item.source === source) ? source : "";
+  const board = params.get("board") || "";
+  const groups = new Set(
+    state.leaderboards.map((lb) => lb.group).filter(Boolean),
+  );
+  state.lbGroup = board && groups.has(board) ? board : "all";
   const page = Number.parseInt(params.get("page") || "1", 10);
   state.page = Number.isFinite(page) && page > 0 ? page : 1;
 }
@@ -186,6 +198,8 @@ function writeFiltersToUrl() {
     else params.delete("source");
     if (state.savedOnly) params.set("saved", "1");
     else params.delete("saved");
+    if (state.lbGroup !== "all") params.set("board", state.lbGroup);
+    else params.delete("board");
     if (state.page > 1) params.set("page", String(state.page));
     else params.delete("page");
     const search = params.toString();
@@ -195,6 +209,15 @@ function writeFiltersToUrl() {
   } catch {
     /* ignore */
   }
+}
+
+function hasActiveFilters() {
+  return Boolean(
+    state.query ||
+      state.category !== "all" ||
+      state.source ||
+      state.savedOnly,
+  );
 }
 
 function categoryOf(item) {
@@ -216,12 +239,65 @@ function matches(item, options = {}) {
     return false;
   }
   if (state.query) {
-    const haystack = [item.title, item.source, item.summary, item.channel]
+    const haystack = [
+      item.title,
+      item.source,
+      item.summary,
+      item.channel,
+      CATEGORY_LABELS[categoryOf(item)] || categoryOf(item),
+    ]
       .join(" ")
       .toLowerCase();
     if (!haystack.includes(state.query)) return false;
   }
   return true;
+}
+
+function highlightText(text, query) {
+  const raw = String(text ?? "");
+  const needle = String(query || "").toLowerCase();
+  if (!needle) return escapeHtml(raw);
+  const lower = raw.toLowerCase();
+  let out = "";
+  let pos = 0;
+  let idx = lower.indexOf(needle, pos);
+  if (idx === -1) return escapeHtml(raw);
+  while (idx !== -1) {
+    out += escapeHtml(raw.slice(pos, idx));
+    out += `<mark class="hl">${escapeHtml(raw.slice(idx, idx + needle.length))}</mark>`;
+    pos = idx + needle.length;
+    idx = lower.indexOf(needle, pos);
+  }
+  out += escapeHtml(raw.slice(pos));
+  return out;
+}
+
+function dayKeyOf(iso) {
+  if (!iso) return "";
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return "";
+  return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(
+    date.getDate(),
+  ).padStart(2, "0")}`;
+}
+
+function dayLabelOf(iso) {
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return "";
+  const today = new Date();
+  const startOfDay = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  const diffDays = Math.round(
+    (startOfDay(today) - startOfDay(date)) / (24 * 60 * 60 * 1000),
+  );
+  if (diffDays === 0) return "Today";
+  if (diffDays === 1) return "Yesterday";
+  const sameYear = date.getFullYear() === today.getFullYear();
+  return date.toLocaleDateString(undefined, {
+    weekday: "long",
+    month: "short",
+    day: "numeric",
+    ...(sameYear ? {} : { year: "numeric" }),
+  });
 }
 
 const TABS = ["feed", "best-picks", "leaderboards", "compare"];
@@ -259,7 +335,10 @@ function showTab(tab, options) {
   state.tab = tab;
   syncTabVisibility();
   if (!options || options.scroll !== false) {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({
+      top: 0,
+      behavior: prefersReducedMotion() ? "auto" : "smooth",
+    });
   }
 }
 
@@ -333,7 +412,41 @@ function formatScore(value) {
 function renderLeaderboards() {
   if (!state.leaderboards.length) return;
   els.leaderboards.dataset.ready = "1";
-  els.lbGrid.innerHTML = state.leaderboards
+  const groups = [
+    ...new Set(state.leaderboards.map((lb) => lb.group).filter(Boolean)),
+  ];
+  if (state.lbGroup !== "all" && !groups.includes(state.lbGroup)) {
+    state.lbGroup = "all";
+  }
+  if (els.lbFilters) {
+    if (groups.length > 1) {
+      const counts = new Map();
+      for (const lb of state.leaderboards) {
+        if (lb.group) counts.set(lb.group, (counts.get(lb.group) || 0) + 1);
+      }
+      const chip = (key, label, count) => `
+        <button
+          type="button"
+          class="chip chip-sm"
+          data-lb-group="${escapeHtml(key)}"
+          aria-pressed="${state.lbGroup === key}"
+        >${escapeHtml(label)} (${count})</button>`;
+      els.lbFilters.innerHTML =
+        chip("all", "All boards", state.leaderboards.length) +
+        groups
+          .map((group) => chip(group, group, counts.get(group) || 0))
+          .join("");
+      els.lbFilters.hidden = false;
+    } else {
+      els.lbFilters.innerHTML = "";
+      els.lbFilters.hidden = true;
+    }
+  }
+  const boards =
+    state.lbGroup === "all"
+      ? state.leaderboards
+      : state.leaderboards.filter((lb) => lb.group === state.lbGroup);
+  els.lbGrid.innerHTML = boards
     .map((lb) => {
       const variant = lb.variant
         ? `<span class="badge lb-variant">${escapeHtml(lb.variant)}</span>`
@@ -586,53 +699,76 @@ function writeCompareToHash() {
     const params = new URLSearchParams();
     for (const name of state.compare) params.append("m", slugifyModel(name));
     const base = "#compare";
-    const next = state.compare.length ? `${base}?${params.toString()}` : base;
+    const next =
+      location.pathname +
+      location.search +
+      (state.compare.length ? `${base}?${params.toString()}` : base);
     history.replaceState(null, "", next);
   } catch {
     /* ignore */
   }
 }
 
+function compareOptionsHtml(selected, others) {
+  const options = [];
+  const known = state.modelsIndex.some((m) => m.name === selected);
+  if (selected && !known) {
+    options.push(
+      `<option value="${escapeHtml(selected)}" selected>${escapeHtml(selected)} (not on boards)</option>`,
+    );
+  }
+  for (const m of state.modelsIndex) {
+    if (m.name !== selected && others.includes(m.name)) continue;
+    const isSelected = m.name === selected ? " selected" : "";
+    options.push(
+      `<option value="${escapeHtml(m.name)}"${isSelected}>${escapeHtml(m.display)}${m.open ? " · open" : ""} (${m.boards.length})</option>`,
+    );
+  }
+  return options.join("");
+}
+
 function renderCompare() {
   if (!els.compareSlots || !els.compareBody) return;
   els.compare.dataset.ready = "1";
-  if (!state.compare.length) {
-    state.compare = defaultCompareSelection();
-    if (readCompareFromHash()) state.compare = readCompareFromHash();
-  }
-  const options = state.modelsIndex
-    .map((m) => `<option value="${escapeHtml(m.name)}">${escapeHtml(m.display)}${m.open ? " · open" : ""} (${m.boards.length})</option>`)
-    .join("");
   els.compareSlots.innerHTML = state.compare
-    .map(
-      (name, i) => `
+    .map((name, i) => {
+      const others = state.compare.filter((_, j) => j !== i);
+      return `
       <label class="compare-slot">
         <span class="muted">Model ${i + 1}</span>
         <select data-slot="${i}" aria-label="Compare model ${i + 1}">
-          ${options
-            .replace(
-              `value="${escapeHtml(name)}"`,
-              `value="${escapeHtml(name)}" selected`,
-            )}
+          ${compareOptionsHtml(name, others)}
         </select>
         <button type="button" class="icon-btn compare-remove" data-remove="${i}" aria-label="Remove model ${i + 1}">×</button>
-      </label>`,
-    )
+      </label>`;
+    })
     .join("");
   els.compareAdd.disabled = state.compare.length >= 3;
   // Head
   els.compareHead.innerHTML =
     `<th scope="col">Board</th>` +
     state.compare
-      .map(
-        (name) => {
-          const rec = state.modelsIndex.find((m) => m.name === name);
-          const badge = rec && rec.open ? ' <span class="badge badge-open">Open</span>' : "";
-          return `<th scope="col">${escapeHtml(name)}${badge}</th>`;
-        },
-      )
+      .map((name) => {
+        const rec = state.modelsIndex.find((m) => m.name === name);
+        const badge =
+          rec && rec.open ? ' <span class="badge badge-open">Open</span>' : "";
+        return `<th scope="col">${escapeHtml(name)}${badge}</th>`;
+      })
       .join("");
+  if (els.compareHint) {
+    els.compareHint.textContent = state.compare.length
+      ? `${state.compare.length}/3 models · ${state.modelsIndex.length} models indexed from ${state.leaderboards.length} boards`
+      : "Add a model to start comparing.";
+  }
+  if (!state.compare.length) {
+    els.compareBody.innerHTML =
+      '<tr><td class="cmp-empty muted">Pick up to 3 models above to compare them across every board.</td></tr>';
+    renderPopularCompare();
+    syncTabVisibility();
+    return;
+  }
   // Body rows: one per leaderboard, plus overview rows.
+  const wins = state.compare.map(() => 0);
   const rows = state.leaderboards.map((lb) => {
     const cells = state.compare.map((name) => compareEntryFor(name, lb.id));
     const scored = cells.filter((c) => c && typeof c.score === "number");
@@ -645,6 +781,7 @@ function renderCompare() {
           bestIdx = idx;
         }
       });
+      if (bestIdx >= 0) wins[bestIdx] += 1;
     }
     const tds = cells
       .map((c, idx) => {
@@ -662,7 +799,14 @@ function renderCompare() {
     const label = `${escapeHtml(lb.label)}${lb.variant ? ` <span class="muted">· ${escapeHtml(lb.variant)}</span>` : ""}`;
     return `<tr><th scope="row">${label}<span class="cmp-sub muted">${escapeHtml(lb.score_label || "")}</span></th>${tds}</tr>`;
   });
-  // Overview rows: boards present + feed mentions.
+  // Overview rows: board wins, boards present, feed mentions.
+  const maxWins = Math.max(0, ...wins);
+  const winsCells = wins
+    .map((count) => {
+      const lead = count > 0 && count === maxWins ? " cmp-win" : "";
+      return `<td class="cmp-cell cmp-wins${lead}">${count} ${count === 1 ? "board" : "boards"}</td>`;
+    })
+    .join("");
   const presence = state.compare
     .map((name) => {
       const rec = state.modelsIndex.find((m) => m.name === name);
@@ -676,14 +820,10 @@ function renderCompare() {
     })
     .join("");
   els.compareBody.innerHTML =
+    `<tr><th scope="row">Wins<span class="cmp-sub muted">boards led (≥2 scored)</span></th>${winsCells}</tr>` +
     rows.join("") +
     `<tr><th scope="row">Coverage<span class="cmp-sub muted">boards in top 10</span></th>${presence}</tr>` +
     `<tr><th scope="row">Feed<span class="cmp-sub muted">title mentions</span></th>${mentions}</tr>`;
-  if (els.compareHint) {
-    els.compareHint.textContent = state.compare.length
-      ? `${state.compare.length}/3 models · ${state.modelsIndex.length} models indexed from ${state.leaderboards.length} boards`
-      : "Add a model to start comparing.";
-  }
   renderPopularCompare();
   syncTabVisibility();
 }
@@ -720,6 +860,23 @@ function mediaHtml(item, index = 0) {
   )}</div>`;
 }
 
+function renderEmptyState() {
+  const active = hasActiveFilters();
+  if (els.resetFilters) els.resetFilters.hidden = !active;
+  if (els.emptyClear) els.emptyClear.hidden = !active;
+  if (!els.emptyText) return;
+  if (state.savedOnly && state.saved.size === 0) {
+    els.emptyText.textContent =
+      "No saved items yet — tap ☆ on any story to save it for later.";
+  } else if (state.savedOnly) {
+    els.emptyText.textContent = "No saved items match your current filters.";
+  } else if (!state.items.length) {
+    els.emptyText.textContent = "No items available right now — check back soon.";
+  } else {
+    els.emptyText.textContent = "No items match your filters.";
+  }
+}
+
 function renderTimeline() {
   const visible = state.items.filter(matches);
   const totalPages = Math.max(1, Math.ceil(visible.length / PAGE_SIZE));
@@ -734,6 +891,7 @@ function renderTimeline() {
     : `Showing 0 of ${state.items.length} items`;
   state.feedEmptyHidden = visible.length > 0;
   els.empty.hidden = state.tab !== "feed" || state.feedEmptyHidden;
+  renderEmptyState();
 
   const showPager = visible.length > PAGE_SIZE;
   state.pagerVisible = showPager;
@@ -744,20 +902,30 @@ function renderTimeline() {
     els.nextPage.disabled = state.page >= totalPages;
   }
 
-  els.timeline.innerHTML = pageItems
-    .map((item, index) => {
-      const category = categoryOf(item);
-      const upvotes =
-        typeof item.upvotes === "number"
-          ? `<span class="upvotes">▲ ${item.upvotes}</span>`
-          : "";
-      const publishedMs = Date.parse(item.published || "");
-      const isNew =
-        state.seenTs != null &&
-        !Number.isNaN(publishedMs) &&
-        publishedMs > state.seenTs;
-      const saved = state.saved.has(item.id);
-      return `
+  const chunks = [];
+  let lastDay = "";
+  pageItems.forEach((item, index) => {
+    const day = dayKeyOf(item.published);
+    if (day && day !== lastDay) {
+      chunks.push(
+        `<h3 class="date-divider" title="${escapeHtml(formatDate(item.published))}"><span>${escapeHtml(
+          dayLabelOf(item.published),
+        )}</span></h3>`,
+      );
+      lastDay = day;
+    }
+    const category = categoryOf(item);
+    const upvotes =
+      typeof item.upvotes === "number"
+        ? `<span class="upvotes">▲ ${item.upvotes}</span>`
+        : "";
+    const publishedMs = Date.parse(item.published || "");
+    const isNew =
+      state.seenTs != null &&
+      !Number.isNaN(publishedMs) &&
+      publishedMs > state.seenTs;
+    const saved = state.saved.has(item.id);
+    chunks.push(`
         <article class="card">
           <div class="card-media">${mediaHtml(item, index)}</div>
           <div class="card-body">
@@ -769,19 +937,22 @@ function renderTimeline() {
               ${isNew ? '<span class="badge badge-new">New</span>' : ""}
             </div>
             <h3 class="card-title">
-              <a href="${escapeHtml(safeHref(item.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(
+              <a href="${escapeHtml(safeHref(item.url))}" target="_blank" rel="noopener noreferrer">${highlightText(
                 item.title,
+                state.query,
               )}</a>
             </h3>
             ${
               item.summary
-                ? `<p class="card-summary">${escapeHtml(item.summary)}</p>`
+                ? `<p class="card-summary">${highlightText(item.summary, state.query)}</p>`
                 : ""
             }
             <div class="card-footer">
-              <time datetime="${escapeHtml(item.published || "")}" title="${escapeHtml(
-                formatDate(item.published),
-              )}">${escapeHtml(formatWhen(item.published))}</time>
+              <time datetime="${escapeHtml(item.published || "")}" data-when="${escapeHtml(
+                item.published || "",
+              )}" title="${escapeHtml(formatDate(item.published))}">${escapeHtml(
+                formatWhen(item.published),
+              )}</time>
               <div class="card-actions">
                 <button
                   type="button"
@@ -795,9 +966,9 @@ function renderTimeline() {
               </div>
             </div>
           </div>
-        </article>`;
-    })
-    .join("");
+        </article>`);
+  });
+  els.timeline.innerHTML = chunks.join("");
 }
 
 function renderAll() {
@@ -986,6 +1157,23 @@ function updateFreshness(iso) {
   els.freshnessText.textContent = stale
     ? `Stale · updated ${time}`
     : `Updated ${time}`;
+  if (els.updated) {
+    const full = date.toLocaleString(undefined, {
+      year: "numeric",
+      month: "short",
+      day: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+    });
+    els.updated.textContent = `Last refresh: ${full}`;
+  }
+}
+
+function refreshRelativeTimes() {
+  document.querySelectorAll("time[data-when]").forEach((el) => {
+    el.textContent = formatWhen(el.dataset.when);
+  });
+  if (state.generatedAt) updateFreshness(state.generatedAt);
 }
 
 function renderHealth(health) {
@@ -1054,8 +1242,12 @@ async function checkForUpdates() {
 function startRefreshWatch() {
   if (refreshTimer) return;
   refreshTimer = setInterval(checkForUpdates, 5 * 60 * 1000);
+  setInterval(refreshRelativeTimes, 60 * 1000);
   document.addEventListener("visibilitychange", () => {
-    if (!document.hidden) checkForUpdates();
+    if (!document.hidden) {
+      checkForUpdates();
+      refreshRelativeTimes();
+    }
   });
 }
 
@@ -1092,9 +1284,6 @@ async function load() {
       state.pickLicense = savedLicense;
     }
     updateFreshness(data.generated_at);
-    if (els.updated && data.generated_at) {
-      els.updated.textContent = `Updated ${formatDate(data.generated_at)}`;
-    }
     readFiltersFromUrl();
     renderFeatured();
     renderLeaderboards();
@@ -1113,16 +1302,41 @@ async function load() {
     els.status.textContent = `Failed to load data: ${error.message}`;
     els.timeline.innerHTML = "";
     els.empty.hidden = false;
-    els.empty.innerHTML =
-      "<p>Could not load <code>data/items.json</code>. Run <code>python fetch.py</code> first.</p>";
+    if (els.emptyText) {
+      els.emptyText.textContent =
+        "Could not load data/items.json. Run python fetch.py first.";
+    }
+    if (els.emptyClear) els.emptyClear.hidden = true;
+    if (els.resetFilters) els.resetFilters.hidden = true;
   }
+}
+
+function clearFilters() {
+  state.query = "";
+  state.category = "all";
+  state.source = "";
+  state.savedOnly = false;
+  state.page = 1;
+  if (els.search) els.search.value = "";
+  renderAll();
+  writeFiltersToUrl();
+}
+
+function prefersReducedMotion() {
+  return (
+    typeof window.matchMedia === "function" &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches
+  );
 }
 
 function goToPage(page) {
   state.page = page;
   renderTimeline();
   writeFiltersToUrl();
-  els.timeline.scrollIntoView({ behavior: "smooth", block: "start" });
+  els.timeline.scrollIntoView({
+    behavior: prefersReducedMotion() ? "auto" : "smooth",
+    block: "start",
+  });
 }
 
 function bindEvents() {
@@ -1139,6 +1353,17 @@ function bindEvents() {
     }, 200);
   });
 
+  els.search.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || !els.search.value) return;
+    els.search.value = "";
+    clearTimeout(searchTimer);
+    state.query = "";
+    state.page = 1;
+    renderCategories(state.items);
+    renderTimeline();
+    writeFiltersToUrl();
+  });
+
   els.sourceFilter.addEventListener("change", (event) => {
     state.source = event.target.value;
     state.page = 1;
@@ -1146,6 +1371,22 @@ function bindEvents() {
     renderTimeline();
     writeFiltersToUrl();
   });
+
+  if (els.resetFilters) {
+    els.resetFilters.addEventListener("click", clearFilters);
+  }
+  if (els.emptyClear) {
+    els.emptyClear.addEventListener("click", clearFilters);
+  }
+  if (els.lbFilters) {
+    els.lbFilters.addEventListener("click", (event) => {
+      const btn = event.target.closest("[data-lb-group]");
+      if (!btn) return;
+      state.lbGroup = btn.dataset.lbGroup;
+      renderLeaderboards();
+      writeFiltersToUrl();
+    });
+  }
 
   els.categoryFilters.addEventListener("click", (event) => {
     const btn = event.target.closest("[data-category]");
@@ -1213,6 +1454,13 @@ function bindEvents() {
       return;
     }
     event.preventDefault();
+    try {
+      if (location.hash) {
+        history.replaceState(null, "", location.pathname + location.search);
+      }
+    } catch {
+      /* ignore */
+    }
     showTab("feed");
     els.search.focus();
   });
@@ -1222,6 +1470,7 @@ function bindEvents() {
     renderSavedToggle();
     renderCategories(state.items);
     renderSources(state.items);
+    renderLeaderboards();
     renderTimeline();
   });
 
