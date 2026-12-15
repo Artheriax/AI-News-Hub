@@ -1,5 +1,7 @@
+import io
 import json
 import xml.etree.ElementTree as ET
+import zipfile
 from datetime import UTC, datetime, timedelta
 
 import pytest
@@ -255,6 +257,234 @@ def test_make_health_row_tracks_failure_streak():
     assert failed["last_ok_at"] == "2026-11-01T00:00:00+00:00"
     assert recovered["failed_streak"] == 0
     assert recovered["last_ok_at"] == recovered["checked_at"]
+
+
+def _epoch_fixture() -> fetch.EpochData:
+    files = {
+        "model_metadata.csv": (
+            b"model_version,model_group,date,display_name,organization,country,"
+            b"accessibility,training_compute_flop\n"
+            b"model-a_low,Model A,2026-01-01,Model A (low),Acme,US,API access,\n"
+            b"model-a_max,Model A,2026-01-01,Model A (max),Acme,US,API access,\n"
+            b"model-b,Model B,2026-02-01,Model B,Beta,US,"
+            b"Open weights (unrestricted),\n"
+            b"model-c,Model C,2026-03-01,Model C,Gamma,US,API access,\n"
+        ),
+        "benchmark_metadata.csv": (
+            b"benchmark,in_eci,source_file,score_column,scale,random_baseline,"
+            b"score_ceiling,release_date,superseded_by\n"
+            b"Test Bench,True,test_bench.csv,Score,1.0,0.0,1.0,,\n"
+            b"Override Bench,False,,,1.0,0.0,1.0,,\n"
+        ),
+        "test_bench.csv": (
+            b"Model version,Score,Release date,Organization,Accuracy SE,"
+            b"Reasoning effort,Name\n"
+            b"model-a_low,0.70,2026-01-01,Acme,0.02,low,Model A low\n"
+            b"model-a_max,0.80,2026-01-01,Acme,0.01,high,Model A max\n"
+            b"model-b,0.60,2026-02-01,Beta,0.03,unknown,Model B\n"
+            b"model-c,0.40,2026-03-01,Gamma,,,Model C\n"
+            b",0.99,,,,,\n"
+        ),
+        "override.csv": (
+            b"Model version,Score,Release date,Organization,Name\n"
+            b"model-c,0.512,2026-03-01,Gamma,Model C\n"
+        ),
+        "epoch_capabilities_index/eci_scores.csv": (
+            b"Model,Display name,eci,eci_ci_low,eci_ci_high,date,Organization,"
+            b"Country (of organization),Model accessibility,Accessibility group,"
+            b"model_versions\n"
+            b"Model A,Model A,170.22,168.1,172.4,2026-01-01,Acme,US,"
+            b"API access,Closed weights,\n"
+            b"Model B,Model B,160.83,158.7,162.9,2026-02-01,Beta,US,"
+            b"Open weights (unrestricted),Open weights,\n"
+            b"Model C,Model C,155.0,150.0,160.0,2026-03-01,Gamma,US,"
+            b"API access,Closed weights,\n"
+        ),
+    }
+    return fetch.EpochData(files)
+
+
+def test_parse_epoch_benchmark_collapses_variants_and_filters_open():
+    data = _epoch_fixture()
+
+    entries = fetch.parse_epoch_benchmark(data, {"benchmark": "Test Bench"}, 10)
+
+    assert [entry["name"] for entry in entries] == ["Model A", "Model B", "Model C"]
+    assert entries[0]["rank"] == 1
+    assert entries[0]["score"] == 80.0
+    assert entries[0]["creator"] == "Acme"
+    assert entries[0]["meta"] == "2026-01-01 · high · ±1.0"
+    assert entries[0]["open"] is False
+    assert entries[1]["score"] == 60.0
+    assert entries[1]["meta"] == "2026-02-01 · ±3.0"
+    assert entries[1]["open"] is True
+    assert entries[2]["meta"] == "2026-03-01"
+
+    open_entries = fetch.parse_epoch_benchmark(
+        data, {"benchmark": "Test Bench", "open_only": True}, 10
+    )
+    assert [entry["name"] for entry in open_entries] == ["Model B"]
+    assert open_entries[0]["rank"] == 1
+
+
+def test_parse_epoch_benchmark_uses_definition_overrides():
+    data = _epoch_fixture()
+
+    entries = fetch.parse_epoch_benchmark(
+        data,
+        {
+            "benchmark": "Override Bench",
+            "source_file": "override.csv",
+            "score_column": "Score",
+        },
+        10,
+    )
+
+    assert entries[0]["name"] == "Model C"
+    assert entries[0]["score"] == 51.2
+
+
+def test_parse_epoch_eci_orders_and_filters_open():
+    data = _epoch_fixture()
+
+    entries = fetch.parse_epoch_eci(data, 10)
+
+    assert [entry["name"] for entry in entries] == ["Model A", "Model B", "Model C"]
+    assert entries[0]["score"] == 170.2
+    assert entries[0]["meta"] == "2026-01-01 · 95% CI 168.1–172.4"
+    assert entries[1]["open"] is True
+    assert entries[2]["open"] is False
+
+    open_entries = fetch.parse_epoch_eci(data, 10, open_only=True)
+    assert [entry["name"] for entry in open_entries] == ["Model B"]
+
+
+def test_unzip_epoch_data_reads_nested_csv():
+    buffer = io.BytesIO()
+    with zipfile.ZipFile(buffer, "w") as archive:
+        archive.writestr(
+            "epoch_capabilities_index/eci_scores.csv",
+            "Model,Display name,eci\nm1,Model One,150.0\n",
+        )
+        archive.writestr("model_metadata.csv", "model_version,model_group\nm1,Model One\n")
+
+    data = fetch.unzip_epoch_data(buffer.getvalue())
+
+    assert data.read_csv("epoch_capabilities_index/eci_scores.csv")[0]["eci"] == "150.0"
+
+
+def test_fetch_leaderboards_parses_epoch_without_network(monkeypatch):
+    data = _epoch_fixture()
+    monkeypatch.setattr(fetch, "fetch_epoch_data", lambda: data)
+    definitions = [
+        {
+            "id": "epoch-test",
+            "label": "Test Bench",
+            "group": "Benchmarks",
+            "url": "https://epoch.ai/benchmarks/test",
+            "parse": "epoch-benchmark",
+            "benchmark": "Test Bench",
+            "score_label": "Score (%)",
+        },
+        {
+            "id": "epoch-eci",
+            "label": "Epoch Capabilities Index",
+            "group": "Benchmarks",
+            "url": "https://epoch.ai/eci",
+            "parse": "epoch-eci",
+        },
+    ]
+    previous = [
+        {
+            "id": "epoch-test",
+            "entries": [
+                {"rank": 2, "name": "Model A"},
+                {"rank": 1, "name": "Model B"},
+            ],
+        }
+    ]
+
+    results, ok, failed = fetch.fetch_leaderboards(
+        definitions, delay=0, top_n=10, previous=previous
+    )
+
+    assert (ok, failed) == (2, 0)
+    by_id = {record["id"]: record for record in results}
+    assert by_id["epoch-test"]["score_label"] == "Score (%)"
+    assert by_id["epoch-test"]["entries"][0]["rank_delta"] == 1
+    assert by_id["epoch-eci"]["score_label"] == "Capabilities Index"
+    assert by_id["epoch-eci"]["entries"][0]["name"] == "Model A"
+
+
+def test_apply_board_picks_filters_open_models_and_formats_percent():
+    tasks = {
+        "tasks": [
+            {
+                "id": "coding",
+                "board_closed": "bench",
+                "board_open": "bench-open",
+            }
+        ]
+    }
+    boards = [
+        {
+            "id": "bench",
+            "score_label": "Resolved (%)",
+            "entries": [
+                {
+                    "name": "Open Leader",
+                    "creator": "OpenCo",
+                    "score": 90.0,
+                    "meta": "2026-01-01 · max",
+                    "open": True,
+                },
+                {
+                    "name": "Closed Model",
+                    "creator": "Acme",
+                    "score": 85.5,
+                    "meta": "2026-02-01",
+                    "open": False,
+                },
+                {
+                    "name": "Closed Two",
+                    "creator": "Beta",
+                    "score": 84.0,
+                    "meta": "2026-03-01",
+                    "open": False,
+                },
+            ],
+        },
+        {
+            "id": "bench-open",
+            "score_label": "Resolved (%)",
+            "entries": [
+                {
+                    "name": "Open Leader",
+                    "creator": "OpenCo",
+                    "score": 90.0,
+                    "meta": "2026-01-01",
+                    "open": True,
+                }
+            ],
+        },
+    ]
+
+    fetch.apply_board_picks(tasks, boards)
+
+    task = tasks["tasks"][0]
+    assert task["closed_winner"] == {
+        "model": "Closed Model",
+        "developer": "Acme",
+        "score": "85.5%",
+        "released": "2026-02-01",
+    }
+    assert task["open_winner"] == {
+        "model": "Open Leader",
+        "developer": "OpenCo",
+        "score": "90%",
+        "released": "2026-01-01",
+    }
+    assert task["runner_up"] == {"model": "Closed Two", "score": "84%"}
 
 
 def test_apply_board_picks_refreshes_media_winners():

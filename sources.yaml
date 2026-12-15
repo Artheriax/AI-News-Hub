@@ -175,3 +175,146 @@ leaderboards:
     url: https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice?open-weights=true
     page: /text-to-speech/leaderboard/provider-voice/open-weights
     parse: table
+
+  - id: epoch-eci
+    label: Epoch Capabilities Index
+    group: Benchmarks
+    url: https://epoch.ai/eci
+    parse: epoch-eci
+    score_label: Capabilities Index
+    note: Independent composite index of Epoch AI evaluations.
+
+  - id: epoch-eci-open
+    label: Epoch Capabilities Index
+    group: Benchmarks
+    variant: Open weights
+    url: https://epoch.ai/eci
+    parse: epoch-eci
+    open_only: true
+    score_label: Capabilities Index
+
+  - id: epoch-swe-bench-verified
+    label: SWE-bench Verified
+    group: Benchmarks
+    url: https://epoch.ai/benchmarks/swe-bench-verified
+    parse: epoch-benchmark
+    benchmark: SWE-Bench verified
+    source_file: swe_bench_verified.csv
+    score_column: Best score (across scorers)
+    score_label: Resolved (%)
+    note: Epoch-run evaluations with error bars and public logs.
+
+  - id: epoch-swe-bench-verified-open
+    label: SWE-bench Verified
+    group: Benchmarks
+    variant: Open weights
+    url: https://epoch.ai/benchmarks/swe-bench-verified
+    parse: epoch-benchmark
+    benchmark: SWE-Bench verified
+    source_file: swe_bench_verified.csv
+    score_column: Best score (across scorers)
+    score_label: Resolved (%)
+    open_only: true
+
+  - id: epoch-terminal-bench
+    label: Terminal-Bench
+    group: Benchmarks
+    url: https://epoch.ai/benchmarks/terminal-bench
+    parse: epoch-benchmark
+    benchmark: Terminal Bench
+    score_label: Accuracy (%)
+    note: Best score per model across agents/harnesses.
+
+  - id: epoch-terminal-bench-open
+    label: Terminal-Bench
+    group: Benchmarks
+    variant: Open weights
+    url: https://epoch.ai/benchmarks/terminal-bench
+    parse: epoch-benchmark
+    benchmark: Terminal Bench
+    score_label: Accuracy (%)
+    open_only: true
+
+  - id: epoch-hle
+    label: Humanity's Last Exam
+    group: Benchmarks
+    url: https://epoch.ai/benchmarks/hle
+    parse: epoch-benchmark
+    benchmark: HLE
+    source_file: hle_external.csv
+    score_column: Accuracy
+    score_label: Accuracy (%)
+    note: External results; best score per model.
+
+  - id: epoch-hle-open
+    label: Humanity's Last Exam
+    group: Benchmarks
+    variant: Open weights
+    url: https://epoch.ai/benchmarks/hle
+    parse: epoch-benchmark
+    benchmark: HLE
+    source_file: hle_external.csv
+    score_column: Accuracy
+    score_label: Accuracy (%)
+    open_only: true
+
+  - id: epoch-gpqa-diamond
+    label: GPQA Diamond
+    group: Benchmarks
+    url: https://epoch.ai/benchmarks/gpqa-diamond
+    parse: epoch-benchmark
+    benchmark: GPQA diamond
+    score_label: Accuracy (%)
+
+  - id: epoch-arc-agi-2
+    label: ARC-AGI-2
+    group: Benchmarks
+    url: https://epoch.ai/benchmarks/arc-agi-2
+    parse: epoch-benchmark
+    benchmark: ARC-AGI-2
+    score_label: Score (%)
+
+  - id: epoch-frontiermath
+    label: FrontierMath Tiers 1–3
+    group: Benchmarks
+    url: https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2
+    parse: epoch-benchmark
+    benchmark: FrontierMath-Tiers-1-3-v2-Private
+    score_label: Accuracy (%)
+    note: Private set, Tiers 1–3 (v2).
+
+  - id: epoch-simpleqa-verified
+    label: SimpleQA Verified
+    group: Benchmarks
+    url: https://epoch.ai/benchmarks/simple-qa-verified
+    parse: epoch-benchmark
+    benchmark: SimpleQA Verified
+    score_label: Accuracy (%)
+
+  - id: epoch-osworld-2
+    label: OSWorld 2.0
+    group: Benchmarks
+    url: https://epoch.ai/benchmarks/osworld-2
+    parse: epoch-benchmark
+    benchmark: OSWorld 2.0
+    score_label: Binary accuracy (%)
+    note: External results; best score per model/tool setting.
+
+  - id: epoch-osworld-2-open
+    label: OSWorld 2.0
+    group: Benchmarks
+    variant: Open weights
+    url: https://epoch.ai/benchmarks/osworld-2
+    parse: epoch-benchmark
+    benchmark: OSWorld 2.0
+    score_label: Binary accuracy (%)
+    open_only: true
+
+  - id: epoch-gdpval
+    label: GDPval
+    group: Benchmarks
+    url: https://epoch.ai/benchmarks/gdpval
+    parse: epoch-benchmark
+    benchmark: GDPval
+    score_label: Win rate (%)
+    note: External results; win rate vs. human experts.

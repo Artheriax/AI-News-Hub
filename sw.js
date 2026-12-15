@@ -1,4 +1,4 @@
-const CACHE = "ainh-v6";
+const CACHE = "ainh-v7";
 const SHELL = [
   "./",
   "index.html",

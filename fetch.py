@@ -5,13 +5,16 @@ from __future__ import annotations
 
 import argparse
 import calendar
+import csv
 import html as html_lib
+import io
 import json
 import os
 import re
 import sys
 import tempfile
 import time
+import zipfile
 from datetime import UTC, datetime, timedelta
 from email.utils import format_datetime
 from pathlib import Path
@@ -53,8 +56,8 @@ session.mount("https://", adapter)
 session.mount("http://", adapter)
 
 
-def http_get(url: str, **kwargs) -> requests.Response:
-    resp = session.get(url, timeout=30, **kwargs)
+def http_get(url: str, timeout: float = 30, **kwargs) -> requests.Response:
+    resp = session.get(url, timeout=timeout, **kwargs)
     resp.raise_for_status()
     return resp
 
@@ -414,6 +417,7 @@ FETCHERS = {
 }
 
 AA_BASE = "https://artificialanalysis.ai"
+EPOCH_DATA_URL = "https://epoch.ai/data/benchmark_data.zip"
 
 
 def _strip_cell(cell_html: str) -> str:
@@ -822,7 +826,261 @@ LB_SCORE_LABELS = {
     "models-open": "Intelligence Index",
     "flight-no-audio": "Elo",
     "flight-no-audio-open": "Elo",
+    "epoch-eci": "Capabilities Index",
+    "epoch-benchmark": "Score (%)",
 }
+
+
+class EpochData:
+    """In-memory view of Epoch AI's benchmark_data.zip archive."""
+
+    def __init__(self, files: dict[str, bytes]):
+        self.files = files
+        self._tables: dict[str, list[dict]] = {}
+        self._models: dict[str, dict] | None = None
+        self._benchmarks: dict[str, dict] | None = None
+
+    def read_csv(self, name: str) -> list[dict]:
+        key = name.lstrip("/")
+        if key in self._tables:
+            return self._tables[key]
+        raw = self.files.get(key)
+        if raw is None:
+            raise ValueError(f"missing Epoch AI file {name!r}")
+        text = raw.decode("utf-8-sig")
+        rows = list(csv.DictReader(io.StringIO(text)))
+        self._tables[key] = rows
+        return rows
+
+    def models(self) -> dict[str, dict]:
+        if self._models is None:
+            models: dict[str, dict] = {}
+            for row in self.read_csv("model_metadata.csv"):
+                version = (row.get("model_version") or "").strip()
+                if not version:
+                    continue
+                existing = models.get(version)
+                if existing is None or not (existing.get("model_group") or "").strip():
+                    models[version] = row
+            self._models = models
+        return self._models
+
+    def benchmarks(self) -> dict[str, dict]:
+        if self._benchmarks is None:
+            benchmarks: dict[str, dict] = {}
+            for row in self.read_csv("benchmark_metadata.csv"):
+                name = (row.get("benchmark") or "").strip()
+                if name:
+                    benchmarks[name.lower()] = row
+            self._benchmarks = benchmarks
+        return self._benchmarks
+
+    def benchmark(self, name: str) -> dict:
+        row = self.benchmarks().get(name.strip().lower())
+        if row is None:
+            raise ValueError(f"unknown Epoch AI benchmark {name!r}")
+        return row
+
+
+def unzip_epoch_data(raw: bytes) -> EpochData:
+    files: dict[str, bytes] = {}
+    with zipfile.ZipFile(io.BytesIO(raw)) as archive:
+        for info in archive.infolist():
+            if info.is_dir():
+                continue
+            name = info.filename.replace("\\", "/").lstrip("/")
+            files[name] = archive.read(info)
+    return EpochData(files)
+
+
+def fetch_epoch_data() -> EpochData:
+    response = http_get(EPOCH_DATA_URL, timeout=60)
+    return unzip_epoch_data(response.content)
+
+
+def _epoch_score(value: float, percent: bool) -> float:
+    return round(value * 100, 1) if percent else round(value, 1)
+
+
+def _epoch_row_se(row: dict) -> float | None:
+    for key, raw in row.items():
+        name = (key or "").strip().lower()
+        if name == "stderr" or name.endswith(" se") or name.endswith("standard error"):
+            value = _parse_score(raw)
+            if value is not None:
+                return value
+    return None
+
+
+def _epoch_detail(row: dict) -> str:
+    parts: list[str] = []
+    agent = (row.get("Agent") or "").strip()
+    harness = (row.get("Harness") or "").strip()
+    reasoning = (row.get("Reasoning") or row.get("Reasoning effort") or "").strip()
+    if agent:
+        parts.append(agent)
+    elif harness:
+        parts.append(harness)
+    if reasoning and reasoning.lower() not in {"none", "unknown"}:
+        parts.append(reasoning)
+    if not parts:
+        tool = (row.get("Tool setting") or "").strip()
+        if tool:
+            parts.append(tool)
+    return " · ".join(parts)
+
+
+def parse_epoch_eci(
+    data: EpochData, top_n: int, *, open_only: bool = False
+) -> list[dict]:
+    scored: list[dict] = []
+    for row in data.read_csv("epoch_capabilities_index/eci_scores.csv"):
+        name = (row.get("Display name") or row.get("Model") or "").strip()
+        raw = _parse_score(row.get("eci"))
+        if not name or raw is None:
+            continue
+        is_open = (
+            (row.get("Accessibility group") or "").strip().lower() == "open weights"
+        )
+        if open_only and not is_open:
+            continue
+        meta_bits = []
+        released = (row.get("date") or "").strip()
+        if released:
+            meta_bits.append(released)
+        low = _parse_score(row.get("eci_ci_low"))
+        high = _parse_score(row.get("eci_ci_high"))
+        if low is not None and high is not None:
+            meta_bits.append(f"95% CI {low:.1f}–{high:.1f}")
+        scored.append(
+            {
+                "_raw": raw,
+                "name": name,
+                "creator": (row.get("Organization") or "").strip(),
+                "score": round(raw, 1),
+                "meta": " · ".join(meta_bits),
+                "open": is_open,
+            }
+        )
+    if not scored:
+        raise ValueError("no entries parsed from Epoch Capabilities Index")
+    scored.sort(key=lambda entry: entry["_raw"], reverse=True)
+    return [
+        {
+            "rank": rank,
+            "name": entry["name"],
+            "creator": entry["creator"],
+            "score": entry["score"],
+            "meta": entry["meta"],
+            "open": entry["open"],
+        }
+        for rank, entry in enumerate(scored[:top_n], start=1)
+    ]
+
+
+def parse_epoch_benchmark(
+    data: EpochData, definition: dict, top_n: int
+) -> list[dict]:
+    benchmark_name = str(
+        definition.get("benchmark") or definition.get("label") or ""
+    ).strip()
+    meta_row = data.benchmark(benchmark_name) if benchmark_name else {}
+    source_file = str(
+        definition.get("source_file") or meta_row.get("source_file") or ""
+    ).strip()
+    score_column = str(
+        definition.get("score_column") or meta_row.get("score_column") or ""
+    ).strip()
+    if not source_file or not score_column:
+        raise ValueError(
+            f"Epoch AI benchmark {benchmark_name!r} is missing a source file or score column"
+        )
+    scale_raw = definition.get("scale")
+    if scale_raw in (None, ""):
+        scale_raw = meta_row.get("scale") or 1.0
+    try:
+        scale = float(scale_raw)
+    except (TypeError, ValueError):
+        scale = 1.0
+    percent = bool(definition.get("percent", True))
+    open_only = bool(definition.get("open_only"))
+    models = data.models()
+    best: dict[str, dict] = {}
+    for row in data.read_csv(source_file):
+        version = (row.get("Model version") or "").strip()
+        model_meta = models.get(version) or {}
+        name = (
+            (model_meta.get("model_group") or "").strip()
+            or (row.get("Name") or "").strip()
+            or version
+        )
+        if not name:
+            continue
+        raw = _parse_score(row.get(score_column))
+        if raw is None:
+            continue
+        is_open = (
+            (model_meta.get("accessibility") or "").strip().lower().startswith(
+                "open weights"
+            )
+        )
+        if open_only and not is_open:
+            continue
+        value = raw * scale
+        se = _epoch_row_se(row)
+        candidate = {
+            "_raw": value,
+            "name": name,
+            "creator": (
+                (model_meta.get("organization") or "").strip()
+                or (row.get("Organization") or "").strip()
+            ),
+            "score": _epoch_score(value, percent),
+            "open": is_open,
+            "released": (
+                (row.get("Release date") or "").strip()
+                or (model_meta.get("date") or "").strip()
+            ),
+            "detail": _epoch_detail(row),
+            "se": None
+            if se is None
+            else round(se * scale * (100 if percent else 1), 1),
+        }
+        existing = best.get(name)
+        if existing is None or value > existing["_raw"]:
+            best[name] = candidate
+    if not best:
+        raise ValueError(f"no entries parsed for Epoch AI benchmark {benchmark_name!r}")
+    ranked = sorted(best.values(), key=lambda entry: entry["_raw"], reverse=True)
+    entries: list[dict] = []
+    for rank, entry in enumerate(ranked[:top_n], start=1):
+        meta_bits = []
+        if entry["released"]:
+            meta_bits.append(entry["released"])
+        if entry["detail"]:
+            meta_bits.append(entry["detail"])
+        if entry["se"] is not None:
+            meta_bits.append(f"±{entry['se']:.1f}")
+        entries.append(
+            {
+                "rank": rank,
+                "name": entry["name"],
+                "creator": entry["creator"],
+                "score": entry["score"],
+                "meta": " · ".join(meta_bits),
+                "open": entry["open"],
+            }
+        )
+    return entries
+
+
+def parse_epoch_board(data: EpochData, lb: dict, top_n: int) -> list[dict]:
+    parse_type = lb.get("parse")
+    if parse_type == "epoch-eci":
+        return parse_epoch_eci(data, top_n, open_only=bool(lb.get("open_only")))
+    if parse_type == "epoch-benchmark":
+        return parse_epoch_benchmark(data, lb, top_n)
+    raise ValueError(f"unknown Epoch parse type {parse_type!r}")
 
 
 def fetch_leaderboards(
@@ -867,6 +1125,22 @@ def fetch_leaderboards(
             page_html[page] = None
             print(f"error AA {page}: {exc}", file=sys.stderr)
 
+    epoch_data: EpochData | None = None
+    epoch_error: str | None = None
+    if any(str(lb.get("parse") or "").startswith("epoch") for lb in selected):
+        if pages:
+            print(f"sleep {delay}s before next request...")
+            time.sleep(delay)
+        try:
+            print("fetch Epoch AI benchmark data...")
+            epoch_data = fetch_epoch_data()
+            print(
+                f"ok    Epoch AI benchmark data ({len(epoch_data.benchmarks())} benchmarks)"
+            )
+        except Exception as exc:  # noqa: BLE001 - isolate archive failures
+            epoch_error = str(exc)
+            print(f"error Epoch AI benchmark data: {exc}", file=sys.stderr)
+
     succeeded = 0
     failed = 0
     results: list[dict] = []
@@ -878,27 +1152,37 @@ def fetch_leaderboards(
             if kept:
                 results.append(kept)
             continue
-        html_text = page_html.get(lb.get("page"))
-        if html_text is None:
-            failed += 1
-            kept = prev_by_id.get(lb_id)
-            if kept:
-                results.append(kept)
-                print(f"keep  LB {lb_id}: {len(kept.get('entries', []))} previous entries")
-            continue
         parse_type = lb.get("parse", "table")
-        parser = LB_PARSERS.get(parse_type)
-        if not parser:
-            failed += 1
-            print(f"error LB {lb_id}: unknown parse type {parse_type!r}", file=sys.stderr)
-            continue
         try:
-            cache_key = (lb.get("page") or "", parse_type)
-            if cache_key in parse_cache:
-                entries = [dict(entry) for entry in parse_cache[cache_key]]
+            if parse_type in ("epoch-eci", "epoch-benchmark"):
+                if epoch_data is None:
+                    raise ValueError(epoch_error or "Epoch AI data unavailable")
+                entries = parse_epoch_board(epoch_data, lb, top_n)
             else:
-                entries = parser(html_text, top_n)
-                parse_cache[cache_key] = entries
+                html_text = page_html.get(lb.get("page"))
+                if html_text is None:
+                    failed += 1
+                    kept = prev_by_id.get(lb_id)
+                    if kept:
+                        results.append(kept)
+                        print(
+                            f"keep  LB {lb_id}: {len(kept.get('entries', []))} previous entries"
+                        )
+                    continue
+                parser = LB_PARSERS.get(parse_type)
+                if not parser:
+                    failed += 1
+                    print(
+                        f"error LB {lb_id}: unknown parse type {parse_type!r}",
+                        file=sys.stderr,
+                    )
+                    continue
+                cache_key = (lb.get("page") or "", parse_type)
+                if cache_key in parse_cache:
+                    entries = [dict(entry) for entry in parse_cache[cache_key]]
+                else:
+                    entries = parser(html_text, top_n)
+                    parse_cache[cache_key] = entries
             entries = [dict(entry) for entry in entries]
             previous_entries = (prev_by_id.get(lb_id) or {}).get("entries") or []
             previous_ranks = {
@@ -918,7 +1202,8 @@ def fetch_leaderboards(
                 "variant": lb.get("variant"),
                 "note": lb.get("note"),
                 "url": lb.get("url") or (AA_BASE + (lb.get("page") or "")),
-                "score_label": LB_SCORE_LABELS.get(parse_type, "Score"),
+                "score_label": lb.get("score_label")
+                or LB_SCORE_LABELS.get(parse_type, "Score"),
                 "fetched_at": datetime.now(UTC).isoformat(),
                 "entries": entries,
             }
@@ -1004,8 +1289,15 @@ def _format_score(value) -> str:
     return str(value)
 
 
+def _pick_score_text(score, score_label: str = "") -> str:
+    text = _format_score(score)
+    if text and "%" in (score_label or "") and not text.endswith("%"):
+        text = f"{text}%"
+    return text
+
+
 def apply_board_picks(best_picks: dict | None, leaderboards: list[dict]) -> None:
-    """Refresh media picks from our own boards so they cannot silently drift."""
+    """Refresh task picks from live boards so they cannot silently drift."""
     if not best_picks or not isinstance(best_picks.get("tasks"), list):
         return
     boards = {lb.get("id"): lb for lb in leaderboards if lb.get("id")}
@@ -1014,22 +1306,29 @@ def apply_board_picks(best_picks: dict | None, leaderboards: list[dict]) -> None
             board_id = task.get(key)
             if not board_id:
                 continue
-            entries = (boards.get(board_id) or {}).get("entries") or []
+            board = boards.get(board_id) or {}
+            entries = board.get("entries") or []
             if not entries:
                 continue
-            top = entries[0]
+            candidates = entries
+            if license_name == "closed":
+                candidates = [
+                    entry for entry in entries if not entry.get("open")
+                ] or entries
+            top = candidates[0]
             meta = str(top.get("meta") or "")
+            score_label = str(board.get("score_label") or "")
             task[f"{license_name}_winner"] = {
                 "model": top.get("name") or "",
                 "developer": top.get("creator") or "",
-                "score": _format_score(top.get("score")),
+                "score": _pick_score_text(top.get("score"), score_label),
                 "released": meta.split(" · ")[0].strip(),
             }
-            if license_name == "closed" and len(entries) > 1:
-                runner = entries[1]
+            if license_name == "closed" and len(candidates) > 1:
+                runner = candidates[1]
                 task["runner_up"] = {
                     "model": runner.get("name") or "",
-                    "score": _format_score(runner.get("score")),
+                    "score": _pick_score_text(runner.get("score"), score_label),
                 }
 
 

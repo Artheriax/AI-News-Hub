@@ -1,13 +1,12 @@
 # Curated "Use model X for Y" picks.
-# Benchmark winners are snapshots (2026-11-14) inspired by the taxonomy at
-# https://aireleasetracker.com/benchmark — scores stay attributed via
-# benchmark_url + source_note and are NOT live-scraped (see README).
-# Media tasks declare board_closed / board_open; fetch.py refreshes their
-# winners and closed-board runner-up from data/items.json on every run.
-# Update a benchmark winner by editing the 4 fields below; fetch.py merges
-# this file into data/items.json as `best_picks` (no network needed for tasks).
+# Benchmark tasks map to Epoch AI Benchmarking Hub boards (CC BY 4.0,
+# https://epoch.ai/benchmarks); media tasks map to Artificial Analysis boards.
+# fetch.py refreshes winners and the closed runner-up from data/items.json on
+# every run; the winner fields below are fallbacks used only if a board is
+# unavailable. Edit labels, benchmark links and board_* mappings here.
+# fetch.py merges this file into data/items.json as `best_picks`.
 
-updated_at: "2026-11-14T00:00:00+00:00"
+updated_at: "2026-12-15T00:00:00+00:00"
 
 # Slug patterns (lowercase, substring match on normalized model name) that
 # classify a model as open-weights. Everything else renders as closed-source.
@@ -33,98 +32,107 @@ tasks:
   - id: coding
     label: Coding
     icon: "</>"
-    benchmark: SWE-Bench Pro
-    benchmark_url: https://aireleasetracker.com/benchmark/swe-bench-pro
-    source_note: "Scores via AI Release Tracker (SWE-Bench Pro snapshot 2026-11-14)"
+    benchmark: SWE-bench Verified
+    benchmark_url: https://epoch.ai/benchmarks/swe-bench-verified
+    source_note: "Live from Epoch AI SWE-bench Verified (CC BY 4.0)"
+    board_closed: epoch-swe-bench-verified
+    board_open: epoch-swe-bench-verified-open
     closed_winner:
-      model: Claude Opus 5.5
+      model: Claude Opus 4.7
       developer: Anthropic
-      score: "89.9%"
-      released: Sep 2026
+      score: "83.5%"
+      released: "2026-04-16"
     open_winner:
-      model: Qwen3.8-Flash-Next
-      developer: Qwen
-      score: "62.5%"
-      released: Aug 2026
+      model: GLM-5.2
+      developer: Z.ai (Zhipu AI)
+      score: "78.7%"
+      released: "2026-06-16"
     runner_up:
-      model: Claude Sonnet 5.5
-      score: "81.3%"
+      model: GPT-5.5
+      score: "80.6%"
 
   - id: terminal
     label: Terminal / CLI
     icon: "$_"
-    benchmark: Terminal-Bench 4.0
-    benchmark_url: https://aireleasetracker.com/benchmark/terminal-bench-4.0
-    source_note: "Scores via AI Release Tracker (Lab / Terminal-Bench snapshot 2026-11-14)"
+    benchmark: Terminal-Bench
+    benchmark_url: https://epoch.ai/benchmarks/terminal-bench
+    source_note: "Live from Epoch AI Terminal-Bench (external results, CC BY 4.0)"
+    board_closed: epoch-terminal-bench
+    board_open: epoch-terminal-bench-open
     closed_winner:
-      model: Claude Sonnet 5.5
-      developer: Anthropic
-      score: "70.6%"
-      released: Sep 2026
+      model: GPT-5.5
+      developer: OpenAI
+      score: "84.7%"
+      released: "2026-04-23"
     open_winner:
-      model: Kimi K3.1 Pro
-      developer: Moonshot AI
-      score: "65.7%"
-      released: Oct 2026
+      model: GLM-5
+      developer: Z.ai (Zhipu AI)
+      score: "52.4%"
+      released: "2026-02-11"
     runner_up:
-      model: Claude Opus 5.5
-      score: "66.4%"
+      model: GPT-5.4
+      score: "81.8%"
 
   - id: reasoning
     label: Reasoning / Science
     icon: "∴"
-    benchmark: Humanity's Last Exam (with tools)
-    benchmark_url: https://aireleasetracker.com/benchmark/hle-with-tools
-    source_note: "Scores via AI Release Tracker snapshot 2026-11-14"
+    benchmark: Humanity's Last Exam
+    benchmark_url: https://epoch.ai/benchmarks/hle
+    source_note: "Live from Epoch AI Humanity's Last Exam (external results, CC BY 4.0)"
+    board_closed: epoch-hle
+    board_open: epoch-hle-open
     closed_winner:
-      model: Claude Fable 5.2
-      developer: Anthropic
-      score: "74.2%"
-      released: Nov 2026
+      model: GPT-6 Astra
+      developer: OpenAI
+      score: "54.8%"
+      released: "2026-09-03"
     open_winner:
-      model: Kimi K3.1 Pro
-      developer: Moonshot AI
-      score: "70%"
-      released: Oct 2026
+      model: Kimi K2.5
+      developer: Moonshot
+      score: "24.4%"
+      released: "2026-01-27"
     runner_up:
-      model: Claude Opus 5.5
-      score: "67.7%"
+      model: Claude Fable 5.1
+      score: "46.5%"
 
   - id: agentic
     label: Agentic / Computer use
     icon: "◈"
-    benchmark: OSWorld 2.1 (full set)
-    benchmark_url: https://aireleasetracker.com/benchmark/osworld-2.1
-    source_note: "Scores via AI Release Tracker (OSWorld 2.1 full-set snapshot 2026-11-14)"
+    benchmark: OSWorld 2.0
+    benchmark_url: https://epoch.ai/benchmarks/osworld-2
+    source_note: "Live from Epoch AI OSWorld 2.0 (external results, CC BY 4.0)"
+    board_closed: epoch-osworld-2
+    board_open: epoch-osworld-2-open
     closed_winner:
-      model: Claude Opus 5.5
+      model: Claude Opus 5
       developer: Anthropic
-      score: "81.8%"
-      released: Sep 2026
-    open_winner: null
+      score: "31.4%"
+      released: "2026-07-24"
+    open_winner:
+      model: MiniMax-M3
+      developer: MiniMax
+      score: "4.6%"
+      released: "2026-06-01"
     runner_up:
-      model: Claude Fable 5.1
-      score: "80.7%"
+      model: GPT-5.6 Sol
+      score: "27.3%"
 
   - id: writing
     label: Writing / Knowledge work
     icon: "✎"
-    benchmark: GDPval-AA v2.1
-    benchmark_url: https://aireleasetracker.com/benchmark/gdpval-aa-v2.1
-    source_note: "Scores via AI Release Tracker snapshot 2026-11-14"
+    benchmark: GDPval (win rate)
+    benchmark_url: https://epoch.ai/benchmarks/gdpval
+    source_note: "Live from Epoch AI GDPval (external results, CC BY 4.0)"
+    board_closed: epoch-gdpval
     closed_winner:
-      model: Claude Opus 5.5
-      developer: Anthropic
-      score: "1846"
-      released: Sep 2026
-    open_winner:
-      model: Kimi K3.1 Pro
-      developer: Moonshot AI
-      score: "1846 (GDPval-AA)"
-      released: Oct 2026
+      model: GPT-5.2
+      developer: OpenAI
+      score: "49.7%"
+      released: "2025-12-11"
+    open_winner: null
     runner_up:
-      model: Claude Sonnet 5.5
-      score: "1844 (GDPval-AA)"
+      model: Claude Opus 4.5
+      score: "45.5%"
 
   - id: image
     label: Image

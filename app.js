@@ -510,6 +510,8 @@ function renderLeaderboards() {
 function normalizeModelName(name) {
   return String(name || "")
     .replace(/\s*\([^)]*\)\s*/g, " ")
+    .replace(/,\s*default fallback\s*$/i, "")
+    .replace(/\s+(?:max|high|xhigh|medium|low|minimal|none)$/i, "")
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -558,7 +560,7 @@ function buildModelsIndex() {
           name: norm,
           display: norm,
           creator: entry.creator || "",
-          open: isOpenModel(entry.name, openNames),
+          open: entry.open === true || isOpenModel(entry.name, openNames),
           boards: [],
           mentions: 0,
         });
@@ -575,7 +577,7 @@ function buildModelsIndex() {
         url: lb.url,
       });
       if (!rec.creator && entry.creator) rec.creator = entry.creator;
-      if (isOpenModel(entry.name, openNames)) rec.open = true;
+      if (entry.open === true || isOpenModel(entry.name, openNames)) rec.open = true;
     }
   }
   // Feed mentions: title contains normalized model (min 4 chars to avoid noise).
@@ -657,7 +659,7 @@ function renderBestPicks() {
     .join("");
   if (els.picksUpdated) {
     els.picksUpdated.textContent = picks.updated_at
-      ? `Picks snapshot: ${formatDate(picks.updated_at)} · benchmark scores cite AI Release Tracker`
+      ? `Picks curated ${formatDate(picks.updated_at)} · benchmark winners refresh live from Epoch AI, media winners from Artificial Analysis.`
       : "";
   }
   syncTabVisibility();

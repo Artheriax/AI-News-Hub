@@ -153,14 +153,15 @@
     </section>
 
     <section id="leaderboards" class="leaderboards" hidden>
-      <h2 class="section-title">Leaderboards <span class="muted">· Artificial Analysis · top 10</span></h2>
+      <h2 class="section-title">Leaderboards <span class="muted">· Artificial Analysis + Epoch AI · top 10</span></h2>
+      <p class="section-sub muted">Model benchmark boards from <a href="https://epoch.ai/benchmarks" target="_blank" rel="noopener noreferrer">Epoch AI — “Capabilities &amp; benchmarking”</a> (CC BY 4.0); media arenas and the Intelligence Index from <a href="https://artificialanalysis.ai" target="_blank" rel="noopener noreferrer">Artificial Analysis</a>.</p>
       <div id="lb-filters" class="chip-row lb-filters" role="group" aria-label="Leaderboard group filter" hidden></div>
       <div id="lb-grid" class="lb-grid"></div>
     </section>
 
     <section id="best-picks" class="best-picks" hidden aria-labelledby="best-picks-title">
       <h2 class="section-title" id="best-picks-title">Best picks <span class="muted">· Use model X for Y</span></h2>
-      <p class="section-sub muted">Curated winners per task — closed-source vs open-weights. Benchmark picks cite AI Release Tracker; media picks mirror our own leaderboards.</p>
+      <p class="section-sub muted">Curated winners per task — closed-source vs open-weights. Benchmark winners refresh live from Epoch AI; media winners mirror our Artificial Analysis boards.</p>
       <div class="segmented" role="group" aria-label="License filter for best picks">
         <button type="button" class="seg-btn" data-license="closed" aria-pressed="true">Closed</button>
         <button type="button" class="seg-btn" data-license="open" aria-pressed="false">Open</button>
@@ -190,7 +191,7 @@
       <div id="popular-compare" class="popular-compare"></div>
       <details class="compare-how">
         <summary>How these comparisons work</summary>
-        <p>Built from the same <code>data/items.json</code> leaderboards shown above (Artificial Analysis snapshots, top 10 per board). Names are normalized — e.g. <code>Claude Opus 5.5 (max with fallback)</code> → <code>Claude Opus 5.5</code> — so variants collapse to one column. A model “wins” a board only when at least two compared models both report that board; otherwise no highlight. Missing = <code>—</code> (outside top 10, not tested). Benchmark task winners in Best picks additionally cite AI Release Tracker with canonical links.</p>
+        <p>Built from the same <code>data/items.json</code> leaderboards shown above (Artificial Analysis + Epoch AI snapshots, top 10 per board). Names are normalized — e.g. <code>Claude Fable 5.2 Max, Default Fallback</code> → <code>Claude Fable 5.2</code> — so effort variants collapse to one column. A model “wins” a board only when at least two compared models both report that board; otherwise no highlight. Missing = <code>—</code> (outside top 10, not tested). Benchmark task winners in Best picks refresh from Epoch AI boards with canonical links; Epoch AI data is CC BY 4.0.</p>
       </details>
     </section>
   </main>

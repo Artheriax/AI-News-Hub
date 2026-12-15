@@ -13,6 +13,7 @@ Configured in [`sources.yaml`](sources.yaml):
 | The Batch | HTML listing (`type: batch`) |
 | Hugging Face Papers | Daily Papers API → top by upvotes over the last 7 days |
 | Artificial Analysis | 13 leaderboards (editing, text-to-image, text-to-video, music, models, TTS — incl. open-weights / no-audio variants) → top 10 each |
+| [Epoch AI Benchmarking Hub](https://epoch.ai/benchmarks) | `benchmark_data.zip` → Epoch Capabilities Index + 9 benchmark boards (SWE-bench Verified, Terminal-Bench, HLE, GPQA Diamond, ARC-AGI-2, FrontierMath, SimpleQA Verified, OSWorld 2.0, GDPval) plus open-weight variants → top 10 each (CC BY 4.0) |
 | [ai-search.io](https://ai-search.io) | Featured link |
 
 The fetcher requests each source **sequentially with a delay** (`delay_seconds`, currently 1s) to avoid rate limits. HTTP requests retry automatically with backoff for 429/5xx responses.
@@ -60,8 +61,8 @@ Static site (no framework): [`index.html`](index.html), [`app.js`](app.js), [`st
 - Shareable state: `?q=`, `?category=`, `?source=`, `?saved=`, `?board=`, and `?page=` are synced to the URL; the structured-data search action works
 - YouTube thumbnails, source badges, vote counts for papers, self-updating relative timestamps and freshness/stale state
 - **New data** pill when a newer `items.json` appears while the tab is open
-- Artificial Analysis leaderboard cards (top 10 per board) with per-board “as of” times, rank movement (▲/▼) between snapshots, and group filter chips (Image / Video / Music / Models / Speech)
-- **Best picks** (`Use model X for Y` per task, Closed/Open toggle) from curated [`data/tasks.yaml`](data/tasks.yaml); benchmark-task winners cite AI Release Tracker with canonical links, while media winners are refreshed from our own boards on every fetch
+- Leaderboard cards (top 10 per board) from **Artificial Analysis** (media arenas, Intelligence Index) and **Epoch AI** (Epoch Capabilities Index + independent model benchmarks, incl. open-weight variants), with per-board “as of” times, rank movement (▲/▼) between snapshots, and group filter chips (Image / Video / Music / Models / Speech / Benchmarks)
+- **Best picks** (`Use model X for Y` per task, Closed/Open toggle) curated in [`data/tasks.yaml`](data/tasks.yaml); both benchmark winners (Epoch AI boards) and media winners (Artificial Analysis boards) refresh from live leaderboards on every fetch
 - **Compare** (up to 3 models side-by-side across all boards, shareable `#compare?m=` links, no duplicate slots, per-model board-win summary, winner highlights only when ≥2 picks score, working Clear)
 - **New** badges for items since your last visit (auto-clear), loading skeletons, stale-data pill (>2h)
 - **PWA** (installable, offline shell) · SEO/OG tags · `sitemap.xml`/`robots.txt` · `404.html` · per-source **health chips** in the footer (including consecutive-failure streaks)
@@ -73,17 +74,18 @@ Static site (no framework): [`index.html`](index.html), [`app.js`](app.js), [`st
 
 - `generated_at`, `items`, `featured`, `leaderboards`, `best_picks`, `health`
 - Items: `id`, `title`, `url`, `source`, `category`, `published`, `summary`, `thumbnail`, plus `kind`/`channel`/`upvotes` where relevant
-- Leaderboards: `id`, `label`, `group`, `variant`, `note`, `url`, `score_label`, `fetched_at`, and `entries` with `rank`, `previous_rank`, `rank_delta`, `name`, `creator`, `score`, `meta`
+- Leaderboards: `id`, `label`, `group`, `variant`, `note`, `url`, `score_label`, `fetched_at`, and `entries` with `rank`, `previous_rank`, `rank_delta`, `name`, `creator`, `score`, `meta`, plus optional `open` (open-weights flag from Epoch AI)
 - Health: per-source `ok`, `items`, `error`, `checked_at`, `failed_streak`, `last_ok_at`
 
 Writes are atomic (temp file + replace), so an interrupted run cannot leave a truncated JSON file.
 
 ## Best picks & attribution
 
-- Edit [`data/tasks.yaml`](data/tasks.yaml) to update a benchmark task winner (`closed_winner` / `open_winner` + `benchmark_url` + `released`).
-- Media tasks (`image`, `video`, `speech`) declare `board_closed` / `board_open`; `fetch.py` auto-fills their winner and runner-up from the matching Artificial Analysis boards, so they cannot drift from the displayed leaderboards.
-- Benchmark taxonomy and top scores are snapshots inspired by [AI Release Tracker /benchmark](https://aireleasetracker.com/benchmark) (e.g. [SWE-Bench Pro](https://aireleasetracker.com/benchmark/swe-bench-pro), [Terminal-Bench 4.0](https://aireleasetracker.com/benchmark/terminal-bench-4.0), [OSWorld 2.1](https://aireleasetracker.com/benchmark/osworld-2.1)) plus [Compare](https://aireleasetracker.com/compare) for the interaction pattern. Scores © their labs/sources — each pick links to its canonical benchmark page.
-- Open vs closed classification uses `open_patterns` in `tasks.yaml` plus membership in the open-weights boards.
+- Edit [`data/tasks.yaml`](data/tasks.yaml) to change task labels, canonical benchmark links, or `board_closed` / `board_open` mappings. Winner fields in that file are fallbacks used only if a board is unavailable.
+- Benchmark tasks (`coding`, `terminal`, `reasoning`, `agentic`, `writing`) map to Epoch AI boards — SWE-bench Verified, Terminal-Bench, HLE, OSWorld 2.0 and GDPval — and refresh on every fetch (closed winners prefer the top non-open-weights model; open winners come from the open-weight board). Media tasks (`image`, `video`, `speech`) map to Artificial Analysis boards. `fetch.py` fills winners and the closed-board runner-up from the live leaderboards, so cards cannot drift from the displayed boards.
+- Benchmark data: **Epoch AI, ‘Capabilities & benchmarking’** — [https://epoch.ai/benchmarks](https://epoch.ai/benchmarks), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The fetcher downloads Epoch's public `benchmark_data.zip`, uses `benchmark_metadata.csv` for score columns/scales, collapses model variants to the best score per canonical model, and keeps previous entries if the archive or a board fails to parse. Cards link to the matching Epoch AI benchmark page; `note` fields mention Epoch-run vs external results.
+- Media arena data and Elo scores are from [Artificial Analysis](https://artificialanalysis.ai). Best-picks and Compare interaction patterns were inspired by [AI Release Tracker](https://aireleasetracker.com/benchmark).
+- Open vs closed classification uses Epoch's accessibility metadata (`open` on leaderboard entries), plus `open_patterns` in `tasks.yaml` and membership in the open-weights boards.
 - `data/tasks.yaml` is merged into `data/items.json` as `best_picks` (no network needed for tasks; the previous snapshot is reused if the file is missing).
 
 ## Updates
