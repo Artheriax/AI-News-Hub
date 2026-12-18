@@ -1,7 +1,63 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T05:42:20.586279+00:00",
+  "generated_at": "2026-12-18T11:46:45.321181+00:00",
   "items": [
+    {
+      "id": "rss:https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+      "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+      "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2026-12-18T11:05:32+00:00",
+      "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse.",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/06/meta_logo.png",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+      "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2026-12-18T10:39:24+00:00",
+      "summary": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex.",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/06/Perplexity-Logo-Silhouette-Nano-Banana-Pro.jpg",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+      "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+      "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2026-12-18T10:03:32+00:00",
+      "summary": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple's…",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/hermes-mobile-01-hero.jpg",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2026-12-18T08:55:23+00:00",
+      "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official APIs. Google says the…",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
+      "kind": "article"
+    },
+    {
+      "id": "yt:e04DVI2iDjQ",
+      "title": "Gemini 4.5 Neon?! GPT-6.3 Luna Incoming, Mistral 5 is INSANE & Claude Model 7! AI NEWS",
+      "url": "https://www.youtube.com/watch?v=e04DVI2iDjQ",
+      "source": "World of AI",
+      "category": "videos",
+      "published": "2026-12-18T07:15:10+00:00",
+      "summary": "🧠 Stop letting your coding agent run wild. Learn Agentic Coding with Scrimba's free 2-hour course, and save 20% on all Pro plans with my link: https://scrimba.com/learn-agentic-coding-c0g68l84pg?via=worldofai The AI race is getting absolutely INSANE! 🚀 Google is testing new Gemini Neon variants…",
+      "thumbnail": "https://i2.ytimg.com/vi/e04DVI2iDjQ/hqdefault.jpg",
+      "kind": "video",
+      "channel": "WorldofAI"
+    },
     {
       "id": "yt:1XM6xhu2R2I",
       "title": "Deepseek did it again!",
@@ -181,6 +237,19 @@
       "kind": "article"
     },
     {
+      "id": "paper:2612.29238",
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "url": "https://huggingface.co/papers/2612.29238",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-12-17T17:43:42+00:00",
+      "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 50,
+      "arxiv_id": "2612.29238"
+    },
+    {
       "id": "rss:https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
       "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
       "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
@@ -203,6 +272,19 @@
       "kind": "article"
     },
     {
+      "id": "paper:2612.29160",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "url": "https://huggingface.co/papers/2612.29160",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-12-17T17:08:15+00:00",
+      "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 35,
+      "arxiv_id": "2612.29160"
+    },
+    {
       "id": "rss:https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
       "title": "Google Finance lands on iPhone with AI answers about your portfolio",
       "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
@@ -215,7 +297,7 @@
     },
     {
       "id": "rss:https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
       "source": "TechCrunch AI",
       "category": "news",
@@ -247,6 +329,19 @@
       "kind": "article"
     },
     {
+      "id": "paper:2612.29132",
+      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "url": "https://huggingface.co/papers/2612.29132",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-12-17T16:56:37+00:00",
+      "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 37,
+      "arxiv_id": "2612.29132"
+    },
+    {
       "id": "rss:https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
       "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
       "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
@@ -267,8 +362,21 @@
       "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 20,
+      "upvotes": 37,
       "arxiv_id": "2612.29072"
+    },
+    {
+      "id": "paper:2612.29005",
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "url": "https://huggingface.co/papers/2612.29005",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-12-17T15:58:28+00:00",
+      "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 23,
+      "arxiv_id": "2612.29005"
     },
     {
       "id": "rss:https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
@@ -279,28 +387,6 @@
       "published": "2026-12-17T15:21:16+00:00",
       "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
       "thumbnail": null,
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
-      "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
-      "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-12-17T15:19:58+00:00",
-      "summary": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find pushes back the earliest known connection between Shakespeare and actor Richard Burbage by a year and a half. The AI searched more than 54,000…",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/ai_shakespeare.jpg",
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
-      "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
-      "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-12-17T15:06:45+00:00",
-      "summary": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor. The open question for the industry is whether a specialized model…",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/Pi-1-Robot-Cutting.png",
       "kind": "article"
     },
     {
@@ -323,28 +409,6 @@
       "published": "2026-12-17T14:00:00+00:00",
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
       "thumbnail": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
-      "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
-      "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-12-17T12:47:00+00:00",
-      "summary": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help optimize it. Both…",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/nsa_quantum_cryptography.png",
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
-      "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
-      "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-12-17T12:03:01+00:00",
-      "summary": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script failed. That means…",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/openai_altman.png",
       "kind": "article"
     },
     {
@@ -470,7 +534,7 @@
       "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 29,
+      "upvotes": 44,
       "arxiv_id": "2612.27404"
     },
     {
@@ -562,7 +626,7 @@
       "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 56,
+      "upvotes": 57,
       "arxiv_id": "2612.25958"
     },
     {
@@ -588,7 +652,7 @@
       "summary": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 35,
+      "upvotes": 37,
       "arxiv_id": "2612.26709"
     },
     {
@@ -740,19 +804,6 @@
       "channel": "Bijan Bowen"
     },
     {
-      "id": "paper:2612.11004",
-      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
-      "url": "https://huggingface.co/papers/2612.11004",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-12-15T00:00:00+00:00",
-      "summary": "Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it. However, existing benchmarks capture only partial interaction dynamics and lack a unified evaluation of both behavioral change and…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 42,
-      "arxiv_id": "2612.11004"
-    },
-    {
       "id": "paper:2612.21769",
       "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
       "url": "https://huggingface.co/papers/2612.21769",
@@ -764,19 +815,6 @@
       "kind": "paper",
       "upvotes": 40,
       "arxiv_id": "2612.21769"
-    },
-    {
-      "id": "paper:2612.24800",
-      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
-      "url": "https://huggingface.co/papers/2612.24800",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-12-15T00:00:00+00:00",
-      "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 38,
-      "arxiv_id": "2612.24800"
     },
     {
       "id": "paper:2612.23913",
@@ -803,19 +841,6 @@
       "kind": "paper",
       "upvotes": 26,
       "arxiv_id": "2612.25636"
-    },
-    {
-      "id": "paper:2612.23625",
-      "title": "Finding scientific opportunities for artificial intelligence",
-      "url": "https://huggingface.co/papers/2612.23625",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-12-15T00:00:00+00:00",
-      "summary": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 23,
-      "arxiv_id": "2612.23625"
     },
     {
       "id": "rss:https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
@@ -876,19 +901,6 @@
       "channel": "WorldofAI"
     },
     {
-      "id": "paper:2612.22573",
-      "title": "360°-JEPA: Latent Prediction Is All You Need",
-      "url": "https://huggingface.co/papers/2612.22573",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-12-14T00:00:00+00:00",
-      "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 273,
-      "arxiv_id": "2612.22573"
-    },
-    {
       "id": "paper:2612.21936",
       "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
       "url": "https://huggingface.co/papers/2612.21936",
@@ -898,21 +910,21 @@
       "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 193,
+      "upvotes": 194,
       "arxiv_id": "2612.21936"
     },
     {
-      "id": "paper:2612.22951",
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-      "url": "https://huggingface.co/papers/2612.22951",
+      "id": "paper:2612.23279",
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "url": "https://huggingface.co/papers/2612.23279",
       "source": "Hugging Face Papers",
       "category": "papers",
       "published": "2026-12-14T00:00:00+00:00",
-      "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot…",
+      "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 76,
-      "arxiv_id": "2612.22951"
+      "upvotes": 176,
+      "arxiv_id": "2612.23279"
     },
     {
       "id": "paper:2611.09218",
@@ -1483,18 +1495,6 @@
       "channel": "Two Minute Papers"
     },
     {
-      "id": "yt:LZspKhOyqCM",
-      "title": "Gemini 5 Preview HUGE Leak, MiniMax M4, NEW Claude Opus & Sonnet Next Checkpoint! AI NEWS",
-      "url": "https://www.youtube.com/watch?v=LZspKhOyqCM",
-      "source": "World of AI",
-      "category": "videos",
-      "published": "2026-12-03T07:44:39+00:00",
-      "summary": "Let Claude Code, Cursor or ChatGPT read and write on your Miro board with Miro's MCP Server → https://miro.pxf.io/m4mkgO Google is on an absolutely generational run as Gemini 5 Preview has reportedly been spotted in source code, Gemini 4 Helium could be coming next, and Gemini 4 Live and Live…",
-      "thumbnail": "https://i1.ytimg.com/vi/LZspKhOyqCM/hqdefault.jpg",
-      "kind": "video",
-      "channel": "WorldofAI"
-    },
-    {
       "id": "yt:_uakNjlJ718",
       "title": "Did AI just crack the 49 year old math that secures the internet?",
       "url": "https://www.youtube.com/watch?v=_uakNjlJ718",
@@ -1910,13 +1910,13 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T05:42:20.404924+00:00",
+      "fetched_at": "2026-12-18T11:46:45.229106+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "MAI-Image-2.7",
           "creator": "Microsoft AI",
-          "score": 1217.0,
+          "score": 1218.0,
           "meta": "Nov 2026 · $34.82 /1k imgs",
           "previous_rank": 1,
           "rank_delta": 0
@@ -1950,21 +1950,21 @@
         },
         {
           "rank": 5,
-          "name": "Nano Banana 3",
-          "creator": "Google",
-          "score": 1190.0,
-          "meta": "Dec 2026 · $33.60 /1k imgs",
-          "previous_rank": 5,
-          "rank_delta": 0
-        },
-        {
-          "rank": 6,
           "name": "GPT Image 2.5 Flare (max)",
           "creator": "OpenAI",
           "score": 1189.0,
           "meta": "Sep 2026 · $210.72 /1k imgs",
           "previous_rank": 6,
-          "rank_delta": 0
+          "rank_delta": 1
+        },
+        {
+          "rank": 6,
+          "name": "Nano Banana 3",
+          "creator": "Google",
+          "score": 1189.0,
+          "meta": "Dec 2026 · $33.60 /1k imgs",
+          "previous_rank": 5,
+          "rank_delta": -1
         },
         {
           "rank": 7,
@@ -1979,7 +1979,7 @@
           "rank": 8,
           "name": "MAI-Image-2.7-Flash",
           "creator": "Microsoft AI",
-          "score": 1181.0,
+          "score": 1180.0,
           "meta": "Nov 2026 · $10.24 /1k imgs",
           "previous_rank": 8,
           "rank_delta": 0
@@ -1997,7 +1997,7 @@
           "rank": 10,
           "name": "FLUX 3.1 Image (Fast)",
           "creator": "Black Forest Labs",
-          "score": 1160.0,
+          "score": 1161.0,
           "meta": "Dec 2026 · $15.00 /1k imgs",
           "previous_rank": 10,
           "rank_delta": 0
@@ -2012,13 +2012,13 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T05:42:20.406245+00:00",
+      "fetched_at": "2026-12-18T11:46:45.229798+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "H3-Image",
           "creator": "MiniMax",
-          "score": 1130.0,
+          "score": 1129.0,
           "meta": "Nov 2026 · $26.54 /1k imgs",
           "previous_rank": 1,
           "rank_delta": 0
@@ -2045,7 +2045,7 @@
           "rank": 4,
           "name": "FLUX 3 Image Klein",
           "creator": "Black Forest Labs",
-          "score": 1064.0,
+          "score": 1063.0,
           "meta": "Oct 2026 · $9.00 /1k imgs",
           "previous_rank": 4,
           "rank_delta": 0
@@ -2054,7 +2054,7 @@
           "rank": 5,
           "name": "FLUX.2 [dev] Turbo",
           "creator": "Fal",
-          "score": 1012.0,
+          "score": 1011.0,
           "meta": "Dec 2025 · $8.00 /1k imgs",
           "previous_rank": 5,
           "rank_delta": 0
@@ -2090,7 +2090,7 @@
           "rank": 9,
           "name": "FLUX.2 [klein] 4B",
           "creator": "Black Forest Labs",
-          "score": 935.0,
+          "score": 934.0,
           "meta": "Jan 2026 · $15.00 /1k imgs",
           "previous_rank": 9,
           "rank_delta": 0
@@ -2105,7 +2105,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T05:42:20.410573+00:00",
+      "fetched_at": "2026-12-18T11:46:45.231955+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2207,7 +2207,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T05:42:20.411697+00:00",
+      "fetched_at": "2026-12-18T11:46:45.232489+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2282,7 +2282,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T05:42:20.450731+00:00",
+      "fetched_at": "2026-12-18T11:46:45.251773+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2384,7 +2384,7 @@
       "note": "Silent-video arena ranking, filtered to open weights.",
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false&open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T05:42:20.489149+00:00",
+      "fetched_at": "2026-12-18T11:46:45.269281+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2459,7 +2459,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/music/leaderboard/instrumental",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T05:42:20.490901+00:00",
+      "fetched_at": "2026-12-18T11:46:45.270114+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2472,84 +2472,83 @@
         },
         {
           "rank": 2,
-          "name": "Mureka V9.6",
-          "creator": "Mureka",
-          "score": 1144.0,
-          "meta": "",
-          "previous_rank": 2,
-          "rank_delta": 0
-        },
-        {
-          "rank": 3,
           "name": "Suno v6-mini",
           "creator": "Suno",
           "score": 1110.0,
           "meta": "",
           "previous_rank": 3,
-          "rank_delta": 0
+          "rank_delta": 1
         },
         {
-          "rank": 4,
+          "rank": 3,
           "name": "Mureka V9.5",
           "creator": "Mureka",
           "score": 1082.0,
           "meta": "",
           "previous_rank": 4,
-          "rank_delta": 0
+          "rank_delta": 1
         },
         {
-          "rank": 5,
+          "rank": 4,
           "name": "Mureka V9",
           "creator": "Mureka",
           "score": 1078.0,
           "meta": "",
           "previous_rank": 5,
-          "rank_delta": 0
+          "rank_delta": 1
         },
         {
-          "rank": 6,
+          "rank": 5,
           "name": "Lyria 3 Pro",
           "creator": "Google",
           "score": 1071.0,
           "meta": "",
           "previous_rank": 6,
-          "rank_delta": 0
+          "rank_delta": 1
         },
         {
-          "rank": 7,
+          "rank": 6,
           "name": "Lyria 3.5",
           "creator": "Google",
           "score": 1069.0,
           "meta": "",
           "previous_rank": 7,
-          "rank_delta": 0
+          "rank_delta": 1
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "Eleven Music",
           "creator": "ElevenLabs",
           "score": 1017.0,
           "meta": "",
           "previous_rank": 8,
-          "rank_delta": 0
+          "rank_delta": 1
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "Eleven Music v2",
           "creator": "ElevenLabs",
           "score": 1009.0,
           "meta": "",
           "previous_rank": 9,
-          "rank_delta": 0
+          "rank_delta": 1
         },
         {
-          "rank": 10,
+          "rank": 9,
           "name": "Stable Audio 3 Large",
           "creator": "Stability.ai",
           "score": 1007.0,
           "meta": "",
           "previous_rank": 10,
-          "rank_delta": 0
+          "rank_delta": 1
+        },
+        {
+          "rank": 10,
+          "name": "MiniMax Music 2.5+",
+          "creator": "MiniMax",
+          "score": 1002.0,
+          "meta": "",
+          "previous_rank": null
         }
       ]
     },
@@ -2561,7 +2560,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-18T05:42:20.510414+00:00",
+      "fetched_at": "2026-12-18T11:46:45.279360+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2663,7 +2662,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models?weights=open",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-18T05:42:20.520794+00:00",
+      "fetched_at": "2026-12-18T11:46:45.284608+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2694,66 +2693,65 @@
         },
         {
           "rank": 4,
+          "name": "DeepSeek V4.1 Flash 1214 High",
+          "creator": "DeepSeek",
+          "score": 39.0,
+          "meta": "1M ctx",
+          "previous_rank": null
+        },
+        {
+          "rank": 5,
           "name": "Amazon Ergo",
           "creator": "Amazon",
           "score": 38.0,
           "meta": "1M ctx",
           "previous_rank": 4,
-          "rank_delta": 0
+          "rank_delta": -1
         },
         {
-          "rank": 5,
+          "rank": 6,
           "name": "Mistral 5 Nano Max",
           "creator": "Mistral",
           "score": 36.0,
           "meta": "1M ctx",
           "previous_rank": 5,
-          "rank_delta": 0
+          "rank_delta": -1
         },
         {
-          "rank": 6,
+          "rank": 7,
           "name": "Tencent Hy4",
           "creator": "Tencent",
           "score": 35.0,
           "meta": "1M ctx",
           "previous_rank": 6,
-          "rank_delta": 0
+          "rank_delta": -1
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "Ling 3.2 Flash",
           "creator": "InclusionAI",
           "score": 33.0,
           "meta": "1M ctx",
           "previous_rank": 7,
-          "rank_delta": 0
+          "rank_delta": -1
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "ERNIE 5.5 Flash Preview",
           "creator": "Baidu",
           "score": 31.0,
           "meta": "1M ctx",
           "previous_rank": 8,
-          "rank_delta": 0
+          "rank_delta": -1
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "Inkling 2 Small",
           "creator": "Thinking Machines",
           "score": 31.0,
           "meta": "1M ctx",
           "previous_rank": 9,
-          "rank_delta": 0
-        },
-        {
-          "rank": 10,
-          "name": "MiMo-V2.6-Pro",
-          "creator": "Xiaomi",
-          "score": 30.0,
-          "meta": "1M ctx",
-          "previous_rank": 10,
-          "rank_delta": 0
+          "rank_delta": -1
         }
       ]
     },
@@ -2765,52 +2763,52 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T05:42:20.528056+00:00",
+      "fetched_at": "2026-12-18T11:46:45.288227+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "GPT Image 2.6 Sunburst (max)",
           "creator": "OpenAI",
-          "score": 1265.0,
+          "score": 1266.0,
           "meta": "Nov 2026 · $210.72 /1k imgs",
           "previous_rank": 1,
           "rank_delta": 0
         },
         {
           "rank": 2,
-          "name": "GPT Image 2.5 Sunburst (max)",
+          "name": "GPT Image 2.6 Flare (max)",
           "creator": "OpenAI",
           "score": 1228.0,
-          "meta": "Sep 2026 · $210.72 /1k imgs",
+          "meta": "Nov 2026 · $210.72 /1k imgs",
           "previous_rank": 3,
           "rank_delta": 1
         },
         {
           "rank": 3,
-          "name": "GPT Image 2.6 Flare (max)",
+          "name": "GPT Image 2.5 Sunburst (max)",
           "creator": "OpenAI",
-          "score": 1228.0,
-          "meta": "Nov 2026 · $210.72 /1k imgs",
+          "score": 1227.0,
+          "meta": "Sep 2026 · $210.72 /1k imgs",
           "previous_rank": 2,
           "rank_delta": -1
         },
         {
           "rank": 4,
+          "name": "GPT Image 2.5 Flare (max)",
+          "creator": "OpenAI",
+          "score": 1213.0,
+          "meta": "Sep 2026 · $210.72 /1k imgs",
+          "previous_rank": 5,
+          "rank_delta": 1
+        },
+        {
+          "rank": 5,
           "name": "Nano Banana 3",
           "creator": "Google",
           "score": 1213.0,
           "meta": "Dec 2026 · $33.60 /1k imgs",
           "previous_rank": 4,
-          "rank_delta": 0
-        },
-        {
-          "rank": 5,
-          "name": "GPT Image 2.5 Flare (max)",
-          "creator": "OpenAI",
-          "score": 1212.0,
-          "meta": "Sep 2026 · $210.72 /1k imgs",
-          "previous_rank": 5,
-          "rank_delta": 0
+          "rank_delta": -1
         },
         {
           "rank": 6,
@@ -2825,7 +2823,7 @@
           "rank": 7,
           "name": "GPT Image 2 (high)",
           "creator": "OpenAI",
-          "score": 1199.0,
+          "score": 1198.0,
           "meta": "Apr 2026 · $211.00 /1k imgs",
           "previous_rank": 7,
           "rank_delta": 0
@@ -2834,7 +2832,7 @@
           "rank": 8,
           "name": "FLUX 3.1 Image (Fast)",
           "creator": "Black Forest Labs",
-          "score": 1186.0,
+          "score": 1185.0,
           "meta": "Dec 2026 · $15.00 /1k imgs",
           "previous_rank": 8,
           "rank_delta": 0
@@ -2843,7 +2841,7 @@
           "rank": 9,
           "name": "FLUX 3.1 Image (Quality)",
           "creator": "Black Forest Labs",
-          "score": 1183.0,
+          "score": 1182.0,
           "meta": "Dec 2026 · $30.00 /1k imgs",
           "previous_rank": 9,
           "rank_delta": 0
@@ -2852,7 +2850,7 @@
           "rank": 10,
           "name": "Kling Image 4.0",
           "creator": "KlingAI",
-          "score": 1178.0,
+          "score": 1177.0,
           "meta": "Nov 2026 · $63.00 /1k imgs",
           "previous_rank": 10,
           "rank_delta": 0
@@ -2867,7 +2865,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T05:42:20.530870+00:00",
+      "fetched_at": "2026-12-18T11:46:45.289572+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2891,7 +2889,7 @@
           "rank": 3,
           "name": "Qwen-Image-2.1",
           "creator": "Alibaba",
-          "score": 1046.0,
+          "score": 1045.0,
           "meta": "Sep 2026 · No API available",
           "previous_rank": 3,
           "rank_delta": 0
@@ -2927,10 +2925,10 @@
           "rank": 7,
           "name": "Ming-Image-0.1-Design",
           "creator": "InclusionAI",
-          "score": 1001.0,
+          "score": 1002.0,
           "meta": "Sep 2026 · $30.00 /1k imgs",
-          "previous_rank": 9,
-          "rank_delta": 2
+          "previous_rank": 7,
+          "rank_delta": 0
         },
         {
           "rank": 8,
@@ -2938,8 +2936,8 @@
           "creator": "Ideogram",
           "score": 1001.0,
           "meta": "Jun 2026 · $60.00 /1k imgs",
-          "previous_rank": 7,
-          "rank_delta": -1
+          "previous_rank": 8,
+          "rank_delta": 0
         },
         {
           "rank": 9,
@@ -2947,14 +2945,14 @@
           "creator": "Black Forest Labs",
           "score": 1000.0,
           "meta": "Nov 2025 · $12.00 /1k imgs",
-          "previous_rank": 8,
-          "rank_delta": -1
+          "previous_rank": 9,
+          "rank_delta": 0
         },
         {
           "rank": 10,
           "name": "FLUX.2 [dev] Turbo",
           "creator": "Fal",
-          "score": 998.0,
+          "score": 999.0,
           "meta": "Dec 2025 · $8.00 /1k imgs",
           "previous_rank": 10,
           "rank_delta": 0
@@ -2969,13 +2967,13 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T05:42:20.541626+00:00",
+      "fetched_at": "2026-12-18T11:46:45.294478+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "Qwen-Audio-3.1-TTS-Plus",
           "creator": "Alibaba",
-          "score": 1357.0,
+          "score": 1360.0,
           "meta": "Oct 2026 · $19.31 /1M chars",
           "previous_rank": 1,
           "rank_delta": 0
@@ -2984,54 +2982,55 @@
           "rank": 2,
           "name": "Eleven v4 Turbo",
           "creator": "ElevenLabs",
-          "score": 1344.0,
+          "score": 1345.0,
           "meta": "Sept 2026 · $40.00 /1M chars",
           "previous_rank": 2,
           "rank_delta": 0
         },
         {
           "rank": 3,
-          "name": "Fish Audio S3 Pro",
-          "creator": "Fish Audio",
-          "score": 1343.0,
-          "meta": "Dec 2026 · $15.00 /1M chars",
-          "previous_rank": 3,
-          "rank_delta": 0
+          "name": "Eleven v4",
+          "creator": "ElevenLabs",
+          "score": 1341.0,
+          "meta": "Sept 2026 · $80.00 /1M chars",
+          "previous_rank": 4,
+          "rank_delta": 1
         },
         {
           "rank": 4,
-          "name": "Eleven v4",
-          "creator": "ElevenLabs",
-          "score": 1340.0,
-          "meta": "Sept 2026 · $80.00 /1M chars",
-          "previous_rank": 4,
-          "rank_delta": 0
+          "name": "Fish Audio S3 Pro",
+          "creator": "Fish Audio",
+          "score": 1341.0,
+          "meta": "Dec 2026 · $15.00 /1M chars",
+          "previous_rank": 3,
+          "rank_delta": -1
         },
         {
           "rank": 5,
-          "name": "StepAudio 3 TTS",
-          "creator": "StepFun",
-          "score": 1311.0,
-          "meta": "Nov 2026 · $14.00 /1M chars",
-          "previous_rank": 5,
-          "rank_delta": 0
+          "name": "MOSS-TTS-2.0-Pro-Preview",
+          "creator": "MOSS AI",
+          "score": 1310.0,
+          "meta": "Dec 2026 · $2.99 /1M chars",
+          "previous_rank": 6,
+          "rank_delta": 1
         },
         {
           "rank": 6,
-          "name": "MOSS-TTS-2.0-Pro-Preview",
-          "creator": "MOSS AI",
-          "score": 1308.0,
-          "meta": "Dec 2026 · $2.99 /1M chars",
-          "previous_rank": null
+          "name": "StepAudio 3 TTS",
+          "creator": "StepFun",
+          "score": 1309.0,
+          "meta": "Nov 2026 · $14.00 /1M chars",
+          "previous_rank": 5,
+          "rank_delta": -1
         },
         {
           "rank": 7,
           "name": "Simba 3.5",
           "creator": "SpeechifyAI",
-          "score": 1297.0,
+          "score": 1299.0,
           "meta": "Nov 2026 · $6.58 /1M chars",
-          "previous_rank": 6,
-          "rank_delta": -1
+          "previous_rank": 7,
+          "rank_delta": 0
         },
         {
           "rank": 8,
@@ -3039,8 +3038,8 @@
           "creator": "Cartesia",
           "score": 1296.0,
           "meta": "Aug 2026 · $49.00 /1M chars",
-          "previous_rank": 7,
-          "rank_delta": -1
+          "previous_rank": 8,
+          "rank_delta": 0
         },
         {
           "rank": 9,
@@ -3048,8 +3047,8 @@
           "creator": "Google",
           "score": 1286.0,
           "meta": "Sept 2026 · $16.49 /1M chars",
-          "previous_rank": 8,
-          "rank_delta": -1
+          "previous_rank": 9,
+          "rank_delta": 0
         },
         {
           "rank": 10,
@@ -3057,8 +3056,8 @@
           "creator": "Smallest.ai",
           "score": 1281.0,
           "meta": "Oct 2026 · $19.50 /1M chars",
-          "previous_rank": 9,
-          "rank_delta": -1
+          "previous_rank": 10,
+          "rank_delta": 0
         }
       ]
     },
@@ -3070,13 +3069,13 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T05:42:20.544437+00:00",
+      "fetched_at": "2026-12-18T11:46:45.295715+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "Fish Audio Drama 3",
           "creator": "Fish Audio",
-          "score": 1279.0,
+          "score": 1280.0,
           "meta": "Oct 2026 · $15.00 /1M chars",
           "previous_rank": 1,
           "rank_delta": 0
@@ -3094,7 +3093,7 @@
           "rank": 3,
           "name": "Breeze TTS 2",
           "creator": "BreezeBlue",
-          "score": 1230.0,
+          "score": 1232.0,
           "meta": "Aug 2026 · $34.00 /1M chars",
           "previous_rank": 3,
           "rank_delta": 0
@@ -3112,7 +3111,7 @@
           "rank": 5,
           "name": "Phonon 31M (English)",
           "creator": "Gradium",
-          "score": 1104.0,
+          "score": 1105.0,
           "meta": "Oct 2026 · $0.00 /1M chars",
           "previous_rank": 5,
           "rank_delta": 0
@@ -3150,8 +3149,8 @@
           "creator": "NVIDIA",
           "score": 1061.0,
           "meta": "Feb 2026 · N/A",
-          "previous_rank": 10,
-          "rank_delta": 1
+          "previous_rank": 9,
+          "rank_delta": 0
         },
         {
           "rank": 10,
@@ -3159,8 +3158,8 @@
           "creator": "Kokoro",
           "score": 1060.0,
           "meta": "Jan 2025 · $0.65 /1M chars",
-          "previous_rank": 9,
-          "rank_delta": -1
+          "previous_rank": 10,
+          "rank_delta": 0
         }
       ]
     },
@@ -3172,7 +3171,7 @@
       "note": "Independent composite index of Epoch AI evaluations.",
       "url": "https://epoch.ai/eci",
       "score_label": "Capabilities Index",
-      "fetched_at": "2026-12-18T05:42:20.547046+00:00",
+      "fetched_at": "2026-12-18T11:46:45.297306+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3284,7 +3283,7 @@
       "note": null,
       "url": "https://epoch.ai/eci",
       "score_label": "Capabilities Index",
-      "fetched_at": "2026-12-18T05:42:20.548065+00:00",
+      "fetched_at": "2026-12-18T11:46:45.297924+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3396,7 +3395,7 @@
       "note": "Epoch-run evaluations with error bars and public logs.",
       "url": "https://epoch.ai/benchmarks/swe-bench-verified",
       "score_label": "Resolved (%)",
-      "fetched_at": "2026-12-18T05:42:20.552181+00:00",
+      "fetched_at": "2026-12-18T11:46:45.300386+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3508,7 +3507,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/swe-bench-verified",
       "score_label": "Resolved (%)",
-      "fetched_at": "2026-12-18T05:42:20.552338+00:00",
+      "fetched_at": "2026-12-18T11:46:45.300478+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3580,7 +3579,7 @@
       "note": "Best score per model across agents/harnesses.",
       "url": "https://epoch.ai/benchmarks/terminal-bench",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-18T05:42:20.554966+00:00",
+      "fetched_at": "2026-12-18T11:46:45.301982+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3692,7 +3691,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/terminal-bench",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-18T05:42:20.555577+00:00",
+      "fetched_at": "2026-12-18T11:46:45.302341+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3804,7 +3803,7 @@
       "note": "External results; best score per model.",
       "url": "https://epoch.ai/benchmarks/hle",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-18T05:42:20.556385+00:00",
+      "fetched_at": "2026-12-18T11:46:45.302753+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3916,7 +3915,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/hle",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-18T05:42:20.556554+00:00",
+      "fetched_at": "2026-12-18T11:46:45.302846+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3968,7 +3967,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/gpqa-diamond",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-18T05:42:20.561548+00:00",
+      "fetched_at": "2026-12-18T11:46:45.305792+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4080,7 +4079,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/arc-agi-2",
       "score_label": "Score (%)",
-      "fetched_at": "2026-12-18T05:42:20.564440+00:00",
+      "fetched_at": "2026-12-18T11:46:45.307489+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4192,7 +4191,7 @@
       "note": "Private set, Tiers 1–3 (v2).",
       "url": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-18T05:42:20.566339+00:00",
+      "fetched_at": "2026-12-18T11:46:45.308589+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4304,7 +4303,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/simple-qa-verified",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-18T05:42:20.567968+00:00",
+      "fetched_at": "2026-12-18T11:46:45.309542+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4416,7 +4415,7 @@
       "note": "External results; best score per model/tool setting.",
       "url": "https://epoch.ai/benchmarks/osworld-2",
       "score_label": "Binary accuracy (%)",
-      "fetched_at": "2026-12-18T05:42:20.568206+00:00",
+      "fetched_at": "2026-12-18T11:46:45.309678+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4518,7 +4517,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/osworld-2",
       "score_label": "Binary accuracy (%)",
-      "fetched_at": "2026-12-18T05:42:20.568273+00:00",
+      "fetched_at": "2026-12-18T11:46:45.309716+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4550,7 +4549,7 @@
       "note": "External results; win rate vs. human experts.",
       "url": "https://epoch.ai/benchmarks/gdpval",
       "score_label": "Win rate (%)",
-      "fetched_at": "2026-12-18T05:42:20.568454+00:00",
+      "fetched_at": "2026-12-18T11:46:45.309818+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4811,7 +4810,7 @@
         "closed_winner": {
           "model": "GPT Image 2.6 Sunburst (max)",
           "developer": "OpenAI",
-          "score": "1265",
+          "score": "1266",
           "released": "Nov 2026"
         },
         "open_winner": {
@@ -4821,7 +4820,7 @@
           "released": "Nov 2026"
         },
         "runner_up": {
-          "model": "GPT Image 2.5 Sunburst (max)",
+          "model": "GPT Image 2.6 Flare (max)",
           "score": "1228"
         }
       },
@@ -4863,18 +4862,18 @@
         "closed_winner": {
           "model": "Qwen-Audio-3.1-TTS-Plus",
           "developer": "Alibaba",
-          "score": "1357",
+          "score": "1360",
           "released": "Oct 2026"
         },
         "open_winner": {
           "model": "Fish Audio Drama 3",
           "developer": "Fish Audio",
-          "score": "1279",
+          "score": "1280",
           "released": "Oct 2026"
         },
         "runner_up": {
           "model": "Eleven v4 Turbo",
-          "score": "1344"
+          "score": "1345"
         }
       }
     ]
@@ -4886,89 +4885,89 @@
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-18T05:41:54.195881+00:00",
+        "checked_at": "2026-12-18T11:46:20.182356+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T05:41:54.195881+00:00"
+        "last_ok_at": "2026-12-18T11:46:20.182356+00:00"
       },
       {
         "name": "AI Search",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-18T05:41:53.167408+00:00",
+        "checked_at": "2026-12-18T11:46:19.151282+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T05:41:53.167408+00:00"
+        "last_ok_at": "2026-12-18T11:46:19.151282+00:00"
       },
       {
         "name": "Bijan Bowen",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-18T05:41:57.357522+00:00",
+        "checked_at": "2026-12-18T11:46:23.247556+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T05:41:57.357522+00:00"
+        "last_ok_at": "2026-12-18T11:46:23.247556+00:00"
       },
       {
         "name": "Fireship",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-18T05:41:55.213663+00:00",
+        "checked_at": "2026-12-18T11:46:21.203165+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T05:41:55.213663+00:00"
+        "last_ok_at": "2026-12-18T11:46:21.203165+00:00"
       },
       {
         "name": "Google AI Blog",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-18T05:42:01.761422+00:00",
+        "checked_at": "2026-12-18T11:46:28.296728+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T05:42:01.761422+00:00"
+        "last_ok_at": "2026-12-18T11:46:28.296728+00:00"
       },
       {
         "name": "Google DeepMind",
         "ok": true,
         "items": 25,
         "error": null,
-        "checked_at": "2026-12-18T05:42:00.632451+00:00",
+        "checked_at": "2026-12-18T11:46:27.036421+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T05:42:00.632451+00:00"
+        "last_ok_at": "2026-12-18T11:46:27.036421+00:00"
       },
       {
         "name": "Hugging Face Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-18T05:41:59.498659+00:00",
+        "checked_at": "2026-12-18T11:46:25.458115+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T05:41:59.498659+00:00"
+        "last_ok_at": "2026-12-18T11:46:25.458115+00:00"
       },
       {
         "name": "MIT Technology Review AI",
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-18T05:42:05.400927+00:00",
+        "checked_at": "2026-12-18T11:46:32.178921+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T05:42:05.400927+00:00"
+        "last_ok_at": "2026-12-18T11:46:32.178921+00:00"
       },
       {
         "name": "TechCrunch AI",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-18T05:42:04.285782+00:00",
+        "checked_at": "2026-12-18T11:46:31.077077+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T05:42:04.285782+00:00"
+        "last_ok_at": "2026-12-18T11:46:31.077077+00:00"
       },
       {
         "name": "The Batch",
         "ok": false,
         "items": 4,
         "error": "403 Client Error: Forbidden for url: https://www.deeplearning.ai/the-batch/",
-        "checked_at": "2026-12-18T05:42:06.433993+00:00",
-        "failed_streak": 4,
+        "checked_at": "2026-12-18T11:46:33.376667+00:00",
+        "failed_streak": 5,
         "last_ok_at": "2026-12-17T10:41:58.354097+00:00"
       },
       {
@@ -4976,35 +4975,35 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-18T05:42:03.202642+00:00",
+        "checked_at": "2026-12-18T11:46:29.938064+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T05:42:03.202642+00:00"
+        "last_ok_at": "2026-12-18T11:46:29.938064+00:00"
       },
       {
         "name": "Two Minute Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-18T05:41:56.233250+00:00",
+        "checked_at": "2026-12-18T11:46:22.225448+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T05:41:56.233250+00:00"
+        "last_ok_at": "2026-12-18T11:46:22.225448+00:00"
       },
       {
         "name": "World of AI",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-18T05:41:58.392222+00:00",
+        "checked_at": "2026-12-18T11:46:24.280810+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T05:41:58.392222+00:00"
+        "last_ok_at": "2026-12-18T11:46:24.280810+00:00"
       }
     ],
     "leaderboards": {
       "ok": 28,
       "failed": 0,
-      "checked_at": "2026-12-18T05:42:20.574439+00:00",
+      "checked_at": "2026-12-18T11:46:45.315223+00:00",
       "failed_streak": 0,
-      "last_ok_at": "2026-12-18T05:42:20.574439+00:00"
+      "last_ok_at": "2026-12-18T11:46:45.315223+00:00"
     }
   }
 }
