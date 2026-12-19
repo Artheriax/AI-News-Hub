@@ -1,7 +1,41 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T21:15:51.220163+00:00",
+  "generated_at": "2026-12-19T00:45:53.990273+00:00",
   "items": [
+    {
+      "id": "rss:https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-18T23:43:27+00:00",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-18T22:19:44+00:00",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "yt:Nw4ZmqaaeTg",
+      "title": "Gemini 4 Helium Is INSANE – Testing the BEST Flash Model Yet!",
+      "url": "https://www.youtube.com/watch?v=Nw4ZmqaaeTg",
+      "source": "Bijan Bowen",
+      "category": "videos",
+      "published": "2026-12-18T21:23:27+00:00",
+      "summary": "Timestamps: 00:00 - Opening 00:10 - Intro 01:04 - First Look 02:30 - Technical Look 03:26 - Browser OS Test 08:28 - C++ Skate Game Test 12:37 - INSANE Subway FPS Test 17:36 - Bijan Transformer CAD Test 20:48 - Motion Simulation Rally Test 22:23 - Repo Game Blender & Godot Test 27:26 - Robot Arm…",
+      "thumbnail": "https://i3.ytimg.com/vi/Nw4ZmqaaeTg/hqdefault.jpg",
+      "kind": "video",
+      "channel": "Bijan Bowen"
+    },
     {
       "id": "rss:https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -335,7 +369,7 @@
       "source": "TechCrunch AI",
       "category": "news",
       "published": "2026-12-17T18:00:08+00:00",
-      "summary": "Claude can also now live translate a conversation with another person",
+      "summary": "Claude can also now live translate a conversation with another person.",
       "thumbnail": null,
       "kind": "article"
     },
@@ -419,7 +453,7 @@
       "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 46,
+      "upvotes": 47,
       "arxiv_id": "2612.29132"
     },
     {
@@ -525,28 +559,6 @@
       "category": "news",
       "published": "2026-12-17T04:53:24+00:00",
       "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-17T01:09:22+00:00",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-17T00:21:58+00:00",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
       "thumbnail": null,
       "kind": "article"
     },
@@ -958,7 +970,7 @@
       "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 331,
+      "upvotes": 337,
       "arxiv_id": "2612.23279"
     },
     {
@@ -1742,18 +1754,6 @@
       "kind": "article"
     },
     {
-      "id": "yt:UEgw4P7aWY4",
-      "title": "GLM-5.4 Is INSANE – The BEST Model I Can't Recommend!",
-      "url": "https://www.youtube.com/watch?v=UEgw4P7aWY4",
-      "source": "Bijan Bowen",
-      "category": "videos",
-      "published": "2026-11-24T06:00:27+00:00",
-      "summary": "Timestamps: 00:00 - Intro 01:01 - First Look 02:05 - Technical Look 03:20 - Open Weights Mention 04:32 - Model Access & Experience 05:44 - Browser OS Test 12:53 - C++ Skate Game Test 17:34 - Subway FPS Test 20:37 - 3D Print & CAD Test 22:45 - Rust Wordman Test 27:42 - Bowling Horror Game Test 31:53…",
-      "thumbnail": "https://i2.ytimg.com/vi/UEgw4P7aWY4/hqdefault.jpg",
-      "kind": "video",
-      "channel": "Bijan Bowen"
-    },
-    {
       "id": "yt:jP9yjEDlc4k",
       "title": "Opus just lost to the last company you'd expect...",
       "url": "https://www.youtube.com/watch?v=jP9yjEDlc4k",
@@ -1882,28 +1882,6 @@
       "thumbnail": "https://i3.ytimg.com/vi/rYsIpPP6QY4/hqdefault.jpg",
       "kind": "video",
       "channel": "AI Search"
-    },
-    {
-      "id": "rss:https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "title": "Introducing Gemini 4 Neon",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "source": "Google DeepMind",
-      "category": "news",
-      "published": "2026-11-18T21:35:43+00:00",
-      "summary": "",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-      "source": "Google DeepMind",
-      "category": "news",
-      "published": "2026-11-18T21:35:43+00:00",
-      "summary": "",
-      "thumbnail": null,
-      "kind": "article"
     }
   ],
   "featured": [
@@ -1922,7 +1900,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T21:15:51.053638+00:00",
+      "fetched_at": "2026-12-19T00:45:53.847011+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2024,7 +2002,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T21:15:51.055204+00:00",
+      "fetched_at": "2026-12-19T00:45:53.848122+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2117,7 +2095,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T21:15:51.058609+00:00",
+      "fetched_at": "2026-12-19T00:45:53.851433+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2219,7 +2197,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T21:15:51.059502+00:00",
+      "fetched_at": "2026-12-19T00:45:53.852295+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2294,7 +2272,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T21:15:51.096106+00:00",
+      "fetched_at": "2026-12-19T00:45:53.883828+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2396,7 +2374,7 @@
       "note": "Silent-video arena ranking, filtered to open weights.",
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false&open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T21:15:51.130603+00:00",
+      "fetched_at": "2026-12-19T00:45:53.913000+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2471,7 +2449,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/music/leaderboard/instrumental",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T21:15:51.132405+00:00",
+      "fetched_at": "2026-12-19T00:45:53.914429+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2573,7 +2551,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-18T21:15:51.150616+00:00",
+      "fetched_at": "2026-12-19T00:45:53.930294+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2675,7 +2653,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models?weights=open",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-18T21:15:51.159950+00:00",
+      "fetched_at": "2026-12-19T00:45:53.938613+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2742,30 +2720,28 @@
         },
         {
           "rank": 8,
+          "name": "Muse Glimmer 1.5 Xhigh",
+          "creator": "Meta",
+          "score": 31.0,
+          "meta": "1M ctx",
+          "previous_rank": null
+        },
+        {
+          "rank": 9,
+          "name": "Ling 3.2 Flash",
+          "creator": "InclusionAI",
+          "score": 29.0,
+          "meta": "1M ctx",
+          "previous_rank": null
+        },
+        {
+          "rank": 10,
           "name": "ERNIE 5.5 Flash Preview",
           "creator": "Baidu",
           "score": 29.0,
           "meta": "1M ctx",
           "previous_rank": 8,
-          "rank_delta": 0
-        },
-        {
-          "rank": 9,
-          "name": "Inkling 2 Small",
-          "creator": "Thinking Machines",
-          "score": 28.0,
-          "meta": "1M ctx",
-          "previous_rank": 9,
-          "rank_delta": 0
-        },
-        {
-          "rank": 10,
-          "name": "MiMo-V2.6-Pro",
-          "creator": "Xiaomi",
-          "score": 27.0,
-          "meta": "1M ctx",
-          "previous_rank": 10,
-          "rank_delta": 0
+          "rank_delta": -2
         }
       ]
     },
@@ -2777,7 +2753,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T21:15:51.166840+00:00",
+      "fetched_at": "2026-12-19T00:45:53.944614+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2879,7 +2855,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T21:15:51.169623+00:00",
+      "fetched_at": "2026-12-19T00:45:53.946799+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2981,7 +2957,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T21:15:51.179491+00:00",
+      "fetched_at": "2026-12-19T00:45:53.954978+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3083,7 +3059,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-18T21:15:51.183216+00:00",
+      "fetched_at": "2026-12-19T00:45:53.957012+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3185,7 +3161,7 @@
       "note": "Independent composite index of Epoch AI evaluations.",
       "url": "https://epoch.ai/eci",
       "score_label": "Capabilities Index",
-      "fetched_at": "2026-12-18T21:15:51.185811+00:00",
+      "fetched_at": "2026-12-19T00:45:53.959404+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3297,7 +3273,7 @@
       "note": null,
       "url": "https://epoch.ai/eci",
       "score_label": "Capabilities Index",
-      "fetched_at": "2026-12-18T21:15:51.186722+00:00",
+      "fetched_at": "2026-12-19T00:45:53.960218+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3326,7 +3302,8 @@
           "score": 160.4,
           "meta": "2026-12-17 · 95% CI 157.9–163.1",
           "open": true,
-          "previous_rank": null
+          "previous_rank": 3,
+          "rank_delta": 0
         },
         {
           "rank": 4,
@@ -3335,8 +3312,8 @@
           "score": 159.0,
           "meta": "2026-10-17 · 95% CI 157.0–161.4",
           "open": true,
-          "previous_rank": 3,
-          "rank_delta": -1
+          "previous_rank": 4,
+          "rank_delta": 0
         },
         {
           "rank": 5,
@@ -3345,8 +3322,8 @@
           "score": 159.0,
           "meta": "2026-11-05 · 95% CI 156.7–161.6",
           "open": true,
-          "previous_rank": 4,
-          "rank_delta": -1
+          "previous_rank": 5,
+          "rank_delta": 0
         },
         {
           "rank": 6,
@@ -3355,8 +3332,8 @@
           "score": 158.5,
           "meta": "2026-07-16 · 95% CI 156.6–160.5",
           "open": true,
-          "previous_rank": 5,
-          "rank_delta": -1
+          "previous_rank": 6,
+          "rank_delta": 0
         },
         {
           "rank": 7,
@@ -3365,8 +3342,8 @@
           "score": 157.2,
           "meta": "2026-12-01 · 95% CI 155.1–159.4",
           "open": true,
-          "previous_rank": 6,
-          "rank_delta": -1
+          "previous_rank": 7,
+          "rank_delta": 0
         },
         {
           "rank": 8,
@@ -3375,8 +3352,8 @@
           "score": 157.1,
           "meta": "2026-08-14 · 95% CI 155.1–159.2",
           "open": true,
-          "previous_rank": 7,
-          "rank_delta": -1
+          "previous_rank": 8,
+          "rank_delta": 0
         },
         {
           "rank": 9,
@@ -3385,8 +3362,8 @@
           "score": 156.9,
           "meta": "2026-09-09 · 95% CI 155.1–158.9",
           "open": true,
-          "previous_rank": 8,
-          "rank_delta": -1
+          "previous_rank": 9,
+          "rank_delta": 0
         },
         {
           "rank": 10,
@@ -3395,8 +3372,8 @@
           "score": 155.9,
           "meta": "2026-08-13 · 95% CI 154.1–157.9",
           "open": true,
-          "previous_rank": 9,
-          "rank_delta": -1
+          "previous_rank": 10,
+          "rank_delta": 0
         }
       ]
     },
@@ -3408,7 +3385,7 @@
       "note": "Epoch-run evaluations with error bars and public logs.",
       "url": "https://epoch.ai/benchmarks/swe-bench-verified",
       "score_label": "Resolved (%)",
-      "fetched_at": "2026-12-18T21:15:51.191201+00:00",
+      "fetched_at": "2026-12-19T00:45:53.964049+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3520,7 +3497,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/swe-bench-verified",
       "score_label": "Resolved (%)",
-      "fetched_at": "2026-12-18T21:15:51.191336+00:00",
+      "fetched_at": "2026-12-19T00:45:53.964192+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3592,7 +3569,7 @@
       "note": "Best score per model across agents/harnesses.",
       "url": "https://epoch.ai/benchmarks/terminal-bench",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-18T21:15:51.193969+00:00",
+      "fetched_at": "2026-12-19T00:45:53.966372+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3704,7 +3681,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/terminal-bench",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-18T21:15:51.194487+00:00",
+      "fetched_at": "2026-12-19T00:45:53.966835+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3816,7 +3793,7 @@
       "note": "External results; best score per model.",
       "url": "https://epoch.ai/benchmarks/hle",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-18T21:15:51.195143+00:00",
+      "fetched_at": "2026-12-19T00:45:53.967446+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3928,7 +3905,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/hle",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-18T21:15:51.195273+00:00",
+      "fetched_at": "2026-12-19T00:45:53.967569+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3980,7 +3957,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/gpqa-diamond",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-18T21:15:51.200059+00:00",
+      "fetched_at": "2026-12-19T00:45:53.971856+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4092,7 +4069,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/arc-agi-2",
       "score_label": "Score (%)",
-      "fetched_at": "2026-12-18T21:15:51.202954+00:00",
+      "fetched_at": "2026-12-19T00:45:53.974439+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4204,7 +4181,7 @@
       "note": "Private set, Tiers 1–3 (v2).",
       "url": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-18T21:15:51.204592+00:00",
+      "fetched_at": "2026-12-19T00:45:53.976039+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4316,7 +4293,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/simple-qa-verified",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-18T21:15:51.206009+00:00",
+      "fetched_at": "2026-12-19T00:45:53.977408+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4428,7 +4405,7 @@
       "note": "External results; best score per model/tool setting.",
       "url": "https://epoch.ai/benchmarks/osworld-2",
       "score_label": "Binary accuracy (%)",
-      "fetched_at": "2026-12-18T21:15:51.206222+00:00",
+      "fetched_at": "2026-12-19T00:45:53.977614+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4530,7 +4507,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/osworld-2",
       "score_label": "Binary accuracy (%)",
-      "fetched_at": "2026-12-18T21:15:51.206275+00:00",
+      "fetched_at": "2026-12-19T00:45:53.977664+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4562,7 +4539,7 @@
       "note": "External results; win rate vs. human experts.",
       "url": "https://epoch.ai/benchmarks/gdpval",
       "score_label": "Win rate (%)",
-      "fetched_at": "2026-12-18T21:15:51.206438+00:00",
+      "fetched_at": "2026-12-19T00:45:53.977811+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4898,89 +4875,89 @@
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-18T21:15:09.605699+00:00",
+        "checked_at": "2026-12-19T00:45:29.394718+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T21:15:09.605699+00:00"
+        "last_ok_at": "2026-12-19T00:45:29.394718+00:00"
       },
       {
         "name": "AI Search",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-18T21:15:08.562757+00:00",
+        "checked_at": "2026-12-19T00:45:28.369597+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T21:15:08.562757+00:00"
+        "last_ok_at": "2026-12-19T00:45:28.369597+00:00"
       },
       {
         "name": "Bijan Bowen",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-18T21:15:12.692526+00:00",
+        "checked_at": "2026-12-19T00:45:32.472277+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T21:15:12.692526+00:00"
+        "last_ok_at": "2026-12-19T00:45:32.472277+00:00"
       },
       {
         "name": "Fireship",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-18T21:15:10.633801+00:00",
+        "checked_at": "2026-12-19T00:45:30.411688+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T21:15:10.633801+00:00"
+        "last_ok_at": "2026-12-19T00:45:30.411688+00:00"
       },
       {
         "name": "Google AI Blog",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-18T21:15:17.595273+00:00",
+        "checked_at": "2026-12-19T00:45:37.190485+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T21:15:17.595273+00:00"
+        "last_ok_at": "2026-12-19T00:45:37.190485+00:00"
       },
       {
         "name": "Google DeepMind",
         "ok": true,
         "items": 25,
         "error": null,
-        "checked_at": "2026-12-18T21:15:16.301698+00:00",
+        "checked_at": "2026-12-19T00:45:35.893592+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T21:15:16.301698+00:00"
+        "last_ok_at": "2026-12-19T00:45:35.893592+00:00"
       },
       {
         "name": "Hugging Face Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-18T21:15:15.105399+00:00",
+        "checked_at": "2026-12-19T00:45:34.699242+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T21:15:15.105399+00:00"
+        "last_ok_at": "2026-12-19T00:45:34.699242+00:00"
       },
       {
         "name": "MIT Technology Review AI",
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-18T21:15:21.670453+00:00",
+        "checked_at": "2026-12-19T00:45:40.903664+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T21:15:21.670453+00:00"
+        "last_ok_at": "2026-12-19T00:45:40.903664+00:00"
       },
       {
         "name": "TechCrunch AI",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-18T21:15:20.420748+00:00",
+        "checked_at": "2026-12-19T00:45:39.801944+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T21:15:20.420748+00:00"
+        "last_ok_at": "2026-12-19T00:45:39.801944+00:00"
       },
       {
         "name": "The Batch",
         "ok": false,
         "items": 4,
         "error": "403 Client Error: Forbidden for url: https://www.deeplearning.ai/the-batch/",
-        "checked_at": "2026-12-18T21:15:22.831594+00:00",
-        "failed_streak": 7,
+        "checked_at": "2026-12-19T00:45:41.952812+00:00",
+        "failed_streak": 8,
         "last_ok_at": "2026-12-17T10:41:58.354097+00:00"
       },
       {
@@ -4988,35 +4965,35 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-18T21:15:19.334527+00:00",
+        "checked_at": "2026-12-19T00:45:38.742301+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T21:15:19.334527+00:00"
+        "last_ok_at": "2026-12-19T00:45:38.742301+00:00"
       },
       {
         "name": "Two Minute Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-18T21:15:11.663523+00:00",
+        "checked_at": "2026-12-19T00:45:31.428674+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T21:15:11.663523+00:00"
+        "last_ok_at": "2026-12-19T00:45:31.428674+00:00"
       },
       {
         "name": "World of AI",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-18T21:15:13.885996+00:00",
+        "checked_at": "2026-12-19T00:45:33.569914+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-18T21:15:13.885996+00:00"
+        "last_ok_at": "2026-12-19T00:45:33.569914+00:00"
       }
     ],
     "leaderboards": {
       "ok": 28,
       "failed": 0,
-      "checked_at": "2026-12-18T21:15:51.209597+00:00",
+      "checked_at": "2026-12-19T00:45:53.981084+00:00",
       "failed_streak": 0,
-      "last_ok_at": "2026-12-18T21:15:51.209597+00:00"
+      "last_ok_at": "2026-12-19T00:45:53.981084+00:00"
     }
   }
 }
