@@ -1,10 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T22:10:41.655998+00:00",
+  "generated_at": "2026-12-22T03:24:46.997030+00:00",
   "items": [
     {
+      "id": "yt:9rlQVp_NToM",
+      "title": "Claude Opus & Sonnet 5.6 LIVE Testing",
+      "url": "https://www.youtube.com/watch?v=9rlQVp_NToM",
+      "source": "Bijan Bowen",
+      "category": "videos",
+      "published": "2026-12-21T22:01:30+00:00",
+      "summary": "Let's see if Opus is worth it",
+      "thumbnail": "https://i2.ytimg.com/vi/9rlQVp_NToM/hqdefault.jpg",
+      "kind": "video",
+      "channel": "Bijan Bowen"
+    },
+    {
       "id": "rss:https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "source": "TechCrunch AI",
       "category": "news",
@@ -69,18 +81,6 @@
       "thumbnail": "https://i1.ytimg.com/vi/04MpTEsSTHE/hqdefault.jpg",
       "kind": "video",
       "channel": "Fireship"
-    },
-    {
-      "id": "yt:9rlQVp_NToM",
-      "title": "Claude Opus & Sonnet 5.6 LIVE Testing",
-      "url": "https://www.youtube.com/watch?v=9rlQVp_NToM",
-      "source": "Bijan Bowen",
-      "category": "videos",
-      "published": "2026-12-21T19:36:30+00:00",
-      "summary": "Let's see if Opus is worth it",
-      "thumbnail": "https://i2.ytimg.com/vi/9rlQVp_NToM/hqdefault.jpg",
-      "kind": "video",
-      "channel": "Bijan Bowen"
     },
     {
       "id": "rss:https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
@@ -210,7 +210,7 @@
       "source": "TechCrunch AI",
       "category": "news",
       "published": "2026-12-21T17:00:00+00:00",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
       "thumbnail": null,
       "kind": "article"
     },
@@ -554,7 +554,7 @@
       "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 81,
+      "upvotes": 82,
       "arxiv_id": "2612.31363"
     },
     {
@@ -569,6 +569,19 @@
       "kind": "paper",
       "upvotes": 31,
       "arxiv_id": "2612.31262"
+    },
+    {
+      "id": "paper:2612.30758",
+      "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+      "url": "https://huggingface.co/papers/2612.30758",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global attention, whose cost grows quadratically with the number of views. We present WorldMirror 3, a feed-forward model that remains accurate, generalizable, and efficient from small to large scenes with…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 22,
+      "arxiv_id": "2612.30758"
     },
     {
       "id": "paper:2612.29408",
@@ -790,7 +803,7 @@
       "summary": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 35,
+      "upvotes": 36,
       "arxiv_id": "2612.29491"
     },
     {
@@ -1055,19 +1068,6 @@
       "thumbnail": "https://i2.ytimg.com/vi/mzD8iCQcUpM/hqdefault.jpg",
       "kind": "video",
       "channel": "Bijan Bowen"
-    },
-    {
-      "id": "paper:2612.25628",
-      "title": "FEAL: The First Exam for Agentic Laboratories",
-      "url": "https://huggingface.co/papers/2612.25628",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-12-15T00:00:00+00:00",
-      "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 54,
-      "arxiv_id": "2612.25628"
     },
     {
       "id": "rss:https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
@@ -1852,13 +1852,13 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing",
       "score_label": "Elo",
-      "fetched_at": "2026-12-21T22:10:41.525865+00:00",
+      "fetched_at": "2026-12-22T03:24:46.901136+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "MAI-Image-2.7",
           "creator": "Microsoft AI",
-          "score": 1219.0,
+          "score": 1220.0,
           "meta": "Nov 2026 · $34.82 /1k imgs",
           "previous_rank": 1,
           "rank_delta": 0
@@ -1867,28 +1867,28 @@
           "rank": 2,
           "name": "GPT Image 2.6 Sunburst (max)",
           "creator": "OpenAI",
-          "score": 1212.0,
+          "score": 1213.0,
           "meta": "Nov 2026 · $210.72 /1k imgs",
           "previous_rank": 2,
           "rank_delta": 0
         },
         {
           "rank": 3,
-          "name": "GPT Image 2.5 Sunburst (max)",
+          "name": "GPT Image 2.6 Flare (max)",
           "creator": "OpenAI",
-          "score": 1206.0,
-          "meta": "Sep 2026 · $210.72 /1k imgs",
-          "previous_rank": 3,
-          "rank_delta": 0
+          "score": 1207.0,
+          "meta": "Nov 2026 · $210.72 /1k imgs",
+          "previous_rank": 4,
+          "rank_delta": 1
         },
         {
           "rank": 4,
-          "name": "GPT Image 2.6 Flare (max)",
+          "name": "GPT Image 2.5 Sunburst (max)",
           "creator": "OpenAI",
-          "score": 1206.0,
-          "meta": "Nov 2026 · $210.72 /1k imgs",
-          "previous_rank": 4,
-          "rank_delta": 0
+          "score": 1207.0,
+          "meta": "Sep 2026 · $210.72 /1k imgs",
+          "previous_rank": 3,
+          "rank_delta": -1
         },
         {
           "rank": 5,
@@ -1903,7 +1903,7 @@
           "rank": 6,
           "name": "Nano Banana 3",
           "creator": "Google",
-          "score": 1189.0,
+          "score": 1190.0,
           "meta": "Dec 2026 · $33.60 /1k imgs",
           "previous_rank": 6,
           "rank_delta": 0
@@ -1912,7 +1912,7 @@
           "rank": 7,
           "name": "Kling Image 4.0",
           "creator": "KlingAI",
-          "score": 1181.0,
+          "score": 1182.0,
           "meta": "Nov 2026 · $66.00 /1k imgs",
           "previous_rank": 7,
           "rank_delta": 0
@@ -1921,7 +1921,7 @@
           "rank": 8,
           "name": "MAI-Image-2.7-Flash",
           "creator": "Microsoft AI",
-          "score": 1181.0,
+          "score": 1180.0,
           "meta": "Nov 2026 · $10.24 /1k imgs",
           "previous_rank": 8,
           "rank_delta": 0
@@ -1954,13 +1954,13 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-21T22:10:41.526905+00:00",
+      "fetched_at": "2026-12-22T03:24:46.901864+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "H3-Image",
           "creator": "MiniMax",
-          "score": 1129.0,
+          "score": 1130.0,
           "meta": "Nov 2026 · $26.54 /1k imgs",
           "previous_rank": 1,
           "rank_delta": 0
@@ -1978,7 +1978,7 @@
           "rank": 3,
           "name": "Qwen-Image-2.1",
           "creator": "Alibaba",
-          "score": 1083.0,
+          "score": 1084.0,
           "meta": "Sep 2026 · No API available",
           "previous_rank": 3,
           "rank_delta": 0
@@ -2005,7 +2005,7 @@
           "rank": 6,
           "name": "FLUX.2 [klein] 9B",
           "creator": "Black Forest Labs",
-          "score": 1010.0,
+          "score": 1009.0,
           "meta": "Jan 2026 · $17.00 /1k imgs",
           "previous_rank": 6,
           "rank_delta": 0
@@ -2014,7 +2014,7 @@
           "rank": 7,
           "name": "FLUX.2 [dev] Flash",
           "creator": "Fal",
-          "score": 1005.0,
+          "score": 1004.0,
           "meta": "Dec 2025 · $5.00 /1k imgs",
           "previous_rank": 7,
           "rank_delta": 0
@@ -2032,7 +2032,7 @@
           "rank": 9,
           "name": "FLUX.2 [klein] 4B",
           "creator": "Black Forest Labs",
-          "score": 934.0,
+          "score": 935.0,
           "meta": "Jan 2026 · $15.00 /1k imgs",
           "previous_rank": 9,
           "rank_delta": 0
@@ -2047,7 +2047,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
       "score_label": "Elo",
-      "fetched_at": "2026-12-21T22:10:41.529967+00:00",
+      "fetched_at": "2026-12-22T03:24:46.903867+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2089,7 +2089,7 @@
           "rank": 5,
           "name": "MAGI-2",
           "creator": "Sand.ai",
-          "score": 1156.0,
+          "score": 1155.0,
           "meta": "Nov 2026 · $4.80 /min",
           "previous_rank": 5,
           "rank_delta": 0
@@ -2098,7 +2098,7 @@
           "rank": 6,
           "name": "Bach 1.0 Pro",
           "creator": "Video Rebirth",
-          "score": 1151.0,
+          "score": 1150.0,
           "meta": "Dec 2026 · $7.20 /min",
           "previous_rank": 6,
           "rank_delta": 0
@@ -2116,7 +2116,7 @@
           "rank": 8,
           "name": "Boreal-H3",
           "creator": "Creatify",
-          "score": 1141.0,
+          "score": 1140.0,
           "meta": "Oct 2026 · $2.42 /min",
           "previous_rank": 8,
           "rank_delta": 0
@@ -2134,7 +2134,7 @@
           "rank": 10,
           "name": "Kling 4.0",
           "creator": "KlingAI",
-          "score": 1137.0,
+          "score": 1136.0,
           "meta": "Oct 2026 · $12.60 /min",
           "previous_rank": 10,
           "rank_delta": 0
@@ -2149,7 +2149,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-21T22:10:41.530766+00:00",
+      "fetched_at": "2026-12-22T03:24:46.904398+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2173,7 +2173,7 @@
           "rank": 3,
           "name": "Pika H3 Flex",
           "creator": "Pika Art",
-          "score": 1112.0,
+          "score": 1111.0,
           "meta": "Oct 2026 · $2.10 /min",
           "previous_rank": 3,
           "rank_delta": 0
@@ -2209,7 +2209,7 @@
           "rank": 7,
           "name": "LTX-2.3 Fast",
           "creator": "Lightricks",
-          "score": 828.0,
+          "score": 827.0,
           "meta": "Mar 2026 · $3.60 /min",
           "previous_rank": 7,
           "rank_delta": 0
@@ -2224,7 +2224,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false",
       "score_label": "Elo",
-      "fetched_at": "2026-12-21T22:10:41.557124+00:00",
+      "fetched_at": "2026-12-22T03:24:46.923952+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2239,7 +2239,7 @@
           "rank": 2,
           "name": "Muse Video 2 (720p)",
           "creator": "Meta",
-          "score": 1182.0,
+          "score": 1181.0,
           "meta": "Dec 2026 · $4.80 /min",
           "previous_rank": 2,
           "rank_delta": 0
@@ -2248,7 +2248,7 @@
           "rank": 3,
           "name": "PixVerse V7",
           "creator": "PixVerse",
-          "score": 1174.0,
+          "score": 1173.0,
           "meta": "Dec 2026 · $8.45 /min",
           "previous_rank": 3,
           "rank_delta": 0
@@ -2257,7 +2257,7 @@
           "rank": 4,
           "name": "MAGI-2",
           "creator": "Sand.ai",
-          "score": 1155.0,
+          "score": 1154.0,
           "meta": "Nov 2026 · $4.80 /min",
           "previous_rank": 4,
           "rank_delta": 0
@@ -2275,34 +2275,34 @@
           "rank": 6,
           "name": "Utopai X",
           "creator": "Utopai Studios",
-          "score": 1145.0,
+          "score": 1144.0,
           "meta": "Sep 2026 · No API available",
           "previous_rank": 6,
           "rank_delta": 0
         },
         {
           "rank": 7,
-          "name": "HiDream-O1-Video-1.1",
-          "creator": "HiDream",
-          "score": 1129.0,
-          "meta": "Nov 2026 · $6.00 /min",
-          "previous_rank": 7,
-          "rank_delta": 0
-        },
-        {
-          "rank": 8,
           "name": "Kling 4.0",
           "creator": "KlingAI",
           "score": 1129.0,
           "meta": "Oct 2026 · $12.60 /min",
           "previous_rank": 8,
-          "rank_delta": 0
+          "rank_delta": 1
+        },
+        {
+          "rank": 8,
+          "name": "HiDream-O1-Video-1.1",
+          "creator": "HiDream",
+          "score": 1129.0,
+          "meta": "Nov 2026 · $6.00 /min",
+          "previous_rank": 7,
+          "rank_delta": -1
         },
         {
           "rank": 9,
           "name": "Dreamina Seedance 2.5",
           "creator": "ByteDance Seed",
-          "score": 1126.0,
+          "score": 1125.0,
           "meta": "Jul 2026 · $34.12 /min",
           "previous_rank": 9,
           "rank_delta": 0
@@ -2311,7 +2311,7 @@
           "rank": 10,
           "name": "MiniMax H3 Max",
           "creator": "Fal",
-          "score": 1123.0,
+          "score": 1121.0,
           "meta": "Aug 2026 · $9.60 /min",
           "previous_rank": 10,
           "rank_delta": 0
@@ -2326,7 +2326,7 @@
       "note": "Silent-video arena ranking, filtered to open weights.",
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false&open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-21T22:10:41.582123+00:00",
+      "fetched_at": "2026-12-22T03:24:46.942176+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2341,7 +2341,7 @@
           "rank": 2,
           "name": "MiniMax H3 (768p)",
           "creator": "MiniMax",
-          "score": 1110.0,
+          "score": 1109.0,
           "meta": "Jul 2026 · $4.80 /min",
           "previous_rank": 2,
           "rank_delta": 0
@@ -2359,7 +2359,7 @@
           "rank": 4,
           "name": "LTX-2.5 Fast",
           "creator": "Lightricks",
-          "score": 911.0,
+          "score": 910.0,
           "meta": "Aug 2026 · $7.80 /min",
           "previous_rank": 4,
           "rank_delta": 0
@@ -2377,7 +2377,7 @@
           "rank": 6,
           "name": "LTX-2.3 Fast",
           "creator": "Lightricks",
-          "score": 821.0,
+          "score": 820.0,
           "meta": "Mar 2026 · $3.60 /min",
           "previous_rank": 6,
           "rank_delta": 0
@@ -2386,7 +2386,7 @@
           "rank": 7,
           "name": "LTX-2.3 Pro",
           "creator": "Lightricks",
-          "score": 815.0,
+          "score": 814.0,
           "meta": "Mar 2026 · $4.80 /min",
           "previous_rank": 7,
           "rank_delta": 0
@@ -2401,7 +2401,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/music/leaderboard/instrumental",
       "score_label": "Elo",
-      "fetched_at": "2026-12-21T22:10:41.583623+00:00",
+      "fetched_at": "2026-12-22T03:24:46.943111+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2503,7 +2503,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-21T22:10:41.599718+00:00",
+      "fetched_at": "2026-12-22T03:24:46.952909+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2511,7 +2511,8 @@
           "creator": "Anthropic",
           "score": 65.0,
           "meta": "1M ctx",
-          "previous_rank": null
+          "previous_rank": 1,
+          "rank_delta": 0
         },
         {
           "rank": 2,
@@ -2519,8 +2520,8 @@
           "creator": "Anthropic",
           "score": 62.0,
           "meta": "1M ctx",
-          "previous_rank": 1,
-          "rank_delta": -1
+          "previous_rank": 2,
+          "rank_delta": 0
         },
         {
           "rank": 3,
@@ -2528,8 +2529,8 @@
           "creator": "OpenAI",
           "score": 61.0,
           "meta": "1M ctx",
-          "previous_rank": 2,
-          "rank_delta": -1
+          "previous_rank": 3,
+          "rank_delta": 0
         },
         {
           "rank": 4,
@@ -2537,7 +2538,8 @@
           "creator": "Anthropic",
           "score": 59.0,
           "meta": "1M ctx",
-          "previous_rank": null
+          "previous_rank": 4,
+          "rank_delta": 0
         },
         {
           "rank": 5,
@@ -2545,8 +2547,8 @@
           "creator": "Google",
           "score": 59.0,
           "meta": "1M ctx",
-          "previous_rank": 3,
-          "rank_delta": -2
+          "previous_rank": 5,
+          "rank_delta": 0
         },
         {
           "rank": 6,
@@ -2554,8 +2556,8 @@
           "creator": "Google",
           "score": 55.0,
           "meta": "1M ctx",
-          "previous_rank": 5,
-          "rank_delta": -1
+          "previous_rank": 6,
+          "rank_delta": 0
         },
         {
           "rank": 7,
@@ -2563,8 +2565,8 @@
           "creator": "Google",
           "score": 55.0,
           "meta": "1M ctx",
-          "previous_rank": 6,
-          "rank_delta": -1
+          "previous_rank": 7,
+          "rank_delta": 0
         },
         {
           "rank": 8,
@@ -2572,8 +2574,8 @@
           "creator": "OpenAI",
           "score": 54.0,
           "meta": "1M ctx",
-          "previous_rank": 7,
-          "rank_delta": -1
+          "previous_rank": 8,
+          "rank_delta": 0
         },
         {
           "rank": 9,
@@ -2603,16 +2605,15 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models?weights=open",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-21T22:10:41.606631+00:00",
+      "fetched_at": "2026-12-22T03:24:46.958567+00:00",
       "entries": [
         {
           "rank": 1,
-          "name": "Kimi K3.1 Pro",
+          "name": "Kimi K3.1 Pro Max",
           "creator": "Kimi",
           "score": 43.0,
           "meta": "1M ctx",
-          "previous_rank": 1,
-          "rank_delta": 0
+          "previous_rank": null
         },
         {
           "rank": 2,
@@ -2705,7 +2706,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "score_label": "Elo",
-      "fetched_at": "2026-12-21T22:10:41.612224+00:00",
+      "fetched_at": "2026-12-22T03:24:46.962414+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2807,7 +2808,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-21T22:10:41.614152+00:00",
+      "fetched_at": "2026-12-22T03:24:46.963787+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2909,7 +2910,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
       "score_label": "Elo",
-      "fetched_at": "2026-12-21T22:10:41.621816+00:00",
+      "fetched_at": "2026-12-22T03:24:46.969024+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2935,7 +2936,8 @@
           "creator": "Mistral",
           "score": 1344.0,
           "meta": "Dec 2026 · $13.00 /1M chars",
-          "previous_rank": null
+          "previous_rank": 3,
+          "rank_delta": 0
         },
         {
           "rank": 4,
@@ -3010,7 +3012,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-21T22:10:41.623779+00:00",
+      "fetched_at": "2026-12-22T03:24:46.970314+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3112,7 +3114,7 @@
       "note": "Independent composite index of Epoch AI evaluations.",
       "url": "https://epoch.ai/eci",
       "score_label": "Capabilities Index",
-      "fetched_at": "2026-12-21T22:10:41.625880+00:00",
+      "fetched_at": "2026-12-22T03:24:46.972140+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3121,7 +3123,8 @@
           "score": 177.4,
           "meta": "2026-12-21 · 95% CI 172.7–182.8",
           "open": false,
-          "previous_rank": null
+          "previous_rank": 1,
+          "rank_delta": 0
         },
         {
           "rank": 2,
@@ -3130,8 +3133,8 @@
           "score": 174.8,
           "meta": "2026-12-11 · 95% CI 170.8–179.4",
           "open": false,
-          "previous_rank": 1,
-          "rank_delta": -1
+          "previous_rank": 2,
+          "rank_delta": 0
         },
         {
           "rank": 3,
@@ -3140,8 +3143,8 @@
           "score": 172.1,
           "meta": "2026-11-09 · 95% CI 168.8–175.9",
           "open": false,
-          "previous_rank": 2,
-          "rank_delta": -1
+          "previous_rank": 3,
+          "rank_delta": 0
         },
         {
           "rank": 4,
@@ -3150,8 +3153,8 @@
           "score": 171.1,
           "meta": "2026-11-17 · 95% CI 167.8–174.8",
           "open": false,
-          "previous_rank": 3,
-          "rank_delta": -1
+          "previous_rank": 4,
+          "rank_delta": 0
         },
         {
           "rank": 5,
@@ -3160,8 +3163,8 @@
           "score": 170.9,
           "meta": "2026-11-18 · 95% CI 167.7–174.4",
           "open": false,
-          "previous_rank": 4,
-          "rank_delta": -1
+          "previous_rank": 5,
+          "rank_delta": 0
         },
         {
           "rank": 6,
@@ -3180,8 +3183,8 @@
           "score": 169.4,
           "meta": "2026-09-03 · 95% CI 166.5–172.7",
           "open": false,
-          "previous_rank": 5,
-          "rank_delta": -2
+          "previous_rank": 7,
+          "rank_delta": 0
         },
         {
           "rank": 8,
@@ -3190,8 +3193,8 @@
           "score": 169.4,
           "meta": "2026-11-17 · 95% CI 166.3–172.8",
           "open": false,
-          "previous_rank": 7,
-          "rank_delta": -1
+          "previous_rank": 8,
+          "rank_delta": 0
         },
         {
           "rank": 9,
@@ -3210,8 +3213,8 @@
           "score": 168.0,
           "meta": "2026-09-29 · 95% CI 165.2–171.2",
           "open": false,
-          "previous_rank": 8,
-          "rank_delta": -2
+          "previous_rank": 10,
+          "rank_delta": 0
         }
       ]
     },
@@ -3223,7 +3226,7 @@
       "note": null,
       "url": "https://epoch.ai/eci",
       "score_label": "Capabilities Index",
-      "fetched_at": "2026-12-21T22:10:41.626674+00:00",
+      "fetched_at": "2026-12-22T03:24:46.972805+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3302,7 +3305,8 @@
           "score": 157.2,
           "meta": "2026-12-17 · 95% CI 154.7–159.9",
           "open": true,
-          "previous_rank": null
+          "previous_rank": 8,
+          "rank_delta": 0
         },
         {
           "rank": 9,
@@ -3311,8 +3315,8 @@
           "score": 156.8,
           "meta": "2026-08-14 · 95% CI 154.9–158.9",
           "open": true,
-          "previous_rank": 8,
-          "rank_delta": -1
+          "previous_rank": 9,
+          "rank_delta": 0
         },
         {
           "rank": 10,
@@ -3321,8 +3325,8 @@
           "score": 156.7,
           "meta": "2026-09-09 · 95% CI 154.9–158.7",
           "open": true,
-          "previous_rank": 9,
-          "rank_delta": -1
+          "previous_rank": 10,
+          "rank_delta": 0
         }
       ]
     },
@@ -3334,7 +3338,7 @@
       "note": "Epoch-run evaluations with error bars and public logs.",
       "url": "https://epoch.ai/benchmarks/swe-bench-verified",
       "score_label": "Resolved (%)",
-      "fetched_at": "2026-12-21T22:10:41.630015+00:00",
+      "fetched_at": "2026-12-22T03:24:46.975294+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3446,7 +3450,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/swe-bench-verified",
       "score_label": "Resolved (%)",
-      "fetched_at": "2026-12-21T22:10:41.630130+00:00",
+      "fetched_at": "2026-12-22T03:24:46.975387+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3518,7 +3522,7 @@
       "note": "Best score per model across agents/harnesses.",
       "url": "https://epoch.ai/benchmarks/terminal-bench",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-21T22:10:41.632090+00:00",
+      "fetched_at": "2026-12-22T03:24:46.976892+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3630,7 +3634,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/terminal-bench",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-21T22:10:41.632522+00:00",
+      "fetched_at": "2026-12-22T03:24:46.977232+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3742,7 +3746,7 @@
       "note": "External results; best score per model.",
       "url": "https://epoch.ai/benchmarks/hle",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-21T22:10:41.633074+00:00",
+      "fetched_at": "2026-12-22T03:24:46.977652+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3854,7 +3858,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/hle",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-21T22:10:41.633188+00:00",
+      "fetched_at": "2026-12-22T03:24:46.977745+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3906,7 +3910,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/gpqa-diamond",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-21T22:10:41.637240+00:00",
+      "fetched_at": "2026-12-22T03:24:46.980870+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3955,7 +3959,8 @@
           "score": 96.4,
           "meta": "2026-12-21 · ±1.3",
           "open": false,
-          "previous_rank": null
+          "previous_rank": 5,
+          "rank_delta": 0
         },
         {
           "rank": 6,
@@ -3964,8 +3969,8 @@
           "score": 96.4,
           "meta": "2026-10-13 · ±1.2",
           "open": false,
-          "previous_rank": 5,
-          "rank_delta": -1
+          "previous_rank": 6,
+          "rank_delta": 0
         },
         {
           "rank": 7,
@@ -3974,8 +3979,8 @@
           "score": 96.3,
           "meta": "2026-11-18 · ±1.3",
           "open": false,
-          "previous_rank": 6,
-          "rank_delta": -1
+          "previous_rank": 7,
+          "rank_delta": 0
         },
         {
           "rank": 8,
@@ -3984,8 +3989,8 @@
           "score": 96.2,
           "meta": "2026-11-17 · ±1.3",
           "open": false,
-          "previous_rank": 7,
-          "rank_delta": -1
+          "previous_rank": 8,
+          "rank_delta": 0
         },
         {
           "rank": 9,
@@ -3994,8 +3999,8 @@
           "score": 96.0,
           "meta": "2026-11-09 · ±1.3",
           "open": false,
-          "previous_rank": 8,
-          "rank_delta": -1
+          "previous_rank": 9,
+          "rank_delta": 0
         },
         {
           "rank": 10,
@@ -4004,8 +4009,8 @@
           "score": 95.8,
           "meta": "2026-09-03 · ±1.4",
           "open": false,
-          "previous_rank": 9,
-          "rank_delta": -1
+          "previous_rank": 10,
+          "rank_delta": 0
         }
       ]
     },
@@ -4017,7 +4022,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/arc-agi-2",
       "score_label": "Score (%)",
-      "fetched_at": "2026-12-21T22:10:41.639532+00:00",
+      "fetched_at": "2026-12-22T03:24:46.982602+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4129,7 +4134,7 @@
       "note": "Private set, Tiers 1–3 (v2).",
       "url": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-21T22:10:41.641010+00:00",
+      "fetched_at": "2026-12-22T03:24:46.983745+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4158,7 +4163,8 @@
           "score": 94.4,
           "meta": "2026-12-21 · ±1.4",
           "open": false,
-          "previous_rank": null
+          "previous_rank": 3,
+          "rank_delta": 0
         },
         {
           "rank": 4,
@@ -4167,8 +4173,8 @@
           "score": 93.7,
           "meta": "2026-09-29 · ±1.4",
           "open": false,
-          "previous_rank": 3,
-          "rank_delta": -1
+          "previous_rank": 4,
+          "rank_delta": 0
         },
         {
           "rank": 5,
@@ -4177,8 +4183,8 @@
           "score": 93.7,
           "meta": "2026-09-03 · ±1.4",
           "open": false,
-          "previous_rank": 4,
-          "rank_delta": -1
+          "previous_rank": 5,
+          "rank_delta": 0
         },
         {
           "rank": 6,
@@ -4187,8 +4193,8 @@
           "score": 92.6,
           "meta": "2026-11-17 · ±1.6",
           "open": false,
-          "previous_rank": 5,
-          "rank_delta": -1
+          "previous_rank": 6,
+          "rank_delta": 0
         },
         {
           "rank": 7,
@@ -4197,8 +4203,8 @@
           "score": 92.6,
           "meta": "2026-11-17 · ±1.6",
           "open": false,
-          "previous_rank": 6,
-          "rank_delta": -1
+          "previous_rank": 7,
+          "rank_delta": 0
         },
         {
           "rank": 8,
@@ -4207,8 +4213,8 @@
           "score": 91.2,
           "meta": "2026-11-18 · ±1.7",
           "open": false,
-          "previous_rank": 7,
-          "rank_delta": -1
+          "previous_rank": 8,
+          "rank_delta": 0
         },
         {
           "rank": 9,
@@ -4217,8 +4223,8 @@
           "score": 91.2,
           "meta": "2026-09-22 · ±1.7",
           "open": false,
-          "previous_rank": 8,
-          "rank_delta": -1
+          "previous_rank": 9,
+          "rank_delta": 0
         },
         {
           "rank": 10,
@@ -4227,8 +4233,8 @@
           "score": 90.9,
           "meta": "2026-10-26 · ±1.7",
           "open": false,
-          "previous_rank": 9,
-          "rank_delta": -1
+          "previous_rank": 10,
+          "rank_delta": 0
         }
       ]
     },
@@ -4240,7 +4246,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/simple-qa-verified",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-21T22:10:41.642292+00:00",
+      "fetched_at": "2026-12-22T03:24:46.984753+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4254,89 +4260,89 @@
         },
         {
           "rank": 2,
-          "name": "GPT-Ada",
-          "creator": "OpenAI",
-          "score": 78.9,
-          "meta": "2026-12-21 · ±1.3",
+          "name": "Claude Opus 5.6",
+          "creator": "Anthropic",
+          "score": 89.1,
+          "meta": "2026-12-21 · ±1.0",
           "open": false,
           "previous_rank": null
         },
         {
           "rank": 3,
-          "name": "GPT-6.2 Astra",
+          "name": "GPT-Ada",
           "creator": "OpenAI",
-          "score": 78.5,
-          "meta": "2026-11-17 · ±1.3",
+          "score": 78.9,
+          "meta": "2026-12-21 · ±1.3",
           "open": false,
           "previous_rank": 2,
           "rank_delta": -1
         },
         {
           "rank": 4,
-          "name": "Gemini 4 Carbon",
-          "creator": "Google DeepMind",
-          "score": 77.7,
-          "meta": "2026-11-10 · ±1.3",
+          "name": "GPT-6.2 Astra",
+          "creator": "OpenAI",
+          "score": 78.5,
+          "meta": "2026-11-17 · ±1.3",
           "open": false,
           "previous_rank": 3,
           "rank_delta": -1
         },
         {
           "rank": 5,
-          "name": "GPT-6.3 Astra",
-          "creator": "OpenAI",
-          "score": 76.4,
-          "meta": "2026-12-11 · ±1.3",
+          "name": "Gemini 4 Carbon",
+          "creator": "Google DeepMind",
+          "score": 77.7,
+          "meta": "2026-11-10 · ±1.3",
           "open": false,
           "previous_rank": 4,
           "rank_delta": -1
         },
         {
           "rank": 6,
-          "name": "Gemini 4 Argon",
-          "creator": "Google DeepMind",
-          "score": 76.0,
-          "meta": "2026-10-13 · ±1.4",
+          "name": "GPT-6.3 Astra",
+          "creator": "OpenAI",
+          "score": 76.4,
+          "meta": "2026-12-11 · ±1.3",
           "open": false,
           "previous_rank": 5,
           "rank_delta": -1
         },
         {
           "rank": 7,
-          "name": "GPT-6 Astra",
-          "creator": "OpenAI",
-          "score": 75.6,
-          "meta": "2026-09-03 · ±1.4",
+          "name": "Gemini 4 Argon",
+          "creator": "Google DeepMind",
+          "score": 76.0,
+          "meta": "2026-10-13 · ±1.4",
           "open": false,
           "previous_rank": 6,
           "rank_delta": -1
         },
         {
           "rank": 8,
-          "name": "Gemini 4 Neon",
-          "creator": "Google DeepMind",
-          "score": 75.2,
-          "meta": "2026-11-18 · ±1.4",
+          "name": "GPT-6 Astra",
+          "creator": "OpenAI",
+          "score": 75.6,
+          "meta": "2026-09-03 · ±1.4",
           "open": false,
           "previous_rank": 7,
           "rank_delta": -1
         },
         {
           "rank": 9,
-          "name": "GPT-6.1 Sol",
-          "creator": "OpenAI",
-          "score": 73.9,
-          "meta": "2026-09-29 · ±1.4",
+          "name": "Gemini 4 Neon",
+          "creator": "Google DeepMind",
+          "score": 75.2,
+          "meta": "2026-11-18 · ±1.4",
           "open": false,
           "previous_rank": 8,
           "rank_delta": -1
         },
         {
           "rank": 10,
-          "name": "Gemini 3.1 Pro",
-          "creator": "Google DeepMind",
-          "score": 73.5,
-          "meta": "2026-02-19 · ±1.4",
+          "name": "GPT-6.1 Sol",
+          "creator": "OpenAI",
+          "score": 73.9,
+          "meta": "2026-09-29 · ±1.4",
           "open": false,
           "previous_rank": 9,
           "rank_delta": -1
@@ -4351,7 +4357,7 @@
       "note": "External results; best score per model/tool setting.",
       "url": "https://epoch.ai/benchmarks/osworld-2",
       "score_label": "Binary accuracy (%)",
-      "fetched_at": "2026-12-21T22:10:41.642468+00:00",
+      "fetched_at": "2026-12-22T03:24:46.984893+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4453,7 +4459,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/osworld-2",
       "score_label": "Binary accuracy (%)",
-      "fetched_at": "2026-12-21T22:10:41.642514+00:00",
+      "fetched_at": "2026-12-22T03:24:46.984932+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4485,7 +4491,7 @@
       "note": "External results; win rate vs. human experts.",
       "url": "https://epoch.ai/benchmarks/gdpval",
       "score_label": "Win rate (%)",
-      "fetched_at": "2026-12-21T22:10:41.642677+00:00",
+      "fetched_at": "2026-12-22T03:24:46.985035+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4821,89 +4827,89 @@
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-21T22:10:08.719856+00:00",
+        "checked_at": "2026-12-22T03:24:22.775264+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-21T22:10:08.719856+00:00"
+        "last_ok_at": "2026-12-22T03:24:22.775264+00:00"
       },
       {
         "name": "AI Search",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-21T22:10:07.689745+00:00",
+        "checked_at": "2026-12-22T03:24:21.751166+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-21T22:10:07.689745+00:00"
+        "last_ok_at": "2026-12-22T03:24:21.751166+00:00"
       },
       {
         "name": "Bijan Bowen",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-21T22:10:11.789639+00:00",
+        "checked_at": "2026-12-22T03:24:25.823799+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-21T22:10:11.789639+00:00"
+        "last_ok_at": "2026-12-22T03:24:25.823799+00:00"
       },
       {
         "name": "Fireship",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-21T22:10:09.737977+00:00",
+        "checked_at": "2026-12-22T03:24:23.790826+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-21T22:10:09.737977+00:00"
+        "last_ok_at": "2026-12-22T03:24:23.790826+00:00"
       },
       {
         "name": "Google AI Blog",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-21T22:10:16.301535+00:00",
+        "checked_at": "2026-12-22T03:24:30.434772+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-21T22:10:16.301535+00:00"
+        "last_ok_at": "2026-12-22T03:24:30.434772+00:00"
       },
       {
         "name": "Google DeepMind",
         "ok": true,
         "items": 25,
         "error": null,
-        "checked_at": "2026-12-21T22:10:15.113381+00:00",
+        "checked_at": "2026-12-22T03:24:29.153503+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-21T22:10:15.113381+00:00"
+        "last_ok_at": "2026-12-22T03:24:29.153503+00:00"
       },
       {
         "name": "Hugging Face Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-21T22:10:13.986402+00:00",
+        "checked_at": "2026-12-22T03:24:27.999731+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-21T22:10:13.986402+00:00"
+        "last_ok_at": "2026-12-22T03:24:27.999731+00:00"
       },
       {
         "name": "MIT Technology Review AI",
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-21T22:10:20.066002+00:00",
+        "checked_at": "2026-12-22T03:24:34.050892+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-21T22:10:20.066002+00:00"
+        "last_ok_at": "2026-12-22T03:24:34.050892+00:00"
       },
       {
         "name": "TechCrunch AI",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-21T22:10:18.971309+00:00",
+        "checked_at": "2026-12-22T03:24:32.931864+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-21T22:10:18.971309+00:00"
+        "last_ok_at": "2026-12-22T03:24:32.931864+00:00"
       },
       {
         "name": "The Batch",
         "ok": false,
         "items": 4,
         "error": "403 Client Error: Forbidden for url: https://www.deeplearning.ai/the-batch/",
-        "checked_at": "2026-12-21T22:10:21.175196+00:00",
-        "failed_streak": 5,
+        "checked_at": "2026-12-22T03:24:35.111410+00:00",
+        "failed_streak": 6,
         "last_ok_at": "2026-12-20T17:36:27.520991+00:00"
       },
       {
@@ -4911,35 +4917,35 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-21T22:10:17.814440+00:00",
+        "checked_at": "2026-12-22T03:24:31.864731+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-21T22:10:17.814440+00:00"
+        "last_ok_at": "2026-12-22T03:24:31.864731+00:00"
       },
       {
         "name": "Two Minute Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-21T22:10:10.756863+00:00",
+        "checked_at": "2026-12-22T03:24:24.807251+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-21T22:10:10.756863+00:00"
+        "last_ok_at": "2026-12-22T03:24:24.807251+00:00"
       },
       {
         "name": "World of AI",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-21T22:10:12.821090+00:00",
+        "checked_at": "2026-12-22T03:24:26.851645+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-21T22:10:12.821090+00:00"
+        "last_ok_at": "2026-12-22T03:24:26.851645+00:00"
       }
     ],
     "leaderboards": {
       "ok": 28,
       "failed": 0,
-      "checked_at": "2026-12-21T22:10:41.648044+00:00",
+      "checked_at": "2026-12-22T03:24:46.991006+00:00",
       "failed_streak": 0,
-      "last_ok_at": "2026-12-21T22:10:41.648044+00:00"
+      "last_ok_at": "2026-12-22T03:24:46.991006+00:00"
     }
   }
 }
