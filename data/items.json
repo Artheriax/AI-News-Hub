@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T14:34:44.573158+00:00",
+  "generated_at": "2026-12-26T19:13:36.463820+00:00",
   "items": [
+    {
+      "id": "rss:https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2026-12-26T19:10:36+00:00",
+      "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half…",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/looped_transformer_no_cot.png",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-26T18:25:12+00:00",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "thumbnail": null,
+      "kind": "article"
+    },
     {
       "id": "rss:https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
       "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
@@ -149,17 +171,6 @@
       "kind": "article"
     },
     {
-      "id": "rss:https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-      "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-12-25T18:45:28+00:00",
-      "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs.",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
-      "kind": "article"
-    },
-    {
       "id": "yt:cJOP_CEOoLU",
       "title": "Gemini 4 Neon 2 LEAKED?! OpenAI Agents Get MARRIED, Claude Model 8, Grok 4.9 & GLM-5.4! AI NEWS",
       "url": "https://www.youtube.com/watch?v=cJOP_CEOoLU",
@@ -273,7 +284,7 @@
       "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks?…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 177,
+      "upvotes": 180,
       "arxiv_id": "2612.41450"
     },
     {
@@ -286,7 +297,7 @@
       "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 139,
+      "upvotes": 141,
       "arxiv_id": "2612.41291"
     },
     {
@@ -299,8 +310,21 @@
       "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 79,
+      "upvotes": 59,
       "arxiv_id": "2612.31967"
+    },
+    {
+      "id": "paper:2612.41368",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "url": "https://huggingface.co/papers/2612.41368",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-12-24T00:00:00+00:00",
+      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 34,
+      "arxiv_id": "2612.41368"
     },
     {
       "id": "rss:https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -390,7 +414,7 @@
       "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 231,
+      "upvotes": 232,
       "arxiv_id": "2612.39766"
     },
     {
@@ -416,7 +440,7 @@
       "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 47,
+      "upvotes": 48,
       "arxiv_id": "2612.39353"
     },
     {
@@ -429,7 +453,7 @@
       "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 36,
+      "upvotes": 37,
       "arxiv_id": "2612.39578"
     },
     {
@@ -579,7 +603,7 @@
       "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 95,
+      "upvotes": 91,
       "arxiv_id": "2612.37079"
     },
     {
@@ -592,7 +616,7 @@
       "summary": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 46,
+      "upvotes": 51,
       "arxiv_id": "2612.36232"
     },
     {
@@ -605,7 +629,7 @@
       "summary": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 33,
+      "upvotes": 34,
       "arxiv_id": "2612.37032"
     },
     {
@@ -711,17 +735,6 @@
       "kind": "article"
     },
     {
-      "id": "rss:https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-21T18:05:35+00:00",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
       "id": "rss:https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "title": "70 of our most helpful tips and prompts of 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
@@ -779,7 +792,7 @@
       "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 61,
+      "upvotes": 64,
       "arxiv_id": "2612.35524"
     },
     {
@@ -794,19 +807,6 @@
       "kind": "paper",
       "upvotes": 39,
       "arxiv_id": "2612.34004"
-    },
-    {
-      "id": "paper:2612.34691",
-      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
-      "url": "https://huggingface.co/papers/2612.34691",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-12-21T00:00:00+00:00",
-      "summary": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics. We introduce…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 33,
-      "arxiv_id": "2612.34691"
     },
     {
       "id": "yt:dutZgLL7-cc",
@@ -1865,7 +1865,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T14:34:44.457743+00:00",
+      "fetched_at": "2026-12-26T19:13:36.302449+00:00",
       "entries": [
         {
           "rank": 1,
@@ -1967,7 +1967,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T14:34:44.458670+00:00",
+      "fetched_at": "2026-12-26T19:13:36.303831+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2060,7 +2060,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T14:34:44.461362+00:00",
+      "fetched_at": "2026-12-26T19:13:36.307789+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2162,7 +2162,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T14:34:44.462049+00:00",
+      "fetched_at": "2026-12-26T19:13:36.308832+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2237,7 +2237,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T14:34:44.488066+00:00",
+      "fetched_at": "2026-12-26T19:13:36.343462+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2339,7 +2339,7 @@
       "note": "Silent-video arena ranking, filtered to open weights.",
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false&open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T14:34:44.512206+00:00",
+      "fetched_at": "2026-12-26T19:13:36.376925+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2414,7 +2414,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/music/leaderboard/instrumental",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T14:34:44.513444+00:00",
+      "fetched_at": "2026-12-26T19:13:36.378620+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2516,7 +2516,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-26T14:34:44.526327+00:00",
+      "fetched_at": "2026-12-26T19:13:36.397271+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2618,7 +2618,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models?weights=open",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-26T14:34:44.533088+00:00",
+      "fetched_at": "2026-12-26T19:13:36.406699+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2720,7 +2720,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T14:34:44.537947+00:00",
+      "fetched_at": "2026-12-26T19:13:36.413653+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2822,7 +2822,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T14:34:44.539724+00:00",
+      "fetched_at": "2026-12-26T19:13:36.416186+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2924,7 +2924,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T14:34:44.546492+00:00",
+      "fetched_at": "2026-12-26T19:13:36.425846+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3026,7 +3026,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T14:34:44.548144+00:00",
+      "fetched_at": "2026-12-26T19:13:36.428198+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3128,7 +3128,7 @@
       "note": "Independent composite index of Epoch AI evaluations.",
       "url": "https://epoch.ai/eci",
       "score_label": "Capabilities Index",
-      "fetched_at": "2026-12-26T14:34:44.549890+00:00",
+      "fetched_at": "2026-12-26T19:13:36.430757+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3240,7 +3240,7 @@
       "note": null,
       "url": "https://epoch.ai/eci",
       "score_label": "Capabilities Index",
-      "fetched_at": "2026-12-26T14:34:44.550529+00:00",
+      "fetched_at": "2026-12-26T19:13:36.431744+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3352,7 +3352,7 @@
       "note": "Epoch-run evaluations with error bars and public logs.",
       "url": "https://epoch.ai/benchmarks/swe-bench-verified",
       "score_label": "Resolved (%)",
-      "fetched_at": "2026-12-26T14:34:44.553534+00:00",
+      "fetched_at": "2026-12-26T19:13:36.435816+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3464,7 +3464,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/swe-bench-verified",
       "score_label": "Resolved (%)",
-      "fetched_at": "2026-12-26T14:34:44.553633+00:00",
+      "fetched_at": "2026-12-26T19:13:36.435957+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3536,7 +3536,7 @@
       "note": "Best score per model across agents/harnesses.",
       "url": "https://epoch.ai/benchmarks/terminal-bench",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-26T14:34:44.554791+00:00",
+      "fetched_at": "2026-12-26T19:13:36.437654+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3648,7 +3648,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/terminal-bench",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-26T14:34:44.555055+00:00",
+      "fetched_at": "2026-12-26T19:13:36.438065+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3760,7 +3760,7 @@
       "note": "External results; best score per model.",
       "url": "https://epoch.ai/benchmarks/hle",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-26T14:34:44.555519+00:00",
+      "fetched_at": "2026-12-26T19:13:36.438727+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3872,7 +3872,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/hle",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-26T14:34:44.555613+00:00",
+      "fetched_at": "2026-12-26T19:13:36.438871+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3924,7 +3924,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/gpqa-diamond",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-26T14:34:44.558799+00:00",
+      "fetched_at": "2026-12-26T19:13:36.443483+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4036,7 +4036,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/arc-agi-2",
       "score_label": "Score (%)",
-      "fetched_at": "2026-12-26T14:34:44.560718+00:00",
+      "fetched_at": "2026-12-26T19:13:36.446254+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4148,7 +4148,7 @@
       "note": "Private set, Tiers 1–3 (v2).",
       "url": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-26T14:34:44.561946+00:00",
+      "fetched_at": "2026-12-26T19:13:36.448013+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4260,7 +4260,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/simple-qa-verified",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-26T14:34:44.563004+00:00",
+      "fetched_at": "2026-12-26T19:13:36.449624+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4372,7 +4372,7 @@
       "note": "External results; best score per model/tool setting.",
       "url": "https://epoch.ai/benchmarks/osworld-2",
       "score_label": "Binary accuracy (%)",
-      "fetched_at": "2026-12-26T14:34:44.563160+00:00",
+      "fetched_at": "2026-12-26T19:13:36.449845+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4474,7 +4474,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/osworld-2",
       "score_label": "Binary accuracy (%)",
-      "fetched_at": "2026-12-26T14:34:44.563198+00:00",
+      "fetched_at": "2026-12-26T19:13:36.449902+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4506,7 +4506,7 @@
       "note": "External results; win rate vs. human experts.",
       "url": "https://epoch.ai/benchmarks/gdpval",
       "score_label": "Win rate (%)",
-      "fetched_at": "2026-12-26T14:34:44.563324+00:00",
+      "fetched_at": "2026-12-26T19:13:36.450056+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4842,89 +4842,89 @@
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-26T14:34:21.116515+00:00",
+        "checked_at": "2026-12-26T19:13:11.034179+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T14:34:21.116515+00:00"
+        "last_ok_at": "2026-12-26T19:13:11.034179+00:00"
       },
       {
         "name": "AI Search",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-26T14:34:20.096507+00:00",
+        "checked_at": "2026-12-26T19:13:10.007854+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T14:34:20.096507+00:00"
+        "last_ok_at": "2026-12-26T19:13:10.007854+00:00"
       },
       {
         "name": "Bijan Bowen",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-26T14:34:24.195270+00:00",
+        "checked_at": "2026-12-26T19:13:14.238994+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T14:34:24.195270+00:00"
+        "last_ok_at": "2026-12-26T19:13:14.238994+00:00"
       },
       {
         "name": "Fireship",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-26T14:34:22.130070+00:00",
+        "checked_at": "2026-12-26T19:13:12.051552+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T14:34:22.130070+00:00"
+        "last_ok_at": "2026-12-26T19:13:12.051552+00:00"
       },
       {
         "name": "Google AI Blog",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-26T14:34:28.549141+00:00",
+        "checked_at": "2026-12-26T19:13:19.808122+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T14:34:28.549141+00:00"
+        "last_ok_at": "2026-12-26T19:13:19.808122+00:00"
       },
       {
         "name": "Google DeepMind",
         "ok": true,
         "items": 25,
         "error": null,
-        "checked_at": "2026-12-26T14:34:27.433151+00:00",
+        "checked_at": "2026-12-26T19:13:18.571279+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T14:34:27.433151+00:00"
+        "last_ok_at": "2026-12-26T19:13:18.571279+00:00"
       },
       {
         "name": "Hugging Face Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-26T14:34:26.355436+00:00",
+        "checked_at": "2026-12-26T19:13:17.456972+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T14:34:26.355436+00:00"
+        "last_ok_at": "2026-12-26T19:13:17.456972+00:00"
       },
       {
         "name": "MIT Technology Review AI",
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-26T14:34:32.066547+00:00",
+        "checked_at": "2026-12-26T19:13:23.834726+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T14:34:32.066547+00:00"
+        "last_ok_at": "2026-12-26T19:13:23.834726+00:00"
       },
       {
         "name": "TechCrunch AI",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-26T14:34:30.993604+00:00",
+        "checked_at": "2026-12-26T19:13:22.667104+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T14:34:30.993604+00:00"
+        "last_ok_at": "2026-12-26T19:13:22.667104+00:00"
       },
       {
         "name": "The Batch",
         "ok": false,
         "items": 4,
-        "error": "fetch returned 0 usable items; kept 4 previous items",
-        "checked_at": "2026-12-26T14:34:33.146362+00:00",
-        "failed_streak": 24,
+        "error": "403 Client Error: Forbidden for url: https://www.deeplearning.ai/the-batch/",
+        "checked_at": "2026-12-26T19:13:24.915122+00:00",
+        "failed_streak": 25,
         "last_ok_at": "2026-12-20T17:36:27.520991+00:00"
       },
       {
@@ -4932,35 +4932,35 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-26T14:34:29.956626+00:00",
+        "checked_at": "2026-12-26T19:13:21.560855+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T14:34:29.956626+00:00"
+        "last_ok_at": "2026-12-26T19:13:21.560855+00:00"
       },
       {
         "name": "Two Minute Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-26T14:34:23.144582+00:00",
+        "checked_at": "2026-12-26T19:13:13.069315+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T14:34:23.144582+00:00"
+        "last_ok_at": "2026-12-26T19:13:13.069315+00:00"
       },
       {
         "name": "World of AI",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-26T14:34:25.269410+00:00",
+        "checked_at": "2026-12-26T19:13:16.176371+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T14:34:25.269410+00:00"
+        "last_ok_at": "2026-12-26T19:13:16.176371+00:00"
       }
     ],
     "leaderboards": {
       "ok": 28,
       "failed": 0,
-      "checked_at": "2026-12-26T14:34:44.566071+00:00",
+      "checked_at": "2026-12-26T19:13:36.453689+00:00",
       "failed_streak": 0,
-      "last_ok_at": "2026-12-26T14:34:44.566071+00:00"
+      "last_ok_at": "2026-12-26T19:13:36.453689+00:00"
     }
   }
 }
