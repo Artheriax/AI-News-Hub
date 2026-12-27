@@ -1,7 +1,40 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T16:26:00.781282+00:00",
+  "generated_at": "2026-12-27T20:51:11.840038+00:00",
   "items": [
+    {
+      "id": "rss:https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-27T19:32:22+00:00",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2026-12-27T18:35:03+00:00",
+      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant…",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png",
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-27T17:00:00+00:00",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "thumbnail": null,
+      "kind": "article"
+    },
     {
       "id": "rss:https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
       "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
@@ -171,17 +204,6 @@
       "kind": "article"
     },
     {
-      "id": "rss:https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-      "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-12-26T09:48:43+00:00",
-      "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use.",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png",
-      "kind": "article"
-    },
-    {
       "id": "yt:i7cGwjQCk64",
       "title": "This is what AI should be doing",
       "url": "https://www.youtube.com/shorts/i7cGwjQCk64",
@@ -342,7 +364,7 @@
       "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 227,
+      "upvotes": 229,
       "arxiv_id": "2612.41291"
     },
     {
@@ -355,7 +377,7 @@
       "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks?…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 185,
+      "upvotes": 186,
       "arxiv_id": "2612.41450"
     },
     {
@@ -368,8 +390,21 @@
       "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 59,
+      "upvotes": 61,
       "arxiv_id": "2612.31967"
+    },
+    {
+      "id": "paper:2612.41443",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "url": "https://huggingface.co/papers/2612.41443",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-12-24T00:00:00+00:00",
+      "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 35,
+      "arxiv_id": "2612.41443"
     },
     {
       "id": "paper:2612.41368",
@@ -383,19 +418,6 @@
       "kind": "paper",
       "upvotes": 34,
       "arxiv_id": "2612.41368"
-    },
-    {
-      "id": "paper:2612.41443",
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-      "url": "https://huggingface.co/papers/2612.41443",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-12-24T00:00:00+00:00",
-      "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 34,
-      "arxiv_id": "2612.41443"
     },
     {
       "id": "rss:https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -737,17 +759,6 @@
       "channel": "WorldofAI"
     },
     {
-      "id": "rss:https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-21T20:14:47+00:00",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
       "id": "yt:04MpTEsSTHE",
       "title": "Did Anthropic just kill Rust?",
       "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
@@ -758,17 +769,6 @@
       "thumbnail": "https://i1.ytimg.com/vi/04MpTEsSTHE/hqdefault.jpg",
       "kind": "video",
       "channel": "Fireship"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-21T19:30:00+00:00",
-      "summary": "Pricing will remain the same for both models.",
-      "thumbnail": null,
-      "kind": "article"
     },
     {
       "id": "rss:https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
@@ -1841,7 +1841,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing",
       "score_label": "Elo",
-      "fetched_at": "2026-12-27T16:26:00.600843+00:00",
+      "fetched_at": "2026-12-27T20:51:11.659323+00:00",
       "entries": [
         {
           "rank": 1,
@@ -1943,7 +1943,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-27T16:26:00.602160+00:00",
+      "fetched_at": "2026-12-27T20:51:11.660663+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2036,7 +2036,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
       "score_label": "Elo",
-      "fetched_at": "2026-12-27T16:26:00.606366+00:00",
+      "fetched_at": "2026-12-27T20:51:11.665140+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2138,7 +2138,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-27T16:26:00.607414+00:00",
+      "fetched_at": "2026-12-27T20:51:11.666260+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2213,7 +2213,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false",
       "score_label": "Elo",
-      "fetched_at": "2026-12-27T16:26:00.646417+00:00",
+      "fetched_at": "2026-12-27T20:51:11.705938+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2315,7 +2315,7 @@
       "note": "Silent-video arena ranking, filtered to open weights.",
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false&open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-27T16:26:00.684595+00:00",
+      "fetched_at": "2026-12-27T20:51:11.743958+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2390,7 +2390,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/music/leaderboard/instrumental",
       "score_label": "Elo",
-      "fetched_at": "2026-12-27T16:26:00.686503+00:00",
+      "fetched_at": "2026-12-27T20:51:11.745670+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2492,7 +2492,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-27T16:26:00.705948+00:00",
+      "fetched_at": "2026-12-27T20:51:11.763985+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2594,7 +2594,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models?weights=open",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-27T16:26:00.716639+00:00",
+      "fetched_at": "2026-12-27T20:51:11.774474+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2696,7 +2696,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "score_label": "Elo",
-      "fetched_at": "2026-12-27T16:26:00.723615+00:00",
+      "fetched_at": "2026-12-27T20:51:11.781552+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2798,7 +2798,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-27T16:26:00.726331+00:00",
+      "fetched_at": "2026-12-27T20:51:11.784366+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2900,13 +2900,13 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
       "score_label": "Elo",
-      "fetched_at": "2026-12-27T16:26:00.736930+00:00",
+      "fetched_at": "2026-12-27T20:51:11.794953+00:00",
       "entries": [
         {
           "rank": 1,
           "name": "Qwen-Audio-3.1-TTS-Plus",
           "creator": "Alibaba",
-          "score": 1360.0,
+          "score": 1362.0,
           "meta": "Oct 2026 · $19.31 /1M chars",
           "previous_rank": 1,
           "rank_delta": 0
@@ -2915,7 +2915,7 @@
           "rank": 2,
           "name": "Mistral Voxtral 3.1 TTS",
           "creator": "Mistral",
-          "score": 1348.0,
+          "score": 1346.0,
           "meta": "Dec 2026 · $13.00 /1M chars",
           "previous_rank": 2,
           "rank_delta": 0
@@ -2924,7 +2924,7 @@
           "rank": 3,
           "name": "Fish Audio S3 Pro",
           "creator": "Fish Audio",
-          "score": 1344.0,
+          "score": 1345.0,
           "meta": "Dec 2026 · $15.00 /1M chars",
           "previous_rank": 3,
           "rank_delta": 0
@@ -2933,7 +2933,7 @@
           "rank": 4,
           "name": "Eleven v4 Turbo",
           "creator": "ElevenLabs",
-          "score": 1344.0,
+          "score": 1343.0,
           "meta": "Sept 2026 · $40.00 /1M chars",
           "previous_rank": 4,
           "rank_delta": 0
@@ -2949,45 +2949,45 @@
         },
         {
           "rank": 6,
-          "name": "MOSS-TTS-2.0-Pro-Preview",
-          "creator": "MOSS AI",
-          "score": 1309.0,
-          "meta": "Dec 2026 · $2.99 /1M chars",
-          "previous_rank": 6,
-          "rank_delta": 0
-        },
-        {
-          "rank": 7,
           "name": "StepAudio 3 TTS",
           "creator": "StepFun",
           "score": 1309.0,
           "meta": "Nov 2026 · $14.00 /1M chars",
           "previous_rank": 7,
-          "rank_delta": 0
+          "rank_delta": 1
+        },
+        {
+          "rank": 7,
+          "name": "MOSS-TTS-2.0-Pro-Preview",
+          "creator": "MOSS AI",
+          "score": 1308.0,
+          "meta": "Dec 2026 · $2.99 /1M chars",
+          "previous_rank": 6,
+          "rank_delta": -1
         },
         {
           "rank": 8,
-          "name": "Lightning V3.1 Pro (Oct 2026)",
-          "creator": "Smallest.ai",
-          "score": 1301.0,
-          "meta": "Oct 2026 · $19.50 /1M chars",
-          "previous_rank": 8,
-          "rank_delta": 0
-        },
-        {
-          "rank": 9,
           "name": "Simba 3.5",
           "creator": "SpeechifyAI",
           "score": 1300.0,
           "meta": "Nov 2026 · $6.58 /1M chars",
           "previous_rank": 9,
-          "rank_delta": 0
+          "rank_delta": 1
+        },
+        {
+          "rank": 9,
+          "name": "Lightning V3.1 Pro (Oct 2026)",
+          "creator": "Smallest.ai",
+          "score": 1300.0,
+          "meta": "Oct 2026 · $19.50 /1M chars",
+          "previous_rank": 8,
+          "rank_delta": -1
         },
         {
           "rank": 10,
           "name": "Sonic 3.6",
           "creator": "Cartesia",
-          "score": 1297.0,
+          "score": 1298.0,
           "meta": "Aug 2026 · $49.00 /1M chars",
           "previous_rank": 10,
           "rank_delta": 0
@@ -3002,7 +3002,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-27T16:26:00.739428+00:00",
+      "fetched_at": "2026-12-27T20:51:11.797455+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3035,7 +3035,7 @@
           "rank": 4,
           "name": "Ming-3.0-tts",
           "creator": "Ant Group",
-          "score": 1175.0,
+          "score": 1174.0,
           "meta": "Oct 2026 · N/A",
           "previous_rank": 4,
           "rank_delta": 0
@@ -3104,7 +3104,7 @@
       "note": "Independent composite index of Epoch AI evaluations.",
       "url": "https://epoch.ai/eci",
       "score_label": "Capabilities Index",
-      "fetched_at": "2026-12-27T16:26:00.742282+00:00",
+      "fetched_at": "2026-12-27T20:51:11.800392+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3216,7 +3216,7 @@
       "note": null,
       "url": "https://epoch.ai/eci",
       "score_label": "Capabilities Index",
-      "fetched_at": "2026-12-27T16:26:00.743412+00:00",
+      "fetched_at": "2026-12-27T20:51:11.801524+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3328,7 +3328,7 @@
       "note": "Epoch-run evaluations with error bars and public logs.",
       "url": "https://epoch.ai/benchmarks/swe-bench-verified",
       "score_label": "Resolved (%)",
-      "fetched_at": "2026-12-27T16:26:00.747681+00:00",
+      "fetched_at": "2026-12-27T20:51:11.806022+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3440,7 +3440,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/swe-bench-verified",
       "score_label": "Resolved (%)",
-      "fetched_at": "2026-12-27T16:26:00.747840+00:00",
+      "fetched_at": "2026-12-27T20:51:11.806195+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3512,7 +3512,7 @@
       "note": "Best score per model across agents/harnesses.",
       "url": "https://epoch.ai/benchmarks/terminal-bench",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-27T16:26:00.749666+00:00",
+      "fetched_at": "2026-12-27T20:51:11.808092+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3624,7 +3624,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/terminal-bench",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-27T16:26:00.750128+00:00",
+      "fetched_at": "2026-12-27T20:51:11.808543+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3736,7 +3736,7 @@
       "note": "External results; best score per model.",
       "url": "https://epoch.ai/benchmarks/hle",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-27T16:26:00.750841+00:00",
+      "fetched_at": "2026-12-27T20:51:11.809290+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3848,7 +3848,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/hle",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-27T16:26:00.751069+00:00",
+      "fetched_at": "2026-12-27T20:51:11.809450+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3900,7 +3900,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/gpqa-diamond",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-27T16:26:00.756230+00:00",
+      "fetched_at": "2026-12-27T20:51:11.814813+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4012,7 +4012,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/arc-agi-2",
       "score_label": "Score (%)",
-      "fetched_at": "2026-12-27T16:26:00.759295+00:00",
+      "fetched_at": "2026-12-27T20:51:11.817911+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4124,7 +4124,7 @@
       "note": "Private set, Tiers 1–3 (v2).",
       "url": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-27T16:26:00.761270+00:00",
+      "fetched_at": "2026-12-27T20:51:11.819873+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4236,7 +4236,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/simple-qa-verified",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-27T16:26:00.762995+00:00",
+      "fetched_at": "2026-12-27T20:51:11.821591+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4348,7 +4348,7 @@
       "note": "External results; best score per model/tool setting.",
       "url": "https://epoch.ai/benchmarks/osworld-2",
       "score_label": "Binary accuracy (%)",
-      "fetched_at": "2026-12-27T16:26:00.763237+00:00",
+      "fetched_at": "2026-12-27T20:51:11.821863+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4450,7 +4450,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/osworld-2",
       "score_label": "Binary accuracy (%)",
-      "fetched_at": "2026-12-27T16:26:00.763304+00:00",
+      "fetched_at": "2026-12-27T20:51:11.821931+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4482,7 +4482,7 @@
       "note": "External results; win rate vs. human experts.",
       "url": "https://epoch.ai/benchmarks/gdpval",
       "score_label": "Win rate (%)",
-      "fetched_at": "2026-12-27T16:26:00.763488+00:00",
+      "fetched_at": "2026-12-27T20:51:11.822119+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4795,7 +4795,7 @@
         "closed_winner": {
           "model": "Qwen-Audio-3.1-TTS-Plus",
           "developer": "Alibaba",
-          "score": "1360",
+          "score": "1362",
           "released": "Oct 2026"
         },
         "open_winner": {
@@ -4806,7 +4806,7 @@
         },
         "runner_up": {
           "model": "Mistral Voxtral 3.1 TTS",
-          "score": "1348"
+          "score": "1346"
         }
       }
     ]
@@ -4818,89 +4818,89 @@
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-27T16:25:36.574428+00:00",
+        "checked_at": "2026-12-27T20:50:47.724633+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-27T16:25:36.574428+00:00"
+        "last_ok_at": "2026-12-27T20:50:47.724633+00:00"
       },
       {
         "name": "AI Search",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-27T16:25:35.540072+00:00",
+        "checked_at": "2026-12-27T20:50:46.695040+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-27T16:25:35.540072+00:00"
+        "last_ok_at": "2026-12-27T20:50:46.695040+00:00"
       },
       {
         "name": "Bijan Bowen",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-27T16:25:39.759308+00:00",
+        "checked_at": "2026-12-27T20:50:50.782651+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-27T16:25:39.759308+00:00"
+        "last_ok_at": "2026-12-27T20:50:50.782651+00:00"
       },
       {
         "name": "Fireship",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-27T16:25:37.598024+00:00",
+        "checked_at": "2026-12-27T20:50:48.743438+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-27T16:25:37.598024+00:00"
+        "last_ok_at": "2026-12-27T20:50:48.743438+00:00"
       },
       {
         "name": "Google AI Blog",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-27T16:25:44.365897+00:00",
+        "checked_at": "2026-12-27T20:50:55.307163+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-27T16:25:44.365897+00:00"
+        "last_ok_at": "2026-12-27T20:50:55.307163+00:00"
       },
       {
         "name": "Google DeepMind",
         "ok": true,
         "items": 25,
         "error": null,
-        "checked_at": "2026-12-27T16:25:43.150973+00:00",
+        "checked_at": "2026-12-27T20:50:54.097648+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-27T16:25:43.150973+00:00"
+        "last_ok_at": "2026-12-27T20:50:54.097648+00:00"
       },
       {
         "name": "Hugging Face Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-27T16:25:41.985974+00:00",
+        "checked_at": "2026-12-27T20:50:52.944270+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-27T16:25:41.985974+00:00"
+        "last_ok_at": "2026-12-27T20:50:52.944270+00:00"
       },
       {
         "name": "MIT Technology Review AI",
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-27T16:25:48.136534+00:00",
+        "checked_at": "2026-12-27T20:50:59.051702+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-27T16:25:48.136534+00:00"
+        "last_ok_at": "2026-12-27T20:50:59.051702+00:00"
       },
       {
         "name": "TechCrunch AI",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-27T16:25:46.977695+00:00",
+        "checked_at": "2026-12-27T20:50:57.904459+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-27T16:25:46.977695+00:00"
+        "last_ok_at": "2026-12-27T20:50:57.904459+00:00"
       },
       {
         "name": "The Batch",
         "ok": false,
         "items": 3,
         "error": "403 Client Error: Forbidden for url: https://www.deeplearning.ai/the-batch/",
-        "checked_at": "2026-12-27T16:25:49.214207+00:00",
-        "failed_streak": 29,
+        "checked_at": "2026-12-27T20:51:00.162739+00:00",
+        "failed_streak": 30,
         "last_ok_at": "2026-12-20T17:36:27.520991+00:00"
       },
       {
@@ -4908,35 +4908,35 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-27T16:25:45.892814+00:00",
+        "checked_at": "2026-12-27T20:50:56.818388+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-27T16:25:45.892814+00:00"
+        "last_ok_at": "2026-12-27T20:50:56.818388+00:00"
       },
       {
         "name": "Two Minute Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-27T16:25:38.620740+00:00",
+        "checked_at": "2026-12-27T20:50:49.762867+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-27T16:25:38.620740+00:00"
+        "last_ok_at": "2026-12-27T20:50:49.762867+00:00"
       },
       {
         "name": "World of AI",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-27T16:25:40.851665+00:00",
+        "checked_at": "2026-12-27T20:50:51.817210+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-27T16:25:40.851665+00:00"
+        "last_ok_at": "2026-12-27T20:50:51.817210+00:00"
       }
     ],
     "leaderboards": {
       "ok": 28,
       "failed": 0,
-      "checked_at": "2026-12-27T16:26:00.769259+00:00",
+      "checked_at": "2026-12-27T20:51:11.828142+00:00",
       "failed_streak": 0,
-      "last_ok_at": "2026-12-27T16:26:00.769259+00:00"
+      "last_ok_at": "2026-12-27T20:51:11.828142+00:00"
     }
   }
 }
