@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T22:54:58.177790+00:00",
+  "generated_at": "2026-12-27T02:07:58.860035+00:00",
   "items": [
     {
       "id": "yt:_925z_GCec0",
@@ -307,7 +307,7 @@
       "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks?…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 180,
+      "upvotes": 181,
       "arxiv_id": "2612.41450"
     },
     {
@@ -639,7 +639,7 @@
       "summary": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 51,
+      "upvotes": 54,
       "arxiv_id": "2612.36232"
     },
     {
@@ -1836,17 +1836,6 @@
       "thumbnail": "https://i2.ytimg.com/vi/YOsQULgqgNA/hqdefault.jpg",
       "kind": "video",
       "channel": "AI Search"
-    },
-    {
-      "id": "batch:/the-batch/issue-381",
-      "title": "Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
-      "url": "https://www.deeplearning.ai/the-batch/issue-381",
-      "source": "The Batch",
-      "category": "newsletter",
-      "published": "2026-11-27T00:00:00+00:00",
-      "summary": "",
-      "thumbnail": "https://charonhub.deeplearning.ai/content/images/2026/11/THANKSGIVING.webp",
-      "kind": "newsletter"
     }
   ],
   "featured": [
@@ -1865,7 +1854,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T22:54:58.078619+00:00",
+      "fetched_at": "2026-12-27T02:07:58.712165+00:00",
       "entries": [
         {
           "rank": 1,
@@ -1967,7 +1956,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T22:54:58.079370+00:00",
+      "fetched_at": "2026-12-27T02:07:58.713260+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2060,7 +2049,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T22:54:58.081522+00:00",
+      "fetched_at": "2026-12-27T02:07:58.716423+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2162,7 +2151,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T22:54:58.082080+00:00",
+      "fetched_at": "2026-12-27T02:07:58.717214+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2237,7 +2226,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T22:54:58.102439+00:00",
+      "fetched_at": "2026-12-27T02:07:58.756256+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2339,7 +2328,7 @@
       "note": "Silent-video arena ranking, filtered to open weights.",
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false&open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T22:54:58.121673+00:00",
+      "fetched_at": "2026-12-27T02:07:58.784363+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2414,7 +2403,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/music/leaderboard/instrumental",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T22:54:58.122636+00:00",
+      "fetched_at": "2026-12-27T02:07:58.785967+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2516,7 +2505,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-26T22:54:58.132816+00:00",
+      "fetched_at": "2026-12-27T02:07:58.802763+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2618,7 +2607,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models?weights=open",
       "score_label": "Intelligence Index",
-      "fetched_at": "2026-12-26T22:54:58.138821+00:00",
+      "fetched_at": "2026-12-27T02:07:58.810057+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2720,7 +2709,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T22:54:58.142711+00:00",
+      "fetched_at": "2026-12-27T02:07:58.815954+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2822,7 +2811,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T22:54:58.144127+00:00",
+      "fetched_at": "2026-12-27T02:07:58.818112+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2924,7 +2913,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T22:54:58.149288+00:00",
+      "fetched_at": "2026-12-27T02:07:58.826221+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3026,7 +3015,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2026-12-26T22:54:58.150581+00:00",
+      "fetched_at": "2026-12-27T02:07:58.828266+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3128,7 +3117,7 @@
       "note": "Independent composite index of Epoch AI evaluations.",
       "url": "https://epoch.ai/eci",
       "score_label": "Capabilities Index",
-      "fetched_at": "2026-12-26T22:54:58.152468+00:00",
+      "fetched_at": "2026-12-27T02:07:58.830424+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3240,7 +3229,7 @@
       "note": null,
       "url": "https://epoch.ai/eci",
       "score_label": "Capabilities Index",
-      "fetched_at": "2026-12-26T22:54:58.153164+00:00",
+      "fetched_at": "2026-12-27T02:07:58.831230+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3352,7 +3341,7 @@
       "note": "Epoch-run evaluations with error bars and public logs.",
       "url": "https://epoch.ai/benchmarks/swe-bench-verified",
       "score_label": "Resolved (%)",
-      "fetched_at": "2026-12-26T22:54:58.155878+00:00",
+      "fetched_at": "2026-12-27T02:07:58.834597+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3464,7 +3453,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/swe-bench-verified",
       "score_label": "Resolved (%)",
-      "fetched_at": "2026-12-26T22:54:58.155973+00:00",
+      "fetched_at": "2026-12-27T02:07:58.834714+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3536,7 +3525,7 @@
       "note": "Best score per model across agents/harnesses.",
       "url": "https://epoch.ai/benchmarks/terminal-bench",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-26T22:54:58.157100+00:00",
+      "fetched_at": "2026-12-27T02:07:58.836091+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3648,7 +3637,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/terminal-bench",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-26T22:54:58.157369+00:00",
+      "fetched_at": "2026-12-27T02:07:58.836425+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3760,7 +3749,7 @@
       "note": "External results; best score per model.",
       "url": "https://epoch.ai/benchmarks/hle",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-26T22:54:58.157809+00:00",
+      "fetched_at": "2026-12-27T02:07:58.836960+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3872,7 +3861,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/hle",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-26T22:54:58.157901+00:00",
+      "fetched_at": "2026-12-27T02:07:58.837074+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3924,7 +3913,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/gpqa-diamond",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-26T22:54:58.161091+00:00",
+      "fetched_at": "2026-12-27T02:07:58.841095+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4036,7 +4025,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/arc-agi-2",
       "score_label": "Score (%)",
-      "fetched_at": "2026-12-26T22:54:58.162912+00:00",
+      "fetched_at": "2026-12-27T02:07:58.843439+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4148,7 +4137,7 @@
       "note": "Private set, Tiers 1–3 (v2).",
       "url": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-26T22:54:58.164092+00:00",
+      "fetched_at": "2026-12-27T02:07:58.844937+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4260,7 +4249,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/simple-qa-verified",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2026-12-26T22:54:58.165166+00:00",
+      "fetched_at": "2026-12-27T02:07:58.846257+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4372,7 +4361,7 @@
       "note": "External results; best score per model/tool setting.",
       "url": "https://epoch.ai/benchmarks/osworld-2",
       "score_label": "Binary accuracy (%)",
-      "fetched_at": "2026-12-26T22:54:58.165311+00:00",
+      "fetched_at": "2026-12-27T02:07:58.846435+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4474,7 +4463,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/osworld-2",
       "score_label": "Binary accuracy (%)",
-      "fetched_at": "2026-12-26T22:54:58.165350+00:00",
+      "fetched_at": "2026-12-27T02:07:58.846481+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4506,7 +4495,7 @@
       "note": "External results; win rate vs. human experts.",
       "url": "https://epoch.ai/benchmarks/gdpval",
       "score_label": "Win rate (%)",
-      "fetched_at": "2026-12-26T22:54:58.165457+00:00",
+      "fetched_at": "2026-12-27T02:07:58.846612+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4842,89 +4831,89 @@
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-26T22:54:33.937105+00:00",
+        "checked_at": "2026-12-27T02:07:34.635290+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T22:54:33.937105+00:00"
+        "last_ok_at": "2026-12-27T02:07:34.635290+00:00"
       },
       {
         "name": "AI Search",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-26T22:54:32.908124+00:00",
+        "checked_at": "2026-12-27T02:07:33.607904+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T22:54:32.908124+00:00"
+        "last_ok_at": "2026-12-27T02:07:33.607904+00:00"
       },
       {
         "name": "Bijan Bowen",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-26T22:54:36.998089+00:00",
+        "checked_at": "2026-12-27T02:07:37.734917+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T22:54:36.998089+00:00"
+        "last_ok_at": "2026-12-27T02:07:37.734917+00:00"
       },
       {
         "name": "Fireship",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-26T22:54:34.956123+00:00",
+        "checked_at": "2026-12-27T02:07:35.652604+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T22:54:34.956123+00:00"
+        "last_ok_at": "2026-12-27T02:07:35.652604+00:00"
       },
       {
         "name": "Google AI Blog",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-26T22:54:41.673828+00:00",
+        "checked_at": "2026-12-27T02:07:42.334610+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T22:54:41.673828+00:00"
+        "last_ok_at": "2026-12-27T02:07:42.334610+00:00"
       },
       {
         "name": "Google DeepMind",
         "ok": true,
         "items": 25,
         "error": null,
-        "checked_at": "2026-12-26T22:54:40.411564+00:00",
+        "checked_at": "2026-12-27T02:07:41.068847+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T22:54:40.411564+00:00"
+        "last_ok_at": "2026-12-27T02:07:41.068847+00:00"
       },
       {
         "name": "Hugging Face Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-26T22:54:39.229621+00:00",
+        "checked_at": "2026-12-27T02:07:39.904554+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T22:54:39.229621+00:00"
+        "last_ok_at": "2026-12-27T02:07:39.904554+00:00"
       },
       {
         "name": "MIT Technology Review AI",
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-26T22:54:45.614041+00:00",
+        "checked_at": "2026-12-27T02:07:46.049932+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T22:54:45.614041+00:00"
+        "last_ok_at": "2026-12-27T02:07:46.049932+00:00"
       },
       {
         "name": "TechCrunch AI",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2026-12-26T22:54:44.463223+00:00",
+        "checked_at": "2026-12-27T02:07:44.913100+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T22:54:44.463223+00:00"
+        "last_ok_at": "2026-12-27T02:07:44.913100+00:00"
       },
       {
         "name": "The Batch",
         "ok": false,
         "items": 4,
         "error": "403 Client Error: Forbidden for url: https://www.deeplearning.ai/the-batch/",
-        "checked_at": "2026-12-26T22:54:46.703129+00:00",
-        "failed_streak": 26,
+        "checked_at": "2026-12-27T02:07:47.166826+00:00",
+        "failed_streak": 27,
         "last_ok_at": "2026-12-20T17:36:27.520991+00:00"
       },
       {
@@ -4932,35 +4921,35 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2026-12-26T22:54:43.336460+00:00",
+        "checked_at": "2026-12-27T02:07:43.823452+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T22:54:43.336460+00:00"
+        "last_ok_at": "2026-12-27T02:07:43.823452+00:00"
       },
       {
         "name": "Two Minute Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-26T22:54:35.975091+00:00",
+        "checked_at": "2026-12-27T02:07:36.716611+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T22:54:35.975091+00:00"
+        "last_ok_at": "2026-12-27T02:07:36.716611+00:00"
       },
       {
         "name": "World of AI",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2026-12-26T22:54:38.030301+00:00",
+        "checked_at": "2026-12-27T02:07:38.766363+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2026-12-26T22:54:38.030301+00:00"
+        "last_ok_at": "2026-12-27T02:07:38.766363+00:00"
       }
     ],
     "leaderboards": {
       "ok": 28,
       "failed": 0,
-      "checked_at": "2026-12-26T22:54:58.171469+00:00",
+      "checked_at": "2026-12-27T02:07:58.851914+00:00",
       "failed_streak": 0,
-      "last_ok_at": "2026-12-26T22:54:58.171469+00:00"
+      "last_ok_at": "2026-12-27T02:07:58.851914+00:00"
     }
   }
 }
