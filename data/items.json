@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T17:00:13.574671+00:00",
+  "generated_at": "2027-01-01T22:36:43.382389+00:00",
   "items": [
+    {
+      "id": "rss:https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2027-01-01T18:00:00+00:00",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "thumbnail": null,
+      "kind": "article"
+    },
+    {
+      "id": "rss:https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+      "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+      "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+      "source": "The Decoder",
+      "category": "news",
+      "published": "2027-01-01T17:12:50+00:00",
+      "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as…",
+      "thumbnail": "https://the-decoder.com/wp-content/uploads/2027/01/cybersecurity_christmas.png",
+      "kind": "article"
+    },
     {
       "id": "rss:https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
       "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
@@ -169,19 +191,8 @@
       "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 25,
+      "upvotes": 33,
       "arxiv_id": "2612.51192"
-    },
-    {
-      "id": "rss:https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-      "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
-      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-      "source": "The Decoder",
-      "category": "news",
-      "published": "2026-12-30T18:17:47+00:00",
-      "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may flag…",
-      "thumbnail": "https://the-decoder.com/wp-content/uploads/2026/12/stethoskop_medical.png",
-      "kind": "article"
     },
     {
       "id": "rss:https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
@@ -251,8 +262,21 @@
       "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 95,
+      "upvotes": 107,
       "arxiv_id": "2612.48994"
+    },
+    {
+      "id": "paper:2612.48821",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "url": "https://huggingface.co/papers/2612.48821",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-12-30T00:00:00+00:00",
+      "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 74,
+      "arxiv_id": "2612.48821"
     },
     {
       "id": "paper:2612.47620",
@@ -266,19 +290,6 @@
       "kind": "paper",
       "upvotes": 71,
       "arxiv_id": "2612.47620"
-    },
-    {
-      "id": "paper:2612.48821",
-      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-      "url": "https://huggingface.co/papers/2612.48821",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-12-30T00:00:00+00:00",
-      "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 60,
-      "arxiv_id": "2612.48821"
     },
     {
       "id": "paper:2612.48633",
@@ -394,7 +405,7 @@
       "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 111,
+      "upvotes": 119,
       "arxiv_id": "2612.47164"
     },
     {
@@ -448,6 +459,19 @@
       "kind": "paper",
       "upvotes": 23,
       "arxiv_id": "2612.47147"
+    },
+    {
+      "id": "paper:2612.44359",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "url": "https://huggingface.co/papers/2612.44359",
+      "source": "Hugging Face Papers",
+      "category": "papers",
+      "published": "2026-12-29T00:00:00+00:00",
+      "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations…",
+      "thumbnail": null,
+      "kind": "paper",
+      "upvotes": 22,
+      "arxiv_id": "2612.44359"
     },
     {
       "id": "rss:https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -515,7 +539,7 @@
       "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance…",
       "thumbnail": null,
       "kind": "paper",
-      "upvotes": 91,
+      "upvotes": 99,
       "arxiv_id": "2612.44245"
     },
     {
@@ -530,19 +554,6 @@
       "kind": "paper",
       "upvotes": 79,
       "arxiv_id": "2612.45391"
-    },
-    {
-      "id": "paper:2612.45443",
-      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
-      "url": "https://huggingface.co/papers/2612.45443",
-      "source": "Hugging Face Papers",
-      "category": "papers",
-      "published": "2026-12-28T00:00:00+00:00",
-      "summary": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a single monocular video. We first leverage an off-the-shelf geometry foundation model to warp the…",
-      "thumbnail": null,
-      "kind": "paper",
-      "upvotes": 36,
-      "arxiv_id": "2612.45443"
     },
     {
       "id": "rss:https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -773,17 +784,6 @@
       "category": "news",
       "published": "2026-12-24T16:01:28+00:00",
       "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "thumbnail": null,
-      "kind": "article"
-    },
-    {
-      "id": "rss:https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-24T15:00:00+00:00",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
       "thumbnail": null,
       "kind": "article"
     },
@@ -1753,18 +1753,6 @@
       "thumbnail": "https://i3.ytimg.com/vi/rQktQuQajV0/hqdefault.jpg",
       "kind": "video",
       "channel": "Two Minute Papers"
-    },
-    {
-      "id": "yt:_uakNjlJ718",
-      "title": "Did AI just crack the 49 year old math that secures the internet?",
-      "url": "https://www.youtube.com/watch?v=_uakNjlJ718",
-      "source": "Fireship",
-      "category": "videos",
-      "published": "2026-12-02T19:53:19+00:00",
-      "summary": "See how much your codebases and other assets could be worth here: https://datavendor.ai/?utm_source=youtube&utm_medium=paid_video&utm_campaign=fireship_sponsorship&utm_content=video_description The internet spent last weekend convinced Anthropic had secretly cracked RSA. Let's dive in. Want more…",
-      "thumbnail": "https://i4.ytimg.com/vi/_uakNjlJ718/hqdefault.jpg",
-      "kind": "video",
-      "channel": "Fireship"
     }
   ],
   "featured": [
@@ -1783,7 +1771,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing",
       "score_label": "Elo",
-      "fetched_at": "2027-01-01T17:00:13.435904+00:00",
+      "fetched_at": "2027-01-01T22:36:43.297642+00:00",
       "entries": [
         {
           "rank": 1,
@@ -1885,7 +1873,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/editing?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2027-01-01T17:00:13.436326+00:00",
+      "fetched_at": "2027-01-01T22:36:43.297897+00:00",
       "entries": [
         {
           "rank": 1,
@@ -1978,7 +1966,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
       "score_label": "Elo",
-      "fetched_at": "2027-01-01T17:00:13.439742+00:00",
+      "fetched_at": "2027-01-01T22:36:43.299819+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2080,7 +2068,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2027-01-01T17:00:13.440682+00:00",
+      "fetched_at": "2027-01-01T22:36:43.300366+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2164,7 +2152,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false",
       "score_label": "Elo",
-      "fetched_at": "2027-01-01T17:00:13.473214+00:00",
+      "fetched_at": "2027-01-01T22:36:43.318716+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2266,7 +2254,7 @@
       "note": "Silent-video arena ranking, filtered to open weights.",
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false&open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2027-01-01T17:00:13.502228+00:00",
+      "fetched_at": "2027-01-01T22:36:43.335743+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2350,7 +2338,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/music/leaderboard/instrumental",
       "score_label": "Elo",
-      "fetched_at": "2027-01-01T17:00:13.503814+00:00",
+      "fetched_at": "2027-01-01T22:36:43.336671+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2452,7 +2440,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "score_label": "Intelligence Index",
-      "fetched_at": "2027-01-01T17:00:13.520260+00:00",
+      "fetched_at": "2027-01-01T22:36:43.345878+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2554,7 +2542,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/leaderboards/models?weights=open",
       "score_label": "Intelligence Index",
-      "fetched_at": "2027-01-01T17:00:13.528621+00:00",
+      "fetched_at": "2027-01-01T22:36:43.351029+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2656,7 +2644,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "score_label": "Elo",
-      "fetched_at": "2027-01-01T17:00:13.530838+00:00",
+      "fetched_at": "2027-01-01T22:36:43.352305+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2758,7 +2746,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2027-01-01T17:00:13.531619+00:00",
+      "fetched_at": "2027-01-01T22:36:43.352746+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2860,7 +2848,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
       "score_label": "Elo",
-      "fetched_at": "2027-01-01T17:00:13.540441+00:00",
+      "fetched_at": "2027-01-01T22:36:43.357744+00:00",
       "entries": [
         {
           "rank": 1,
@@ -2962,7 +2950,7 @@
       "note": null,
       "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice?open-weights=true",
       "score_label": "Elo",
-      "fetched_at": "2027-01-01T17:00:13.542568+00:00",
+      "fetched_at": "2027-01-01T22:36:43.358995+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3064,7 +3052,7 @@
       "note": "Independent composite index of Epoch AI evaluations.",
       "url": "https://epoch.ai/eci",
       "score_label": "Capabilities Index",
-      "fetched_at": "2027-01-01T17:00:13.544867+00:00",
+      "fetched_at": "2027-01-01T22:36:43.360619+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3176,7 +3164,7 @@
       "note": null,
       "url": "https://epoch.ai/eci",
       "score_label": "Capabilities Index",
-      "fetched_at": "2027-01-01T17:00:13.545721+00:00",
+      "fetched_at": "2027-01-01T22:36:43.361270+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3288,7 +3276,7 @@
       "note": "Epoch-run evaluations with error bars and public logs.",
       "url": "https://epoch.ai/benchmarks/swe-bench-verified",
       "score_label": "Resolved (%)",
-      "fetched_at": "2027-01-01T17:00:13.549628+00:00",
+      "fetched_at": "2027-01-01T22:36:43.363648+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3400,7 +3388,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/swe-bench-verified",
       "score_label": "Resolved (%)",
-      "fetched_at": "2027-01-01T17:00:13.549755+00:00",
+      "fetched_at": "2027-01-01T22:36:43.363734+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3472,7 +3460,7 @@
       "note": "Best score per model across agents/harnesses.",
       "url": "https://epoch.ai/benchmarks/terminal-bench",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2027-01-01T17:00:13.551270+00:00",
+      "fetched_at": "2027-01-01T22:36:43.364739+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3584,7 +3572,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/terminal-bench",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2027-01-01T17:00:13.551630+00:00",
+      "fetched_at": "2027-01-01T22:36:43.364990+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3696,7 +3684,7 @@
       "note": "External results; best score per model.",
       "url": "https://epoch.ai/benchmarks/hle",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2027-01-01T17:00:13.552222+00:00",
+      "fetched_at": "2027-01-01T22:36:43.365392+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3808,7 +3796,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/hle",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2027-01-01T17:00:13.552351+00:00",
+      "fetched_at": "2027-01-01T22:36:43.365485+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3860,7 +3848,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/gpqa-diamond",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2027-01-01T17:00:13.556718+00:00",
+      "fetched_at": "2027-01-01T22:36:43.368379+00:00",
       "entries": [
         {
           "rank": 1,
@@ -3972,7 +3960,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/arc-agi-2",
       "score_label": "Score (%)",
-      "fetched_at": "2027-01-01T17:00:13.559297+00:00",
+      "fetched_at": "2027-01-01T22:36:43.370046+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4084,7 +4072,7 @@
       "note": "Private set, Tiers 1–3 (v2).",
       "url": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2027-01-01T17:00:13.560939+00:00",
+      "fetched_at": "2027-01-01T22:36:43.371126+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4196,7 +4184,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/simple-qa-verified",
       "score_label": "Accuracy (%)",
-      "fetched_at": "2027-01-01T17:00:13.562389+00:00",
+      "fetched_at": "2027-01-01T22:36:43.372078+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4308,7 +4296,7 @@
       "note": "External results; best score per model/tool setting.",
       "url": "https://epoch.ai/benchmarks/osworld-2",
       "score_label": "Binary accuracy (%)",
-      "fetched_at": "2027-01-01T17:00:13.562597+00:00",
+      "fetched_at": "2027-01-01T22:36:43.372205+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4410,7 +4398,7 @@
       "note": null,
       "url": "https://epoch.ai/benchmarks/osworld-2",
       "score_label": "Binary accuracy (%)",
-      "fetched_at": "2027-01-01T17:00:13.562646+00:00",
+      "fetched_at": "2027-01-01T22:36:43.372241+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4442,7 +4430,7 @@
       "note": "External results; win rate vs. human experts.",
       "url": "https://epoch.ai/benchmarks/gdpval",
       "score_label": "Win rate (%)",
-      "fetched_at": "2027-01-01T17:00:13.562795+00:00",
+      "fetched_at": "2027-01-01T22:36:43.372337+00:00",
       "entries": [
         {
           "rank": 1,
@@ -4778,89 +4766,89 @@
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2027-01-01T16:59:49.469082+00:00",
+        "checked_at": "2027-01-01T22:36:19.647641+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2027-01-01T16:59:49.469082+00:00"
+        "last_ok_at": "2027-01-01T22:36:19.647641+00:00"
       },
       {
         "name": "AI Search",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2027-01-01T16:59:48.438314+00:00",
+        "checked_at": "2027-01-01T22:36:18.622612+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2027-01-01T16:59:48.438314+00:00"
+        "last_ok_at": "2027-01-01T22:36:18.622612+00:00"
       },
       {
         "name": "Bijan Bowen",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2027-01-01T16:59:52.699726+00:00",
+        "checked_at": "2027-01-01T22:36:22.734254+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2027-01-01T16:59:52.699726+00:00"
+        "last_ok_at": "2027-01-01T22:36:22.734254+00:00"
       },
       {
         "name": "Fireship",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2027-01-01T16:59:50.488750+00:00",
+        "checked_at": "2027-01-01T22:36:20.663315+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2027-01-01T16:59:50.488750+00:00"
+        "last_ok_at": "2027-01-01T22:36:20.663315+00:00"
       },
       {
         "name": "Google AI Blog",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2027-01-01T16:59:57.254125+00:00",
+        "checked_at": "2027-01-01T22:36:27.277658+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2027-01-01T16:59:57.254125+00:00"
+        "last_ok_at": "2027-01-01T22:36:27.277658+00:00"
       },
       {
         "name": "Google DeepMind",
         "ok": true,
         "items": 25,
         "error": null,
-        "checked_at": "2027-01-01T16:59:56.046350+00:00",
+        "checked_at": "2027-01-01T22:36:26.075506+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2027-01-01T16:59:56.046350+00:00"
+        "last_ok_at": "2027-01-01T22:36:26.075506+00:00"
       },
       {
         "name": "Hugging Face Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2027-01-01T16:59:54.867539+00:00",
+        "checked_at": "2027-01-01T22:36:24.902645+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2027-01-01T16:59:54.867539+00:00"
+        "last_ok_at": "2027-01-01T22:36:24.902645+00:00"
       },
       {
         "name": "MIT Technology Review AI",
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2027-01-01T17:00:00.994339+00:00",
+        "checked_at": "2027-01-01T22:36:30.975034+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2027-01-01T17:00:00.994339+00:00"
+        "last_ok_at": "2027-01-01T22:36:30.975034+00:00"
       },
       {
         "name": "TechCrunch AI",
         "ok": true,
         "items": 20,
         "error": null,
-        "checked_at": "2027-01-01T16:59:59.870240+00:00",
+        "checked_at": "2027-01-01T22:36:29.861980+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2027-01-01T16:59:59.870240+00:00"
+        "last_ok_at": "2027-01-01T22:36:29.861980+00:00"
       },
       {
         "name": "The Batch",
         "ok": false,
         "items": 3,
         "error": "403 Client Error: Forbidden for url: https://www.deeplearning.ai/the-batch/",
-        "checked_at": "2027-01-01T17:00:02.108183+00:00",
-        "failed_streak": 47,
+        "checked_at": "2027-01-01T22:36:32.078408+00:00",
+        "failed_streak": 48,
         "last_ok_at": "2026-12-20T17:36:27.520991+00:00"
       },
       {
@@ -4868,35 +4856,35 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "checked_at": "2027-01-01T16:59:58.784665+00:00",
+        "checked_at": "2027-01-01T22:36:28.797326+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2027-01-01T16:59:58.784665+00:00"
+        "last_ok_at": "2027-01-01T22:36:28.797326+00:00"
       },
       {
         "name": "Two Minute Papers",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2027-01-01T16:59:51.509048+00:00",
+        "checked_at": "2027-01-01T22:36:21.679960+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2027-01-01T16:59:51.509048+00:00"
+        "last_ok_at": "2027-01-01T22:36:21.679960+00:00"
       },
       {
         "name": "World of AI",
         "ok": true,
         "items": 15,
         "error": null,
-        "checked_at": "2027-01-01T16:59:53.737001+00:00",
+        "checked_at": "2027-01-01T22:36:23.760232+00:00",
         "failed_streak": 0,
-        "last_ok_at": "2027-01-01T16:59:53.737001+00:00"
+        "last_ok_at": "2027-01-01T22:36:23.760232+00:00"
       }
     ],
     "leaderboards": {
       "ok": 28,
       "failed": 0,
-      "checked_at": "2027-01-01T17:00:13.565565+00:00",
+      "checked_at": "2027-01-01T22:36:43.376816+00:00",
       "failed_streak": 0,
-      "last_ok_at": "2027-01-01T17:00:13.565565+00:00"
+      "last_ok_at": "2027-01-01T22:36:43.376816+00:00"
     }
   }
 }
